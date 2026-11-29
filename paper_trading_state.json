@@ -428,11 +428,7 @@
     "position_fraction": 0.12304744647356856
   },
   "BTG": {
-    "in_position": true,
-    "entry_price": 5.722859790086746,
-    "entry_date": "2026-08-24",
-    "highest_since_entry": 5.869999885559082,
-    "position_fraction": 0.14351259362232197
+    "in_position": false
   },
   "DOCS": {
     "in_position": true,
