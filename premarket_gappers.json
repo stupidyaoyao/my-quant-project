@@ -1,134 +1,134 @@
 {
-  "scanned_at": "2026-11-27 21:00:37",
+  "scanned_at": "2026-12-01 01:43:57",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "XP",
-      "price": 16.99,
-      "gap_pct": 18.07,
-      "premarket_volume": 23853140,
+      "symbol": "SMMT",
+      "price": 20.41,
+      "gap_pct": 92.0,
+      "premarket_volume": 62980250,
       "is_premarket_data": false,
-      "catalyst": "XP: 3 Key Takeaways for Long-Term Investors",
+      "catalyst": "Summit Therapeutics stock soars on lung cancer drug trial results",
       "headlines": [
-        "XP: 3 Key Takeaways for Long-Term Investors",
-        "XP (XP) Stock Jumps 19.5% Premarket Without Company News"
+        "Summit Therapeutics stock soars on lung cancer drug trial results",
+        "S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month  — ANT, NVDA, HOOD, BE In Focus"
       ]
     },
     {
       "rank": 2,
-      "symbol": "IQMX",
-      "price": 7.76,
-      "gap_pct": 17.58,
-      "premarket_volume": 955686,
+      "symbol": "NLST",
+      "price": 5.55,
+      "gap_pct": 33.41,
+      "premarket_volume": 1743247,
       "is_premarket_data": false,
-      "catalyst": "3 Top Stocks to Buy Before 2027 as Quantum Enters AI Data Centers",
+      "catalyst": "Netlist (NLST) Stock Looks Fairly Valued After Nasdaq Uplisting News",
       "headlines": [
-        "3 Top Stocks to Buy Before 2027 as Quantum Enters AI Data Centers",
-        "IQM Quantum Computers Oyj (HLSE:IQMX) Could Be 48% Above Fair Value On Q3 Results"
+        "Netlist (NLST) Stock Looks Fairly Valued After Nasdaq Uplisting News",
+        "NLST Stock Sees Biggest Single-Day Gain Since August On Nasdaq Return After 8 Years: CEO Sees 'Next Phase Of Growth'"
       ]
     },
     {
       "rank": 3,
-      "symbol": "VERA",
-      "price": 34.26,
-      "gap_pct": 16.14,
-      "premarket_volume": 2803036,
+      "symbol": "LIND",
+      "price": 40.56,
+      "gap_pct": 24.84,
+      "premarket_volume": 13603167,
       "is_premarket_data": false,
-      "catalyst": "Review Delay May Give Vera Therapeutics Stock More Time To Build TRUTAKNA Share",
+      "catalyst": "Sector Update: Consumer Stocks Mixed Late Afternoon",
       "headlines": [
-        "Review Delay May Give Vera Therapeutics Stock More Time To Build TRUTAKNA Share",
-        "Here's Why Vera Therapeutics Stock Surged Today (Hint: It's Not Great News For Vertex Shareholders)"
+        "Sector Update: Consumer Stocks Mixed Late Afternoon",
+        "Sector Update: Consumer Stocks Mixed in Afternoon Trading"
       ]
     },
     {
       "rank": 4,
-      "symbol": "SNDK",
-      "price": 85.36,
-      "gap_pct": 15.96,
-      "premarket_volume": 96234051,
+      "symbol": "BE",
+      "price": 192.42,
+      "gap_pct": 18.03,
+      "premarket_volume": 25164460,
       "is_premarket_data": false,
-      "catalyst": "How Leopold Aschenbrenner made a $225 million bet on AI infrastructure",
+      "catalyst": "Bloom Energy Retail Bulls Smell More Deals After SpaceX Buzz: ‘We Got Conviction’",
       "headlines": [
-        "How Leopold Aschenbrenner made a $225 million bet on AI infrastructure",
-        "Stock Market Today: Indexes Log Best Thanksgiving Week In 18 Years"
+        "Bloom Energy Retail Bulls Smell More Deals After SpaceX Buzz: ‘We Got Conviction’",
+        "Bloom Energy Rockets On Huge SpaceX AI Data Center Order"
       ]
     },
     {
       "rank": 5,
-      "symbol": "AYA",
-      "price": 22.84,
-      "gap_pct": 15.01,
-      "premarket_volume": 1284061,
+      "symbol": "ANT",
+      "price": 106.45,
+      "gap_pct": 15.86,
+      "premarket_volume": 376763309,
       "is_premarket_data": false,
-      "catalyst": "Is Aya Gold & Silver (TSX:AYA) Above Fair Value After A 176% Run?",
+      "catalyst": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
       "headlines": [
-        "Is Aya Gold & Silver (TSX:AYA) Above Fair Value After A 176% Run?",
-        "Aya Gold & Silver (TSX:AYA) Lifted 2026 Guidance, Is It A Bargain?"
+        "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
+        "Anthropic and OpenAI both want limits on AI — here's what that means for investors"
       ]
     },
     {
       "rank": 6,
-      "symbol": "COHR",
-      "price": 223.79,
-      "gap_pct": 14.07,
-      "premarket_volume": 6972190,
+      "symbol": "VSAT",
+      "price": 73.82,
+      "gap_pct": 14.27,
+      "premarket_volume": 2883771,
       "is_premarket_data": false,
-      "catalyst": "Coherent Jumps 12% as Optical Stocks Rebound From Wednesday’s AI Selloff; Applied Optoelectronics and Lumentum Rise 7%",
+      "catalyst": "Barclays upgrades ViaSat, AST SpaceMobile as spectrum drives sector value",
       "headlines": [
-        "Coherent Jumps 12% as Optical Stocks Rebound From Wednesday’s AI Selloff; Applied Optoelectronics and Lumentum Rise 7%",
-        "Anthropic Stock Jumps to Reveal Its True Place in the AI Trade"
+        "Barclays upgrades ViaSat, AST SpaceMobile as spectrum drives sector value",
+        "Is ASTS Stock Worth Buying While Its Revenue Multiple Stays High?"
       ]
     },
     {
       "rank": 7,
-      "symbol": "AXTI",
-      "price": 36.37,
-      "gap_pct": 13.73,
-      "premarket_volume": 7942651,
+      "symbol": "NET",
+      "price": 331.75,
+      "gap_pct": 11.78,
+      "premarket_volume": 6567073,
       "is_premarket_data": false,
-      "catalyst": "Bet on 3 Momentum Anomaly Stocks Amid NVIDIA Volte-Face, Tariff Threat",
+      "catalyst": "TD Cowen Names Cloudflare (NET) a Top Pick for 2027 Despite Premium Valuation",
       "headlines": [
-        "Bet on 3 Momentum Anomaly Stocks Amid NVIDIA Volte-Face, Tariff Threat",
-        "3 Great Automation Stocks To Own In November 2026"
+        "TD Cowen Names Cloudflare (NET) a Top Pick for 2027 Despite Premium Valuation",
+        "Stocks Close Out Volatile November With a Win: Stock Market Today"
       ]
     },
     {
       "rank": 8,
-      "symbol": "ELPC",
-      "price": 11.71,
-      "gap_pct": 13.36,
-      "premarket_volume": 565218,
+      "symbol": "CIFR",
+      "price": 6.32,
+      "gap_pct": 11.27,
+      "premarket_volume": 47068759,
       "is_premarket_data": false,
-      "catalyst": "Has Companhia Paranaense de Energia - Copel Unsponsored ADR (ELPC) Outpaced Other Utilities Stocks This Year?",
+      "catalyst": "Does Applied Digital Stock's Rise Mean Anything?",
       "headlines": [
-        "Has Companhia Paranaense de Energia - Copel Unsponsored ADR (ELPC) Outpaced Other Utilities Stocks This Year?",
-        "Copel CEO Daniel Slaviero Talks Its Renewable Abilities Before Its Investor Day"
+        "Does Applied Digital Stock's Rise Mean Anything?",
+        "Cipher vs. Core Scientific: Which Stock Is a Better AI Play Right Now?"
       ]
     },
     {
       "rank": 9,
-      "symbol": "SA",
-      "price": 21.52,
-      "gap_pct": 13.32,
-      "premarket_volume": 789760,
+      "symbol": "KRSA",
+      "price": 44.66,
+      "gap_pct": 10.63,
+      "premarket_volume": 810469,
       "is_premarket_data": false,
-      "catalyst": "Basic Materials Roundup: Market Talk",
+      "catalyst": "Korsana Biosciences (KRSA) Stock Is Up 11.9% Today Without Company News",
       "headlines": [
-        "Basic Materials Roundup: Market Talk",
-        "Fund Trims and Adds Seabridge Gold (SA) on Volatility"
+        "Korsana Biosciences (KRSA) Stock Is Up 11.9% Today Without Company News",
+        "Can Tenet Healthcare Beat Q3 Earnings on Ambulatory Care Strength?"
       ]
     },
     {
       "rank": 10,
-      "symbol": "SKE",
-      "price": 29.14,
-      "gap_pct": 12.38,
-      "premarket_volume": 428445,
+      "symbol": "WULF",
+      "price": 11.91,
+      "gap_pct": 10.59,
+      "premarket_volume": 49961534,
       "is_premarket_data": false,
-      "catalyst": "Skeena Resources (TSX:SKE) Stock May Be Below Fair Value On Cash Flow",
+      "catalyst": "5 Best Up and Coming Data Center Stocks to Buy for 2027",
       "headlines": [
-        "Skeena Resources (TSX:SKE) Stock May Be Below Fair Value On Cash Flow",
-        "New Strong Sell Stocks for October 23rd"
+        "5 Best Up and Coming Data Center Stocks to Buy for 2027",
+        "Neocloud firms face tighter terms than Nvidia’s old 50% AI chip cutoff"
       ]
     }
   ]
