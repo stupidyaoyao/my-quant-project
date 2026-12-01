@@ -1,54 +1,24 @@
 {
-  "scanned_at": "2026-11-27 20:39:57",
+  "scanned_at": "2026-12-01 00:57:58",
   "news_count": 30,
   "candidates": [
     {
       "symbol": "NVDA",
       "company_name": "Nvidia",
-      "mention_count": 5,
-      "example_headline": "Stocks snap from a $6 trillion washout to a $3.5 trillion surge as Nvidia, Micron, and SpaceX bounce back"
+      "mention_count": 6,
+      "example_headline": "Wall Street goes Cyber Monday shopping for chip stocks — just not Nvidia"
     },
     {
-      "symbol": "V",
-      "company_name": "Visa Inc.",
+      "symbol": "AVGO",
+      "company_name": "Broadcom",
       "mention_count": 1,
-      "example_headline": "What Is The One Risk Facing Visa Stock Now?"
+      "example_headline": "Wall Street goes Cyber Monday shopping for chip stocks — just not Nvidia"
     },
     {
-      "symbol": "INTC",
-      "company_name": "Intel",
+      "symbol": "GS",
+      "company_name": "Goldman Sachs",
       "mention_count": 1,
-      "example_headline": "Trump’s AI Gambit Fuels Wild Thanksgiving Week on Wall Street"
-    },
-    {
-      "symbol": "DELL",
-      "company_name": "Dell Technologies",
-      "mention_count": 1,
-      "example_headline": "Jim Cramer Named His Buy-the-Dip Price for Dell Stock"
-    },
-    {
-      "symbol": "APH",
-      "company_name": "Amphenol",
-      "mention_count": 1,
-      "example_headline": "Why Jim Cramer Favors Corning Over Amphenol for Fiber"
-    },
-    {
-      "symbol": "GLW",
-      "company_name": "Corning Inc.",
-      "mention_count": 1,
-      "example_headline": "Why Jim Cramer Favors Corning Over Amphenol for Fiber"
-    },
-    {
-      "symbol": "AKAM",
-      "company_name": "Akamai Technologies",
-      "mention_count": 1,
-      "example_headline": "Jim Cramer Backs Akamai Stock as Anthropic Spending Comes First"
-    },
-    {
-      "symbol": "Q",
-      "company_name": "Qnity Electronics",
-      "mention_count": 1,
-      "example_headline": "Jim Cramer’s Case for Qnity Electronics Goes Beyond AI"
+      "example_headline": "In November, she nailed the market bottom; Now the former Goldman Sachs analyst has another gutsy call on stocks"
     }
   ]
 }
