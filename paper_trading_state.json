@@ -26,7 +26,7 @@
     "in_position": true,
     "entry_price": 53.316645915985106,
     "entry_date": "2026-11-20",
-    "highest_since_entry": 59.13999938964844,
+    "highest_since_entry": 59.15999984741211,
     "position_fraction": 0.20762821250856667
   },
   "INTC": {
@@ -859,5 +859,32 @@
     "entry_date": "2026-11-24",
     "highest_since_entry": 170.14999389648438,
     "position_fraction": 0.13745925139386314
+  },
+  "NLY": {
+    "in_position": false
+  },
+  "JBS": {
+    "in_position": true,
+    "entry_price": 12.776385457992554,
+    "entry_date": "2026-11-30",
+    "highest_since_entry": 12.770000457763672,
+    "position_fraction": 0.16302369910010361
+  },
+  "SMMT": {
+    "in_position": false
+  },
+  "WY": {
+    "in_position": true,
+    "entry_price": 20.820404465675352,
+    "entry_date": "2026-11-30",
+    "highest_since_entry": 20.809999465942383,
+    "position_fraction": 0.24585654564659729
+  },
+  "GEN": {
+    "in_position": true,
+    "entry_price": 30.014999999999997,
+    "entry_date": "2026-11-30",
+    "highest_since_entry": 30.0,
+    "position_fraction": 0.18879979025909474
   }
 }
