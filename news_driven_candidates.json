@@ -1,24 +1,60 @@
 {
-  "scanned_at": "2026-12-01 00:57:58",
+  "scanned_at": "2026-12-02 10:04:10",
   "news_count": 30,
   "candidates": [
     {
       "symbol": "NVDA",
       "company_name": "Nvidia",
-      "mention_count": 6,
-      "example_headline": "Wall Street goes Cyber Monday shopping for chip stocks — just not Nvidia"
+      "mention_count": 7,
+      "example_headline": "Is Jensen Huang Nvidia's biggest risk?"
     },
     {
-      "symbol": "AVGO",
-      "company_name": "Broadcom",
-      "mention_count": 1,
-      "example_headline": "Wall Street goes Cyber Monday shopping for chip stocks — just not Nvidia"
+      "symbol": "BRK-B",
+      "company_name": "Berkshire Hathaway",
+      "mention_count": 3,
+      "example_headline": "Stock market today: Dow, S&P 500, Nasdaq futures waver as investors mourn Warren Buffett, AI rally comes under pressure"
     },
     {
-      "symbol": "GS",
-      "company_name": "Goldman Sachs",
+      "symbol": "AME",
+      "company_name": "Ametek",
+      "mention_count": 2,
+      "example_headline": "The Zacks Analyst Blog Highlights Hewlett Packard, AMETEK, Expeditors International, MACOM Tech and MKS"
+    },
+    {
+      "symbol": "EXPD",
+      "company_name": "Expeditors International",
+      "mention_count": 2,
+      "example_headline": "The Zacks Analyst Blog Highlights Hewlett Packard, AMETEK, Expeditors International, MACOM Tech and MKS"
+    },
+    {
+      "symbol": "HPE",
+      "company_name": "Hewlett Packard Enterprise",
+      "mention_count": 2,
+      "example_headline": "The Zacks Analyst Blog Highlights Hewlett Packard, AMETEK, Expeditors International, MACOM Tech and MKS"
+    },
+    {
+      "symbol": "ADP",
+      "company_name": "Automatic Data Processing",
+      "mention_count": 2,
+      "example_headline": "Stock Market: Will S&P 500 Open Up or Down Today?"
+    },
+    {
+      "symbol": "ORCL",
+      "company_name": "Oracle Corporation",
       "mention_count": 1,
-      "example_headline": "In November, she nailed the market bottom; Now the former Goldman Sachs analyst has another gutsy call on stocks"
+      "example_headline": "Warren Buffett beat the US stock market for decades: Five things to remember"
+    },
+    {
+      "symbol": "TECH",
+      "company_name": "Bio-Techne",
+      "mention_count": 1,
+      "example_headline": "S And P 500 Entry Is Altering The Investment Case For Rocket Companies (RKT)?"
+    },
+    {
+      "symbol": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "mention_count": 1,
+      "example_headline": "Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me"
     }
   ]
 }
