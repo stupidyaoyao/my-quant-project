@@ -26,7 +26,7 @@
     "in_position": true,
     "entry_price": 53.316645915985106,
     "entry_date": "2026-11-20",
-    "highest_since_entry": 59.15999984741211,
+    "highest_since_entry": 60.20000076293945,
     "position_fraction": 0.20762821250856667
   },
   "INTC": {
@@ -241,7 +241,7 @@
     "in_position": true,
     "entry_price": 15.30765019083023,
     "entry_date": "2026-11-25",
-    "highest_since_entry": 15.300000190734863,
+    "highest_since_entry": 15.609999656677246,
     "position_fraction": 0.15864908427392285
   },
   "SNAP": {
@@ -438,11 +438,7 @@
     "position_fraction": 0.08030059769416077
   },
   "DV": {
-    "in_position": true,
-    "entry_price": 13.216605038166046,
-    "entry_date": "2026-08-07",
-    "highest_since_entry": 13.210000038146973,
-    "position_fraction": 0.14863577465992406
+    "in_position": false
   },
   "ABCL": {
     "in_position": true,
@@ -483,7 +479,11 @@
     "position_fraction": 0.06749246665423198
   },
   "PCG": {
-    "in_position": false
+    "in_position": true,
+    "entry_price": 14.66883072710037,
+    "entry_date": "2026-12-02",
+    "highest_since_entry": 14.661499977111816,
+    "position_fraction": 0.29177099194006667
   },
   "NKE": {
     "in_position": true,
@@ -755,7 +755,11 @@
     "in_position": false
   },
   "ADT": {
-    "in_position": false
+    "in_position": true,
+    "entry_price": 9.934965305328369,
+    "entry_date": "2026-12-02",
+    "highest_since_entry": 9.930000305175781,
+    "position_fraction": 1.0
   },
   "GOOG": {
     "in_position": false
@@ -827,7 +831,7 @@
     "in_position": true,
     "entry_price": 15.027510457992554,
     "entry_date": "2026-11-18",
-    "highest_since_entry": 15.020000457763672,
+    "highest_since_entry": 15.039999961853027,
     "position_fraction": 1.0
   },
   "MDLN": {
