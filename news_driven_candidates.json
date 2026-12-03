@@ -1,60 +1,54 @@
 {
-  "scanned_at": "2026-12-02 10:04:10",
+  "scanned_at": "2026-12-03 14:26:12",
   "news_count": 30,
   "candidates": [
     {
       "symbol": "NVDA",
       "company_name": "Nvidia",
-      "mention_count": 7,
-      "example_headline": "Is Jensen Huang Nvidia's biggest risk?"
+      "mention_count": 20,
+      "example_headline": "Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)"
+    },
+    {
+      "symbol": "CRM",
+      "company_name": "Salesforce",
+      "mention_count": 3,
+      "example_headline": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing"
     },
     {
       "symbol": "BRK-B",
       "company_name": "Berkshire Hathaway",
-      "mention_count": 3,
-      "example_headline": "Stock market today: Dow, S&P 500, Nasdaq futures waver as investors mourn Warren Buffett, AI rally comes under pressure"
-    },
-    {
-      "symbol": "AME",
-      "company_name": "Ametek",
       "mention_count": 2,
-      "example_headline": "The Zacks Analyst Blog Highlights Hewlett Packard, AMETEK, Expeditors International, MACOM Tech and MKS"
+      "example_headline": "Does value investing have a future without Warren Buffett?"
     },
     {
-      "symbol": "EXPD",
-      "company_name": "Expeditors International",
-      "mention_count": 2,
-      "example_headline": "The Zacks Analyst Blog Highlights Hewlett Packard, AMETEK, Expeditors International, MACOM Tech and MKS"
-    },
-    {
-      "symbol": "HPE",
-      "company_name": "Hewlett Packard Enterprise",
-      "mention_count": 2,
-      "example_headline": "The Zacks Analyst Blog Highlights Hewlett Packard, AMETEK, Expeditors International, MACOM Tech and MKS"
-    },
-    {
-      "symbol": "ADP",
-      "company_name": "Automatic Data Processing",
-      "mention_count": 2,
-      "example_headline": "Stock Market: Will S&P 500 Open Up or Down Today?"
-    },
-    {
-      "symbol": "ORCL",
-      "company_name": "Oracle Corporation",
+      "symbol": "VRT",
+      "company_name": "Vertiv",
       "mention_count": 1,
-      "example_headline": "Warren Buffett beat the US stock market for decades: Five things to remember"
+      "example_headline": "Is Vertiv Stock Still A Buy After Its Slide?"
     },
     {
-      "symbol": "TECH",
-      "company_name": "Bio-Techne",
+      "symbol": "SYK",
+      "company_name": "Stryker Corporation",
       "mention_count": 1,
-      "example_headline": "S And P 500 Entry Is Altering The Investment Case For Rocket Companies (RKT)?"
+      "example_headline": "What Would A Short Seller Say About Stryker Now?"
     },
     {
-      "symbol": "TSLA",
-      "company_name": "Tesla, Inc.",
+      "symbol": "INTC",
+      "company_name": "Intel",
       "mention_count": 1,
-      "example_headline": "Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me"
+      "example_headline": "Premarket movers: Snowflake, Five Below jump; C3.ai,  American Eagle fall"
+    },
+    {
+      "symbol": "COIN",
+      "company_name": "Coinbase",
+      "mention_count": 1,
+      "example_headline": "Strategy, Coinbase, Nvidia, Salesforce, and More Stocks That Explain Today’s Market"
+    },
+    {
+      "symbol": "TGT",
+      "company_name": "Target Corporation",
+      "mention_count": 1,
+      "example_headline": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches."
     }
   ]
 }
