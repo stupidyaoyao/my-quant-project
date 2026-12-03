@@ -527,11 +527,7 @@
     "position_fraction": 0.7134935719302996
   },
   "MSTR": {
-    "in_position": true,
-    "entry_price": 137.4686938934326,
-    "entry_date": "2026-08-27",
-    "highest_since_entry": 144.82000732421875,
-    "position_fraction": 0.11925972060039372
+    "in_position": false
   },
   "WMT": {
     "in_position": false
@@ -828,11 +824,7 @@
     "position_fraction": 0.14892318704820898
   },
   "AES": {
-    "in_position": true,
-    "entry_price": 15.027510457992554,
-    "entry_date": "2026-11-18",
-    "highest_since_entry": 15.039999961853027,
-    "position_fraction": 1.0
+    "in_position": false
   },
   "MDLN": {
     "in_position": true,
