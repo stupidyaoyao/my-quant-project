@@ -1,108 +1,134 @@
 {
-  "scanned_at": "2026-12-02 10:38:25",
+  "scanned_at": "2026-12-03 14:56:27",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "MTZ",
-      "price": 181.93,
-      "gap_pct": 13.97,
-      "premarket_volume": 2697107,
+      "symbol": "NTSK",
+      "price": 36.65,
+      "gap_pct": 29.4,
+      "premarket_volume": 6864491,
       "is_premarket_data": false,
-      "catalyst": "Bipartisan Energy Bill Has Many Winners",
+      "catalyst": "Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
       "headlines": [
-        "Bipartisan Energy Bill Has Many Winners",
-        "MasTec (MTZ) Returns To Bond Markets As Undervalued Case Holds"
+        "Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
+        "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing"
       ]
     },
     {
       "rank": 2,
-      "symbol": "BHF",
-      "price": 44.68,
-      "gap_pct": 11.34,
-      "premarket_volume": 2121295,
+      "symbol": "LSCC",
+      "price": 146.83,
+      "gap_pct": 20.43,
+      "premarket_volume": 1992358,
       "is_premarket_data": false,
-      "catalyst": "David Einhorn Stock Portfolio: Top 5 Stock Picks for 2027",
+      "catalyst": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
       "headlines": [
-        "David Einhorn Stock Portfolio: Top 5 Stock Picks for 2027",
-        "The 5 Best Stocks in David Einhorn’s Portfolio"
+        "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
+        "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average"
       ]
     },
     {
       "rank": 3,
-      "symbol": "SEI",
-      "price": 71.0,
-      "gap_pct": 9.72,
-      "premarket_volume": 3298165,
+      "symbol": "PANW",
+      "price": 461.01,
+      "gap_pct": 13.93,
+      "premarket_volume": 4561840,
       "is_premarket_data": false,
-      "catalyst": "Solaris Energy Infrastructure (SEI) Stock Looks Undervalued As Its Five Year Run Continues",
+      "catalyst": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
       "headlines": [
-        "Solaris Energy Infrastructure (SEI) Stock Looks Undervalued As Its Five Year Run Continues",
-        "Musk Plugs Colossus 2 Into TVA at “Half a Megavolt.” Solaris Has a Big Problem"
+        "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
+        "Bitcoin falls, cybersecurity and quantum rise as encryption fears ripple through crypto market: AlphaCheck"
       ]
     },
     {
       "rank": 4,
-      "symbol": "SANM",
-      "price": 165.77,
-      "gap_pct": 9.46,
-      "premarket_volume": 823044,
+      "symbol": "FFIV",
+      "price": 376.38,
+      "gap_pct": 13.46,
+      "premarket_volume": 576214,
       "is_premarket_data": false,
-      "catalyst": "3 Top-Ranked Tech Stocks Trading at a Discount to Buy Now",
+      "catalyst": "CRWD Stock Rises 32% in 6 Months: Should You Buy, Sell or Hold?",
       "headlines": [
-        "3 Top-Ranked Tech Stocks Trading at a Discount to Buy Now",
-        "Can TTM Technologies $2B Defense Backlog Drive Sustainable Growth Ahead?"
+        "CRWD Stock Rises 32% in 6 Months: Should You Buy, Sell or Hold?",
+        "Quantum Computing Risk Is Putting Cloudflare Stock And Cybersecurity Shares On The Radar"
       ]
     },
     {
       "rank": 5,
-      "symbol": "ATEX",
-      "price": 105.03,
-      "gap_pct": 9.43,
-      "premarket_volume": 434202,
+      "symbol": "ZS",
+      "price": 298.4,
+      "gap_pct": 12.63,
+      "premarket_volume": 1816873,
       "is_premarket_data": false,
-      "catalyst": "Anterix and NextNav Stocks Soar as SpaceX Goes Spectrum Shopping",
+      "catalyst": "Almost Half of the Cyberattacks CrowdStrike Tracks Are Now AI-Assisted, Says Its CEO",
       "headlines": [
-        "Anterix and NextNav Stocks Soar as SpaceX Goes Spectrum Shopping",
-        "ATEX Stock Jumps After SpaceX Reportedly Eyes 900 MHz Spectrum For Direct-To-Device Expansion; Alternative Target NN Climbs Double Digits"
+        "Almost Half of the Cyberattacks CrowdStrike Tracks Are Now AI-Assisted, Says Its CEO",
+        "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears"
       ]
     },
     {
       "rank": 6,
-      "symbol": "DIOD",
-      "price": 90.35,
-      "gap_pct": 8.49,
-      "premarket_volume": 595130,
+      "symbol": "NET",
+      "price": 370.85,
+      "gap_pct": 12.44,
+      "premarket_volume": 2137324,
       "is_premarket_data": false,
-      "catalyst": "Wall Street Analysts See a 45.77% Upside in Diodes (DIOD): Can the Stock Really Move This High?",
+      "catalyst": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
       "headlines": [
-        "Wall Street Analysts See a 45.77% Upside in Diodes (DIOD): Can the Stock Really Move This High?",
-        "FormFactor And 2 Other AI Chip Stocks To Watch"
+        "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
+        "Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)"
       ]
     },
     {
       "rank": 7,
-      "symbol": "LGN",
-      "price": 38.79,
-      "gap_pct": 8.26,
-      "premarket_volume": 1331467,
+      "symbol": "BIIB",
+      "price": 291.92,
+      "gap_pct": 12.42,
+      "premarket_volume": 1208373,
       "is_premarket_data": false,
-      "catalyst": "Legence Corp (LGN) Stock Is Up 12.8% Today Without Company News",
+      "catalyst": "Why Mixed Lupus Data Sent Biogen Stock Flying To Its Highest Point In 2026",
       "headlines": [
-        "Legence Corp (LGN) Stock Is Up 12.8% Today Without Company News",
-        "3 HVAC Stocks With Pricing Power as Heating Costs Rise"
+        "Why Mixed Lupus Data Sent Biogen Stock Flying To Its Highest Point In 2026",
+        "BIIB Stock On Track To Hit Over 3-Year Highs After Biogen’s Skin Lupus Trial Shows Promise"
       ]
     },
     {
       "rank": 8,
-      "symbol": "MYRG",
-      "price": 300.96,
-      "gap_pct": 7.67,
-      "premarket_volume": 226139,
+      "symbol": "CRWD",
+      "price": 268.75,
+      "gap_pct": 12.33,
+      "premarket_volume": 5992374,
       "is_premarket_data": false,
-      "catalyst": "MYR Group (MYRG) Stock Looks Fairly Priced Despite Its 153% Run",
+      "catalyst": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
       "headlines": [
-        "MYR Group (MYRG) Stock Looks Fairly Priced Despite Its 153% Run",
-        "Is Consolidated Edison (ED) Stock Outpacing Its Utilities Peers This Year?"
+        "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
+        "Bitcoin falls, cybersecurity and quantum rise as encryption fears ripple through crypto market: AlphaCheck"
+      ]
+    },
+    {
+      "rank": 9,
+      "symbol": "QNT",
+      "price": 49.3,
+      "gap_pct": 12.06,
+      "premarket_volume": 2539265,
+      "is_premarket_data": false,
+      "catalyst": "Quantum stocks surge as encryption risk fears grip crypto market",
+      "headlines": [
+        "Quantum stocks surge as encryption risk fears grip crypto market",
+        "Encryption Panic Proves Quantum Is No Longer Theory—and Lights a Fire Under the Stocks"
+      ]
+    },
+    {
+      "rank": 10,
+      "symbol": "OKTA",
+      "price": 235.09,
+      "gap_pct": 11.76,
+      "premarket_volume": 1251990,
+      "is_premarket_data": false,
+      "catalyst": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
+      "headlines": [
+        "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
+        "Strategy, Coinbase, Nvidia, Salesforce, and More Stocks That Explain Today’s Market"
       ]
     }
   ]
