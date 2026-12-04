@@ -1,134 +1,134 @@
 {
-  "scanned_at": "2026-12-03 14:56:27",
+  "scanned_at": "2026-12-04 20:39:40",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "NTSK",
-      "price": 36.65,
-      "gap_pct": 29.4,
-      "premarket_volume": 6864491,
+      "symbol": "ATRC",
+      "price": 65.92,
+      "gap_pct": 23.7,
+      "premarket_volume": 1856083,
       "is_premarket_data": false,
-      "catalyst": "Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
+      "catalyst": "AtriCure shares rally as Edwards Lifesciences halts ECLIPTIS rollout",
       "headlines": [
-        "Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
-        "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing"
+        "AtriCure shares rally as Edwards Lifesciences halts ECLIPTIS rollout",
+        "AtriCure, Inc. (ATRC) Nearly Doubled in Q3: Is More Upside Ahead for the Stock?"
       ]
     },
     {
       "rank": 2,
-      "symbol": "LSCC",
-      "price": 146.83,
-      "gap_pct": 20.43,
-      "premarket_volume": 1992358,
+      "symbol": "S",
+      "price": 32.15,
+      "gap_pct": 20.94,
+      "premarket_volume": 34729658,
       "is_premarket_data": false,
-      "catalyst": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
+      "catalyst": "SentinelOne Poised for Sustained Growth Amid Solid Cybersecurity Demand, Wedbush Says",
       "headlines": [
-        "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
-        "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average"
+        "SentinelOne Poised for Sustained Growth Amid Solid Cybersecurity Demand, Wedbush Says",
+        "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)"
       ]
     },
     {
       "rank": 3,
-      "symbol": "PANW",
-      "price": 461.01,
-      "gap_pct": 13.93,
-      "premarket_volume": 4561840,
+      "symbol": "DOCU",
+      "price": 88.0,
+      "gap_pct": 14.7,
+      "premarket_volume": 8368928,
       "is_premarket_data": false,
-      "catalyst": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
+      "catalyst": "DocuSign Jumped 14% After Earnings. Here’s How Much That Move Was Worth to WCLD",
       "headlines": [
-        "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
-        "Bitcoin falls, cybersecurity and quantum rise as encryption fears ripple through crypto market: AlphaCheck"
+        "DocuSign Jumped 14% After Earnings. Here’s How Much That Move Was Worth to WCLD",
+        "DocuSign’s agreement management tools gain traction, but Yorkville Ives sticks with neutral stance"
       ]
     },
     {
       "rank": 4,
-      "symbol": "FFIV",
-      "price": 376.38,
-      "gap_pct": 13.46,
-      "premarket_volume": 576214,
+      "symbol": "VSXY",
+      "price": 75.72,
+      "gap_pct": 9.33,
+      "premarket_volume": 3374597,
       "is_premarket_data": false,
-      "catalyst": "CRWD Stock Rises 32% in 6 Months: Should You Buy, Sell or Hold?",
+      "catalyst": "Victoria's Secret's Strong Sales Growth Offset by Cost Pressures, UBS Says",
       "headlines": [
-        "CRWD Stock Rises 32% in 6 Months: Should You Buy, Sell or Hold?",
-        "Quantum Computing Risk Is Putting Cloudflare Stock And Cybersecurity Shares On The Radar"
+        "Victoria's Secret's Strong Sales Growth Offset by Cost Pressures, UBS Says",
+        "Victoria’s Secret Stock Crashes 28% as It Shuts Down Adore Me"
       ]
     },
     {
       "rank": 5,
-      "symbol": "ZS",
-      "price": 298.4,
-      "gap_pct": 12.63,
-      "premarket_volume": 1816873,
+      "symbol": "TTAN",
+      "price": 77.94,
+      "gap_pct": 9.28,
+      "premarket_volume": 1684231,
       "is_premarket_data": false,
-      "catalyst": "Almost Half of the Cyberattacks CrowdStrike Tracks Are Now AI-Assisted, Says Its CEO",
+      "catalyst": "ServiceTitan (TTAN) Q3 2027 Earnings Call Transcript",
       "headlines": [
-        "Almost Half of the Cyberattacks CrowdStrike Tracks Are Now AI-Assisted, Says Its CEO",
-        "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears"
+        "ServiceTitan (TTAN) Q3 2027 Earnings Call Transcript",
+        "ServiceTitan Inc (TTAN) (Q3 2027) Earnings Call Highlights: Record Free Cash Flow, Raised Max ..."
       ]
     },
     {
       "rank": 6,
-      "symbol": "NET",
-      "price": 370.85,
-      "gap_pct": 12.44,
-      "premarket_volume": 2137324,
+      "symbol": "AKAM",
+      "price": 109.67,
+      "gap_pct": 8.11,
+      "premarket_volume": 6876340,
       "is_premarket_data": false,
-      "catalyst": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
+      "catalyst": "Akamai’s Anthropic Deal Made It an AI Stock, Encryption Panic Made It a Buy",
       "headlines": [
-        "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
-        "Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)"
+        "Akamai’s Anthropic Deal Made It an AI Stock, Encryption Panic Made It a Buy",
+        "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls"
       ]
     },
     {
       "rank": 7,
-      "symbol": "BIIB",
-      "price": 291.92,
-      "gap_pct": 12.42,
-      "premarket_volume": 1208373,
+      "symbol": "FTNT",
+      "price": 177.92,
+      "gap_pct": 8.11,
+      "premarket_volume": 6247837,
       "is_premarket_data": false,
-      "catalyst": "Why Mixed Lupus Data Sent Biogen Stock Flying To Its Highest Point In 2026",
+      "catalyst": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)",
       "headlines": [
-        "Why Mixed Lupus Data Sent Biogen Stock Flying To Its Highest Point In 2026",
-        "BIIB Stock On Track To Hit Over 3-Year Highs After Biogen’s Skin Lupus Trial Shows Promise"
+        "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)",
+        "Why Cybersecurity Stocks Surged Thursday, and Why the Premium May Be Worth It"
       ]
     },
     {
       "rank": 8,
-      "symbol": "CRWD",
-      "price": 268.75,
-      "gap_pct": 12.33,
-      "premarket_volume": 5992374,
+      "symbol": "DFTX",
+      "price": 36.23,
+      "gap_pct": 8.07,
+      "premarket_volume": 1728199,
       "is_premarket_data": false,
-      "catalyst": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
+      "catalyst": "Definium Therapeutics Eyes 2027 FDA Filing for LSD-Based Drug, Weighs Two Treatment Paths",
       "headlines": [
-        "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
-        "Bitcoin falls, cybersecurity and quantum rise as encryption fears ripple through crypto market: AlphaCheck"
+        "Definium Therapeutics Eyes 2027 FDA Filing for LSD-Based Drug, Weighs Two Treatment Paths",
+        "Definium Therapeutics: 3 Key Takeaways for Long-Term Investors"
       ]
     },
     {
       "rank": 9,
-      "symbol": "QNT",
-      "price": 49.3,
-      "gap_pct": 12.06,
-      "premarket_volume": 2539265,
+      "symbol": "PBLS",
+      "price": 42.15,
+      "gap_pct": 6.79,
+      "premarket_volume": 525124,
       "is_premarket_data": false,
-      "catalyst": "Quantum stocks surge as encryption risk fears grip crypto market",
+      "catalyst": "Parabilis Medicines (PBLS) Stock Is Up 12.2% Today Without Company News",
       "headlines": [
-        "Quantum stocks surge as encryption risk fears grip crypto market",
-        "Encryption Panic Proves Quantum Is No Longer Theory—and Lights a Fire Under the Stocks"
+        "Parabilis Medicines (PBLS) Stock Is Up 12.2% Today Without Company News",
+        "Does Parabilis Medicines (PBLS) Have the Potential to Rally 44.11% as Wall Street Analysts Expect?"
       ]
     },
     {
       "rank": 10,
-      "symbol": "OKTA",
-      "price": 235.09,
-      "gap_pct": 11.76,
-      "premarket_volume": 1251990,
+      "symbol": "ETON",
+      "price": 71.96,
+      "gap_pct": 6.62,
+      "premarket_volume": 1264674,
       "is_premarket_data": false,
-      "catalyst": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
+      "catalyst": "Immunovant Stock Rises 37.4% in a Month: What Is Driving the Rally?",
       "headlines": [
-        "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
-        "Strategy, Coinbase, Nvidia, Salesforce, and More Stocks That Explain Today’s Market"
+        "Immunovant Stock Rises 37.4% in a Month: What Is Driving the Rally?",
+        "Ardelyx Stock Jumps 10.5% on Restructuring & Cost-Cutting Measures"
       ]
     }
   ]
