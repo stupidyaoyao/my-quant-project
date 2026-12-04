@@ -1,54 +1,48 @@
 {
-  "scanned_at": "2026-12-03 14:26:12",
+  "scanned_at": "2026-12-04 20:17:05",
   "news_count": 30,
   "candidates": [
     {
       "symbol": "NVDA",
       "company_name": "Nvidia",
-      "mention_count": 20,
-      "example_headline": "Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)"
+      "mention_count": 9,
+      "example_headline": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)"
     },
     {
-      "symbol": "CRM",
-      "company_name": "Salesforce",
+      "symbol": "FTNT",
+      "company_name": "Fortinet",
       "mention_count": 3,
-      "example_headline": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing"
-    },
-    {
-      "symbol": "BRK-B",
-      "company_name": "Berkshire Hathaway",
-      "mention_count": 2,
-      "example_headline": "Does value investing have a future without Warren Buffett?"
-    },
-    {
-      "symbol": "VRT",
-      "company_name": "Vertiv",
-      "mention_count": 1,
-      "example_headline": "Is Vertiv Stock Still A Buy After Its Slide?"
-    },
-    {
-      "symbol": "SYK",
-      "company_name": "Stryker Corporation",
-      "mention_count": 1,
-      "example_headline": "What Would A Short Seller Say About Stryker Now?"
+      "example_headline": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)"
     },
     {
       "symbol": "INTC",
       "company_name": "Intel",
-      "mention_count": 1,
-      "example_headline": "Premarket movers: Snowflake, Five Below jump; C3.ai,  American Eagle fall"
-    },
-    {
-      "symbol": "COIN",
-      "company_name": "Coinbase",
-      "mention_count": 1,
-      "example_headline": "Strategy, Coinbase, Nvidia, Salesforce, and More Stocks That Explain Today’s Market"
+      "mention_count": 2,
+      "example_headline": "Stock market today: Soft jobs report surprises, Nasdaq leads Dow, S&P 500 lower as OpenAI report revives AI fears"
     },
     {
       "symbol": "TGT",
       "company_name": "Target Corporation",
+      "mention_count": 2,
+      "example_headline": "Nvidia Shares Lead Renewed Slide in Tech Shares"
+    },
+    {
+      "symbol": "WMT",
+      "company_name": "Walmart",
       "mention_count": 1,
-      "example_headline": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches."
+      "example_headline": "Prediction: Walmart Will Beat the S&P 500 for the Fourth Consecutive Year in 2027"
+    },
+    {
+      "symbol": "AMD",
+      "company_name": "Advanced Micro Devices",
+      "mention_count": 1,
+      "example_headline": "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off"
+    },
+    {
+      "symbol": "AMAT",
+      "company_name": "Applied Materials",
+      "mention_count": 1,
+      "example_headline": "Applied Materials Stocks Fall 6.32% Despite Record $34.45 Billion Fiscal Year"
     }
   ]
 }
