@@ -1,48 +1,66 @@
 {
-  "scanned_at": "2026-12-04 20:17:05",
+  "scanned_at": "2026-12-08 01:13:45",
   "news_count": 30,
   "candidates": [
     {
       "symbol": "NVDA",
       "company_name": "Nvidia",
-      "mention_count": 9,
-      "example_headline": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)"
+      "mention_count": 15,
+      "example_headline": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers"
     },
     {
-      "symbol": "FTNT",
-      "company_name": "Fortinet",
+      "symbol": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "mention_count": 5,
+      "example_headline": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers"
+    },
+    {
+      "symbol": "CRWD",
+      "company_name": "CrowdStrike",
       "mention_count": 3,
-      "example_headline": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)"
+      "example_headline": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers"
     },
     {
-      "symbol": "INTC",
-      "company_name": "Intel",
+      "symbol": "MSFT",
+      "company_name": "Microsoft",
       "mention_count": 2,
-      "example_headline": "Stock market today: Soft jobs report surprises, Nasdaq leads Dow, S&P 500 lower as OpenAI report revives AI fears"
+      "example_headline": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla —  NVDA, TSLA, SPCX, MSFT In Focus"
     },
     {
-      "symbol": "TGT",
-      "company_name": "Target Corporation",
+      "symbol": "CMCSA",
+      "company_name": "Comcast",
       "mention_count": 2,
-      "example_headline": "Nvidia Shares Lead Renewed Slide in Tech Shares"
+      "example_headline": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference"
     },
     {
-      "symbol": "WMT",
-      "company_name": "Walmart",
+      "symbol": "WFC",
+      "company_name": "Wells Fargo",
       "mention_count": 1,
-      "example_headline": "Prediction: Walmart Will Beat the S&P 500 for the Fourth Consecutive Year in 2027"
+      "example_headline": "Wells Fargo Eyes Fifth Straight Year of Gains for S&P 500 In 2027, Expects Bull Market To Continue"
     },
     {
-      "symbol": "AMD",
-      "company_name": "Advanced Micro Devices",
+      "symbol": "MS",
+      "company_name": "Morgan Stanley",
       "mention_count": 1,
-      "example_headline": "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off"
+      "example_headline": "AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley's Caron"
     },
     {
-      "symbol": "AMAT",
-      "company_name": "Applied Materials",
+      "symbol": "LEN",
+      "company_name": "Lennar",
       "mention_count": 1,
-      "example_headline": "Applied Materials Stocks Fall 6.32% Despite Record $34.45 Billion Fiscal Year"
+      "example_headline": "Here's Why Lennar (LEN) Fell More Than Broader Market"
+    },
+    {
+      "symbol": "ACN",
+      "company_name": "Accenture",
+      "mention_count": 1,
+      "example_headline": "Here's Why Accenture (ACN) Fell More Than Broader Market"
+    },
+    {
+      "symbol": "MRVL",
+      "company_name": "Marvell Technology",
+      "mention_count": 1,
+      "example_headline": "2 AI Stocks to Buy After Earnings: MRVL, NTAP"
     }
   ]
 }
