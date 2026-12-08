@@ -1,66 +1,66 @@
 {
-  "scanned_at": "2026-12-08 01:13:45",
+  "scanned_at": "2026-12-08 23:04:03",
   "news_count": 30,
   "candidates": [
     {
       "symbol": "NVDA",
       "company_name": "Nvidia",
-      "mention_count": 15,
-      "example_headline": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers"
+      "mention_count": 7,
+      "example_headline": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead"
     },
     {
-      "symbol": "TSLA",
-      "company_name": "Tesla, Inc.",
-      "mention_count": 5,
-      "example_headline": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers"
-    },
-    {
-      "symbol": "CRWD",
-      "company_name": "CrowdStrike",
+      "symbol": "CHTR",
+      "company_name": "Charter Communications",
       "mention_count": 3,
-      "example_headline": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers"
+      "example_headline": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing"
     },
     {
       "symbol": "MSFT",
       "company_name": "Microsoft",
-      "mention_count": 2,
-      "example_headline": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla —  NVDA, TSLA, SPCX, MSFT In Focus"
+      "mention_count": 3,
+      "example_headline": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing"
     },
     {
-      "symbol": "CMCSA",
-      "company_name": "Comcast",
+      "symbol": "JNJ",
+      "company_name": "Johnson & Johnson",
       "mention_count": 2,
-      "example_headline": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference"
+      "example_headline": "J&J Issues Mixed Profit Outlook, But Eyes Four $15-Billion Drugs"
+    },
+    {
+      "symbol": "INTC",
+      "company_name": "Intel",
+      "mention_count": 2,
+      "example_headline": "U.S. Stocks Up Ahead of Fed Decision"
+    },
+    {
+      "symbol": "PHM",
+      "company_name": "PulteGroup",
+      "mention_count": 2,
+      "example_headline": "PulteGroup (PHM) Stock Sinks As Market Gains: Here's Why"
+    },
+    {
+      "symbol": "KHC",
+      "company_name": "Kraft Heinz",
+      "mention_count": 1,
+      "example_headline": "Meet the Dividend Stock I'm Putting My Last $1,000 of 2026 Into"
+    },
+    {
+      "symbol": "PGR",
+      "company_name": "Progressive Corporation",
+      "mention_count": 1,
+      "example_headline": "Progressive (PGR) Surpasses Market Returns: Some Facts Worth Knowing"
     },
     {
       "symbol": "WFC",
       "company_name": "Wells Fargo",
       "mention_count": 1,
-      "example_headline": "Wells Fargo Eyes Fifth Straight Year of Gains for S&P 500 In 2027, Expects Bull Market To Continue"
+      "example_headline": "Wells Fargo (WFC) Stock Dips While Market Gains: Key Facts"
     },
     {
-      "symbol": "MS",
-      "company_name": "Morgan Stanley",
+      "symbol": "T",
+      "company_name": "AT&T",
       "mention_count": 1,
-      "example_headline": "AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley's Caron"
-    },
-    {
-      "symbol": "LEN",
-      "company_name": "Lennar",
-      "mention_count": 1,
-      "example_headline": "Here's Why Lennar (LEN) Fell More Than Broader Market"
-    },
-    {
-      "symbol": "ACN",
-      "company_name": "Accenture",
-      "mention_count": 1,
-      "example_headline": "Here's Why Accenture (ACN) Fell More Than Broader Market"
-    },
-    {
-      "symbol": "MRVL",
-      "company_name": "Marvell Technology",
-      "mention_count": 1,
-      "example_headline": "2 AI Stocks to Buy After Earnings: MRVL, NTAP"
+      "example_headline": "Stock Market Today, Dec. 8: AT&T Holds Steady After Raising 2026 Adjusted EBITDA Growth Outlook"
     }
   ]
 }
