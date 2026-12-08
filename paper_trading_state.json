@@ -258,11 +258,7 @@
     "position_fraction": 0.13914327015969705
   },
   "GRAB": {
-    "in_position": true,
-    "entry_price": 2.8114049427509307,
-    "entry_date": "2026-11-23",
-    "highest_since_entry": 2.869999885559082,
-    "position_fraction": 0.12371068207015543
+    "in_position": false
   },
   "AMC": {
     "in_position": true,
@@ -320,7 +316,11 @@
     "in_position": false
   },
   "CMCSA": {
-    "in_position": false
+    "in_position": true,
+    "entry_price": 25.172579847335815,
+    "entry_date": "2026-12-07",
+    "highest_since_entry": 25.15999984741211,
+    "position_fraction": 0.2398636892559759
   },
   "VZ": {
     "in_position": false
