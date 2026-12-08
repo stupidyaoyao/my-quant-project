@@ -1,131 +1,134 @@
 {
-  "scanned_at": "2026-12-08 01:46:25",
+  "scanned_at": "2026-12-08 23:26:46",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "AGXI",
-      "price": 130.0,
-      "gap_pct": 480.88,
-      "premarket_volume": 104404,
+      "symbol": "FRHC",
+      "price": 172.6,
+      "gap_pct": 20.68,
+      "premarket_volume": 582616,
       "is_premarket_data": false,
-      "catalyst": null,
-      "headlines": []
+      "catalyst": "The Chess Kingpin Accused of Masterminding a $4 Billion Fraud",
+      "headlines": [
+        "The Chess Kingpin Accused of Masterminding a $4 Billion Fraud",
+        "Kazakhstan's Freedom Holding says chip deal with Nvidia on track"
+      ]
     },
     {
       "rank": 2,
-      "symbol": "MOD",
-      "price": 189.06,
-      "gap_pct": 32.59,
-      "premarket_volume": 9542491,
+      "symbol": "MANU",
+      "price": 24.26,
+      "gap_pct": 13.9,
+      "premarket_volume": 4190698,
       "is_premarket_data": false,
-      "catalyst": "Modexus stock soars on report that Samsung is nearing a $15B purchase of the HVAC company",
+      "catalyst": "Manchester United Scores Breakout On Saudi Arabia Takeover Reports",
       "headlines": [
-        "Modexus stock soars on report that Samsung is nearing a $15B purchase of the HVAC company",
-        "Stocks to Watch Recap: Nvidia, Micron, TSMC"
+        "Manchester United Scores Breakout On Saudi Arabia Takeover Reports",
+        "Manchester United Stock Surges as Saudi Takeover Interest Puts $10 Billion Valuation in Play"
       ]
     },
     {
       "rank": 3,
-      "symbol": "BLSH",
-      "price": 19.98,
-      "gap_pct": 14.17,
-      "premarket_volume": 2971662,
+      "symbol": "UNFI",
+      "price": 55.39,
+      "gap_pct": 13.85,
+      "premarket_volume": 1318779,
       "is_premarket_data": false,
-      "catalyst": "Robinhood Faces Renewed Crypto Pressure: What's Next for HOOD?",
+      "catalyst": "United Natural Foods, Inc. Q1 2027 Earnings Call Summary",
       "headlines": [
-        "Robinhood Faces Renewed Crypto Pressure: What's Next for HOOD?",
-        "3 Crypto Stocks Retail Investors Are Watching as Stablecoins and Tokenization Go Mainstream"
+        "United Natural Foods, Inc. Q1 2027 Earnings Call Summary",
+        "UNFI earnings analysis: questions answered and next catalysts"
       ]
     },
     {
       "rank": 4,
-      "symbol": "MMSI",
-      "price": 91.09,
-      "gap_pct": 10.04,
-      "premarket_volume": 1869238,
+      "symbol": "WLY",
+      "price": 53.32,
+      "gap_pct": 13.33,
+      "premarket_volume": 958787,
       "is_premarket_data": false,
-      "catalyst": "Sector Update: Healthcare Stocks Ease Late Afternoon",
+      "catalyst": "John Wiley: 3 Key Takeaways for Long-Term Investors",
       "headlines": [
-        "Sector Update: Healthcare Stocks Ease Late Afternoon",
-        "Sector Update: Healthcare Stocks Lower in Afternoon Trading"
+        "John Wiley: 3 Key Takeaways for Long-Term Investors",
+        "John Wiley & Sons, Inc. Q2 2027 Earnings Call Summary"
       ]
     },
     {
       "rank": 5,
-      "symbol": "BHFAP",
-      "price": 12.99,
-      "gap_pct": 9.62,
-      "premarket_volume": 192604,
+      "symbol": "CHTR",
+      "price": 178.39,
+      "gap_pct": 11.48,
+      "premarket_volume": 5882268,
       "is_premarket_data": false,
-      "catalyst": "Brighthouse Financial (BHF) Stock Looks Discounted After A 45% Slide",
+      "catalyst": "Stock Market Today, Dec. 8: Comcast Jumps on Wolfe Research Upgrade to Outperform",
       "headlines": [
-        "Brighthouse Financial (BHF) Stock Looks Discounted After A 45% Slide",
-        "Brighthouse Financial (BHF) Deal Collapse Raises The Question As Fair Value Stays In View"
+        "Stock Market Today, Dec. 8: Comcast Jumps on Wolfe Research Upgrade to Outperform",
+        "Sector Watch: Cable Stocks Up, Housing Stocks Down"
       ]
     },
     {
       "rank": 6,
-      "symbol": "FRHC",
-      "price": 143.02,
-      "gap_pct": 9.17,
-      "premarket_volume": 519772,
+      "symbol": "APP",
+      "price": 433.38,
+      "gap_pct": 11.4,
+      "premarket_volume": 10672306,
       "is_premarket_data": false,
-      "catalyst": "This billionaire became president of world chess 10 weeks ago. The SEC just charged him with a $4 billion stock fraud",
+      "catalyst": "Stifel’s $550 Target Says AppLovin’s Selloff Went Too Far. A Short Seller Disagrees",
       "headlines": [
-        "This billionaire became president of world chess 10 weeks ago. The SEC just charged him with a $4 billion stock fraud",
-        "FRHC Stock Alert: What to Know About the Fraud Charges Sending Freedom Holding Shares Plunging"
+        "Stifel’s $550 Target Says AppLovin’s Selloff Went Too Far. A Short Seller Disagrees",
+        "AppLovin Soars 10% on Stifel Top-Pick Call as CEO Touts Model Update: “A New Period of Prosperity”"
       ]
     },
     {
       "rank": 7,
-      "symbol": "RBLX",
-      "price": 64.5,
-      "gap_pct": 7.97,
-      "premarket_volume": 23364426,
+      "symbol": "SAIL",
+      "price": 26.19,
+      "gap_pct": 11.12,
+      "premarket_volume": 25706368,
       "is_premarket_data": false,
-      "catalyst": "Roblox stock gains as BofA sees 'TikTok moment' coming with AI speeding up game development",
+      "catalyst": "SailPoint stock jumps after earnings, lifting cybersecurity stocks as valuations come under fire",
       "headlines": [
-        "Roblox stock gains as BofA sees 'TikTok moment' coming with AI speeding up game development",
-        "Bank of America’s $80 Target Says Roblox’s Selloff Went Too Far"
+        "SailPoint stock jumps after earnings, lifting cybersecurity stocks as valuations come under fire",
+        "SailPoint, Inc. Q3 2027 Earnings Call Summary"
       ]
     },
     {
       "rank": 8,
-      "symbol": "COIN",
-      "price": 98.55,
-      "gap_pct": 7.92,
-      "premarket_volume": 15261205,
+      "symbol": "ATEN",
+      "price": 40.22,
+      "gap_pct": 9.71,
+      "premarket_volume": 3161118,
       "is_premarket_data": false,
-      "catalyst": "Are There Already Too Many Blockchains? Crypto's Infrastructure Dilemma",
+      "catalyst": "How Did Fortinet Stock Leave Tenable Behind?",
       "headlines": [
-        "Are There Already Too Many Blockchains? Crypto's Infrastructure Dilemma",
-        "BlackRock and Fidelity line up behind Bitcoin's quantum fix"
+        "How Did Fortinet Stock Leave Tenable Behind?",
+        "Top 3 Cybersecurity Stocks With Revenue Growth Over 11%"
       ]
     },
     {
       "rank": 9,
-      "symbol": "MAT",
-      "price": 14.78,
-      "gap_pct": 7.41,
-      "premarket_volume": 14947987,
+      "symbol": "FTNT",
+      "price": 184.56,
+      "gap_pct": 9.6,
+      "premarket_volume": 9878059,
       "is_premarket_data": false,
-      "catalyst": "MAT Stock Jumps As Authentic Brands Weighs Zuru As Operating Partner In Barbie Bid",
+      "catalyst": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
       "headlines": [
-        "MAT Stock Jumps As Authentic Brands Weighs Zuru As Operating Partner In Barbie Bid",
-        "Sector Update: Consumer Stocks Decline Late Afternoon"
+        "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
+        "Why Palo Alto Networks Stock (PANW) Is Still Worth Buying at Record Highs"
       ]
     },
     {
       "rank": 10,
-      "symbol": "SM",
-      "price": 31.74,
-      "gap_pct": 7.23,
-      "premarket_volume": 7620360,
+      "symbol": "OC",
+      "price": 131.22,
+      "gap_pct": 9.52,
+      "premarket_volume": 3803930,
       "is_premarket_data": false,
-      "catalyst": "Why BKV Stock Swooned by Almost 36% Today",
+      "catalyst": "Owens Corning Soars 10% as Activist Ancora Urges Strategic Review, Citing “Heavily Discounted Shares”",
       "headlines": [
-        "Why BKV Stock Swooned by Almost 36% Today",
-        "Sector Update: Energy Stocks Fall Late Afternoon"
+        "Owens Corning Soars 10% as Activist Ancora Urges Strategic Review, Citing “Heavily Discounted Shares”",
+        "Owens Corning shares gain as activist Ancora pushes for review, potential sale"
       ]
     }
   ]
