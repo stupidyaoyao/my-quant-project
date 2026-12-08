@@ -1,134 +1,131 @@
 {
-  "scanned_at": "2026-12-04 20:39:40",
+  "scanned_at": "2026-12-08 01:46:25",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "ATRC",
-      "price": 65.92,
-      "gap_pct": 23.7,
-      "premarket_volume": 1856083,
+      "symbol": "AGXI",
+      "price": 130.0,
+      "gap_pct": 480.88,
+      "premarket_volume": 104404,
       "is_premarket_data": false,
-      "catalyst": "AtriCure shares rally as Edwards Lifesciences halts ECLIPTIS rollout",
-      "headlines": [
-        "AtriCure shares rally as Edwards Lifesciences halts ECLIPTIS rollout",
-        "AtriCure, Inc. (ATRC) Nearly Doubled in Q3: Is More Upside Ahead for the Stock?"
-      ]
+      "catalyst": null,
+      "headlines": []
     },
     {
       "rank": 2,
-      "symbol": "S",
-      "price": 32.15,
-      "gap_pct": 20.94,
-      "premarket_volume": 34729658,
+      "symbol": "MOD",
+      "price": 189.06,
+      "gap_pct": 32.59,
+      "premarket_volume": 9542491,
       "is_premarket_data": false,
-      "catalyst": "SentinelOne Poised for Sustained Growth Amid Solid Cybersecurity Demand, Wedbush Says",
+      "catalyst": "Modexus stock soars on report that Samsung is nearing a $15B purchase of the HVAC company",
       "headlines": [
-        "SentinelOne Poised for Sustained Growth Amid Solid Cybersecurity Demand, Wedbush Says",
-        "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)"
+        "Modexus stock soars on report that Samsung is nearing a $15B purchase of the HVAC company",
+        "Stocks to Watch Recap: Nvidia, Micron, TSMC"
       ]
     },
     {
       "rank": 3,
-      "symbol": "DOCU",
-      "price": 88.0,
-      "gap_pct": 14.7,
-      "premarket_volume": 8368928,
+      "symbol": "BLSH",
+      "price": 19.98,
+      "gap_pct": 14.17,
+      "premarket_volume": 2971662,
       "is_premarket_data": false,
-      "catalyst": "DocuSign Jumped 14% After Earnings. Here’s How Much That Move Was Worth to WCLD",
+      "catalyst": "Robinhood Faces Renewed Crypto Pressure: What's Next for HOOD?",
       "headlines": [
-        "DocuSign Jumped 14% After Earnings. Here’s How Much That Move Was Worth to WCLD",
-        "DocuSign’s agreement management tools gain traction, but Yorkville Ives sticks with neutral stance"
+        "Robinhood Faces Renewed Crypto Pressure: What's Next for HOOD?",
+        "3 Crypto Stocks Retail Investors Are Watching as Stablecoins and Tokenization Go Mainstream"
       ]
     },
     {
       "rank": 4,
-      "symbol": "VSXY",
-      "price": 75.72,
-      "gap_pct": 9.33,
-      "premarket_volume": 3374597,
+      "symbol": "MMSI",
+      "price": 91.09,
+      "gap_pct": 10.04,
+      "premarket_volume": 1869238,
       "is_premarket_data": false,
-      "catalyst": "Victoria's Secret's Strong Sales Growth Offset by Cost Pressures, UBS Says",
+      "catalyst": "Sector Update: Healthcare Stocks Ease Late Afternoon",
       "headlines": [
-        "Victoria's Secret's Strong Sales Growth Offset by Cost Pressures, UBS Says",
-        "Victoria’s Secret Stock Crashes 28% as It Shuts Down Adore Me"
+        "Sector Update: Healthcare Stocks Ease Late Afternoon",
+        "Sector Update: Healthcare Stocks Lower in Afternoon Trading"
       ]
     },
     {
       "rank": 5,
-      "symbol": "TTAN",
-      "price": 77.94,
-      "gap_pct": 9.28,
-      "premarket_volume": 1684231,
+      "symbol": "BHFAP",
+      "price": 12.99,
+      "gap_pct": 9.62,
+      "premarket_volume": 192604,
       "is_premarket_data": false,
-      "catalyst": "ServiceTitan (TTAN) Q3 2027 Earnings Call Transcript",
+      "catalyst": "Brighthouse Financial (BHF) Stock Looks Discounted After A 45% Slide",
       "headlines": [
-        "ServiceTitan (TTAN) Q3 2027 Earnings Call Transcript",
-        "ServiceTitan Inc (TTAN) (Q3 2027) Earnings Call Highlights: Record Free Cash Flow, Raised Max ..."
+        "Brighthouse Financial (BHF) Stock Looks Discounted After A 45% Slide",
+        "Brighthouse Financial (BHF) Deal Collapse Raises The Question As Fair Value Stays In View"
       ]
     },
     {
       "rank": 6,
-      "symbol": "AKAM",
-      "price": 109.67,
-      "gap_pct": 8.11,
-      "premarket_volume": 6876340,
+      "symbol": "FRHC",
+      "price": 143.02,
+      "gap_pct": 9.17,
+      "premarket_volume": 519772,
       "is_premarket_data": false,
-      "catalyst": "Akamai’s Anthropic Deal Made It an AI Stock, Encryption Panic Made It a Buy",
+      "catalyst": "This billionaire became president of world chess 10 weeks ago. The SEC just charged him with a $4 billion stock fraud",
       "headlines": [
-        "Akamai’s Anthropic Deal Made It an AI Stock, Encryption Panic Made It a Buy",
-        "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls"
+        "This billionaire became president of world chess 10 weeks ago. The SEC just charged him with a $4 billion stock fraud",
+        "FRHC Stock Alert: What to Know About the Fraud Charges Sending Freedom Holding Shares Plunging"
       ]
     },
     {
       "rank": 7,
-      "symbol": "FTNT",
-      "price": 177.92,
-      "gap_pct": 8.11,
-      "premarket_volume": 6247837,
+      "symbol": "RBLX",
+      "price": 64.5,
+      "gap_pct": 7.97,
+      "premarket_volume": 23364426,
       "is_premarket_data": false,
-      "catalyst": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)",
+      "catalyst": "Roblox stock gains as BofA sees 'TikTok moment' coming with AI speeding up game development",
       "headlines": [
-        "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)",
-        "Why Cybersecurity Stocks Surged Thursday, and Why the Premium May Be Worth It"
+        "Roblox stock gains as BofA sees 'TikTok moment' coming with AI speeding up game development",
+        "Bank of America’s $80 Target Says Roblox’s Selloff Went Too Far"
       ]
     },
     {
       "rank": 8,
-      "symbol": "DFTX",
-      "price": 36.23,
-      "gap_pct": 8.07,
-      "premarket_volume": 1728199,
+      "symbol": "COIN",
+      "price": 98.55,
+      "gap_pct": 7.92,
+      "premarket_volume": 15261205,
       "is_premarket_data": false,
-      "catalyst": "Definium Therapeutics Eyes 2027 FDA Filing for LSD-Based Drug, Weighs Two Treatment Paths",
+      "catalyst": "Are There Already Too Many Blockchains? Crypto's Infrastructure Dilemma",
       "headlines": [
-        "Definium Therapeutics Eyes 2027 FDA Filing for LSD-Based Drug, Weighs Two Treatment Paths",
-        "Definium Therapeutics: 3 Key Takeaways for Long-Term Investors"
+        "Are There Already Too Many Blockchains? Crypto's Infrastructure Dilemma",
+        "BlackRock and Fidelity line up behind Bitcoin's quantum fix"
       ]
     },
     {
       "rank": 9,
-      "symbol": "PBLS",
-      "price": 42.15,
-      "gap_pct": 6.79,
-      "premarket_volume": 525124,
+      "symbol": "MAT",
+      "price": 14.78,
+      "gap_pct": 7.41,
+      "premarket_volume": 14947987,
       "is_premarket_data": false,
-      "catalyst": "Parabilis Medicines (PBLS) Stock Is Up 12.2% Today Without Company News",
+      "catalyst": "MAT Stock Jumps As Authentic Brands Weighs Zuru As Operating Partner In Barbie Bid",
       "headlines": [
-        "Parabilis Medicines (PBLS) Stock Is Up 12.2% Today Without Company News",
-        "Does Parabilis Medicines (PBLS) Have the Potential to Rally 44.11% as Wall Street Analysts Expect?"
+        "MAT Stock Jumps As Authentic Brands Weighs Zuru As Operating Partner In Barbie Bid",
+        "Sector Update: Consumer Stocks Decline Late Afternoon"
       ]
     },
     {
       "rank": 10,
-      "symbol": "ETON",
-      "price": 71.96,
-      "gap_pct": 6.62,
-      "premarket_volume": 1264674,
+      "symbol": "SM",
+      "price": 31.74,
+      "gap_pct": 7.23,
+      "premarket_volume": 7620360,
       "is_premarket_data": false,
-      "catalyst": "Immunovant Stock Rises 37.4% in a Month: What Is Driving the Rally?",
+      "catalyst": "Why BKV Stock Swooned by Almost 36% Today",
       "headlines": [
-        "Immunovant Stock Rises 37.4% in a Month: What Is Driving the Rally?",
-        "Ardelyx Stock Jumps 10.5% on Restructuring & Cost-Cutting Measures"
+        "Why BKV Stock Swooned by Almost 36% Today",
+        "Sector Update: Energy Stocks Fall Late Afternoon"
       ]
     }
   ]
