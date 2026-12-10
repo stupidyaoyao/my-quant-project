@@ -878,5 +878,15 @@
     "entry_date": "2026-11-30",
     "highest_since_entry": 30.0,
     "position_fraction": 0.18879979025909474
+  },
+  "SMDS": {
+    "in_position": false
+  },
+  "CHWY": {
+    "in_position": true,
+    "entry_price": 26.393189160346985,
+    "entry_date": "2026-12-09",
+    "highest_since_entry": 26.3799991607666,
+    "position_fraction": 0.14522430749776685
   }
 }
