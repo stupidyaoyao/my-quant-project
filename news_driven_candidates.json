@@ -1,66 +1,30 @@
 {
-  "scanned_at": "2026-12-08 23:04:03",
+  "scanned_at": "2026-12-10 02:22:11",
   "news_count": 30,
   "candidates": [
     {
       "symbol": "NVDA",
       "company_name": "Nvidia",
-      "mention_count": 7,
-      "example_headline": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead"
+      "mention_count": 5,
+      "example_headline": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses"
     },
     {
-      "symbol": "CHTR",
-      "company_name": "Charter Communications",
+      "symbol": "AVGO",
+      "company_name": "Broadcom",
+      "mention_count": 4,
+      "example_headline": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses"
+    },
+    {
+      "symbol": "TGT",
+      "company_name": "Target Corporation",
       "mention_count": 3,
-      "example_headline": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing"
+      "example_headline": "Fed hikes interest rates by 25 basis points — without any dissents"
     },
     {
-      "symbol": "MSFT",
-      "company_name": "Microsoft",
-      "mention_count": 3,
-      "example_headline": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing"
-    },
-    {
-      "symbol": "JNJ",
-      "company_name": "Johnson & Johnson",
-      "mention_count": 2,
-      "example_headline": "J&J Issues Mixed Profit Outlook, But Eyes Four $15-Billion Drugs"
-    },
-    {
-      "symbol": "INTC",
-      "company_name": "Intel",
-      "mention_count": 2,
-      "example_headline": "U.S. Stocks Up Ahead of Fed Decision"
-    },
-    {
-      "symbol": "PHM",
-      "company_name": "PulteGroup",
-      "mention_count": 2,
-      "example_headline": "PulteGroup (PHM) Stock Sinks As Market Gains: Here's Why"
-    },
-    {
-      "symbol": "KHC",
-      "company_name": "Kraft Heinz",
+      "symbol": "COST",
+      "company_name": "Costco",
       "mention_count": 1,
-      "example_headline": "Meet the Dividend Stock I'm Putting My Last $1,000 of 2026 Into"
-    },
-    {
-      "symbol": "PGR",
-      "company_name": "Progressive Corporation",
-      "mention_count": 1,
-      "example_headline": "Progressive (PGR) Surpasses Market Returns: Some Facts Worth Knowing"
-    },
-    {
-      "symbol": "WFC",
-      "company_name": "Wells Fargo",
-      "mention_count": 1,
-      "example_headline": "Wells Fargo (WFC) Stock Dips While Market Gains: Key Facts"
-    },
-    {
-      "symbol": "T",
-      "company_name": "AT&T",
-      "mention_count": 1,
-      "example_headline": "Stock Market Today, Dec. 8: AT&T Holds Steady After Raising 2026 Adjusted EBITDA Growth Outlook"
+      "example_headline": "Prediction: A $5,000 Investment in Costco Will Be Worth This Much by the End of 2031"
     }
   ]
 }
