@@ -1,134 +1,134 @@
 {
-  "scanned_at": "2026-12-08 23:26:46",
+  "scanned_at": "2026-12-10 02:48:59",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "FRHC",
-      "price": 172.6,
-      "gap_pct": 20.68,
-      "premarket_volume": 582616,
+      "symbol": "MBX",
+      "price": 80.38,
+      "gap_pct": 64.07,
+      "premarket_volume": 7750952,
       "is_premarket_data": false,
-      "catalyst": "The Chess Kingpin Accused of Masterminding a $4 Billion Fraud",
+      "catalyst": "MBX Biosciences (MBX) Skyrockets to All-Time High. Time to Sell?",
       "headlines": [
-        "The Chess Kingpin Accused of Masterminding a $4 Billion Fraud",
-        "Kazakhstan's Freedom Holding says chip deal with Nvidia on track"
+        "MBX Biosciences (MBX) Skyrockets to All-Time High. Time to Sell?",
+        "Sector Update: Healthcare Stocks Retreat Late Afternoon"
       ]
     },
     {
       "rank": 2,
-      "symbol": "MANU",
-      "price": 24.26,
-      "gap_pct": 13.9,
-      "premarket_volume": 4190698,
+      "symbol": "AVAV",
+      "price": 140.05,
+      "gap_pct": 33.84,
+      "premarket_volume": 8628681,
       "is_premarket_data": false,
-      "catalyst": "Manchester United Scores Breakout On Saudi Arabia Takeover Reports",
+      "catalyst": "Stocks to Watch Recap: Nvidia, ASML, Broadcom",
       "headlines": [
-        "Manchester United Scores Breakout On Saudi Arabia Takeover Reports",
-        "Manchester United Stock Surges as Saudi Takeover Interest Puts $10 Billion Valuation in Play"
+        "Stocks to Watch Recap: Nvidia, ASML, Broadcom",
+        "AeroVironment (AVAV) Climbs 33.8% After This Milestone"
       ]
     },
     {
       "rank": 3,
-      "symbol": "UNFI",
-      "price": 55.39,
-      "gap_pct": 13.85,
-      "premarket_volume": 1318779,
+      "symbol": "CHWY",
+      "price": 26.38,
+      "gap_pct": 28.25,
+      "premarket_volume": 48792912,
       "is_premarket_data": false,
-      "catalyst": "United Natural Foods, Inc. Q1 2027 Earnings Call Summary",
+      "catalyst": "Chewy stock on track for best day ever as autoship sales grow, e-commerce play wins the pet space",
       "headlines": [
-        "United Natural Foods, Inc. Q1 2027 Earnings Call Summary",
-        "UNFI earnings analysis: questions answered and next catalysts"
+        "Chewy stock on track for best day ever as autoship sales grow, e-commerce play wins the pet space",
+        "CHWY Stock Heads For Best Week Since April 2022: Analyst Questions If Chewy’s Earnings Rally Is Justified"
       ]
     },
     {
       "rank": 4,
-      "symbol": "WLY",
-      "price": 53.32,
-      "gap_pct": 13.33,
-      "premarket_volume": 958787,
+      "symbol": "MOD",
+      "price": 251.0,
+      "gap_pct": 22.7,
+      "premarket_volume": 30906773,
       "is_premarket_data": false,
-      "catalyst": "John Wiley: 3 Key Takeaways for Long-Term Investors",
+      "catalyst": "Modexus stock soars on Samsung's $15 billion buyout",
       "headlines": [
-        "John Wiley: 3 Key Takeaways for Long-Term Investors",
-        "John Wiley & Sons, Inc. Q2 2027 Earnings Call Summary"
+        "Modexus stock soars on Samsung's $15 billion buyout",
+        "Stocks to Watch Recap: Nvidia, ASML, Broadcom"
       ]
     },
     {
       "rank": 5,
-      "symbol": "CHTR",
-      "price": 178.39,
-      "gap_pct": 11.48,
-      "premarket_volume": 5882268,
+      "symbol": "DNTH",
+      "price": 98.09,
+      "gap_pct": 20.96,
+      "premarket_volume": 4451244,
       "is_premarket_data": false,
-      "catalyst": "Stock Market Today, Dec. 8: Comcast Jumps on Wolfe Research Upgrade to Outperform",
+      "catalyst": "How Dianthus, Up 21%, Is Taking On Argenx's Second Big Act",
       "headlines": [
-        "Stock Market Today, Dec. 8: Comcast Jumps on Wolfe Research Upgrade to Outperform",
-        "Sector Watch: Cable Stocks Up, Housing Stocks Down"
+        "How Dianthus, Up 21%, Is Taking On Argenx's Second Big Act",
+        "Dianthus Soars 17% on Nerve-Disease Trial Win: R&D Head Says Results “Exceeded Our Most Optimistic Projections”"
       ]
     },
     {
       "rank": 6,
-      "symbol": "APP",
-      "price": 433.38,
-      "gap_pct": 11.4,
-      "premarket_volume": 10672306,
+      "symbol": "NAVN",
+      "price": 33.84,
+      "gap_pct": 17.7,
+      "premarket_volume": 12459817,
       "is_premarket_data": false,
-      "catalyst": "Stifel’s $550 Target Says AppLovin’s Selloff Went Too Far. A Short Seller Disagrees",
+      "catalyst": "Navan (NAVN) Soars 18% on These 2 Twin Catalysts",
       "headlines": [
-        "Stifel’s $550 Target Says AppLovin’s Selloff Went Too Far. A Short Seller Disagrees",
-        "AppLovin Soars 10% on Stifel Top-Pick Call as CEO Touts Model Update: “A New Period of Prosperity”"
+        "Navan (NAVN) Soars 18% on These 2 Twin Catalysts",
+        "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch"
       ]
     },
     {
       "rank": 7,
-      "symbol": "SAIL",
-      "price": 26.19,
-      "gap_pct": 11.12,
-      "premarket_volume": 25706368,
+      "symbol": "MARA",
+      "price": 5.52,
+      "gap_pct": 16.58,
+      "premarket_volume": 60054728,
       "is_premarket_data": false,
-      "catalyst": "SailPoint stock jumps after earnings, lifting cybersecurity stocks as valuations come under fire",
+      "catalyst": "Michael Burry Called Bitcoin ‘Rat Poison.’ A 60-Year-Old Who Bought 1,000 Strategy Shares at $59 Just Watched It Jump 8% Anyway. Here’s How Much His Gain Has Grown",
       "headlines": [
-        "SailPoint stock jumps after earnings, lifting cybersecurity stocks as valuations come under fire",
-        "SailPoint, Inc. Q3 2027 Earnings Call Summary"
+        "Michael Burry Called Bitcoin ‘Rat Poison.’ A 60-Year-Old Who Bought 1,000 Strategy Shares at $59 Just Watched It Jump 8% Anyway. Here’s How Much His Gain Has Grown",
+        "Riot Platforms Dropped 11% in a Week: Northland Says It Could Double in the Next 12 Months"
       ]
     },
     {
       "rank": 8,
-      "symbol": "ATEN",
-      "price": 40.22,
-      "gap_pct": 9.71,
-      "premarket_volume": 3161118,
+      "symbol": "CIFR",
+      "price": 7.55,
+      "gap_pct": 14.74,
+      "premarket_volume": 60435524,
       "is_premarket_data": false,
-      "catalyst": "How Did Fortinet Stock Leave Tenable Behind?",
+      "catalyst": "Is Cipher Digital (CIFR) Ready For A Tighter AI Infrastructure Funding Cycle?",
       "headlines": [
-        "How Did Fortinet Stock Leave Tenable Behind?",
-        "Top 3 Cybersecurity Stocks With Revenue Growth Over 11%"
+        "Is Cipher Digital (CIFR) Ready For A Tighter AI Infrastructure Funding Cycle?",
+        "Why Hut 8, Galaxy Digital, Cipher Digital could be part of ERCOT’s first fully approved Batch Zero loads"
       ]
     },
     {
       "rank": 9,
-      "symbol": "FTNT",
-      "price": 184.56,
-      "gap_pct": 9.6,
-      "premarket_volume": 9878059,
+      "symbol": "VKTX",
+      "price": 34.95,
+      "gap_pct": 13.07,
+      "premarket_volume": 7964275,
       "is_premarket_data": false,
-      "catalyst": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
+      "catalyst": "Viking Therapeutics (VKTX) Wins Big Amid M&A Buzz",
       "headlines": [
-        "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
-        "Why Palo Alto Networks Stock (PANW) Is Still Worth Buying at Record Highs"
+        "Viking Therapeutics (VKTX) Wins Big Amid M&A Buzz",
+        "VKTX Stock Clocks Best Day In Over Two Months On Unconfirmed AbbVie Buyout Speculation"
       ]
     },
     {
       "rank": 10,
-      "symbol": "OC",
-      "price": 131.22,
-      "gap_pct": 9.52,
-      "premarket_volume": 3803930,
+      "symbol": "FRVO",
+      "price": 12.83,
+      "gap_pct": 12.35,
+      "premarket_volume": 6574222,
       "is_premarket_data": false,
-      "catalyst": "Owens Corning Soars 10% as Activist Ancora Urges Strategic Review, Citing “Heavily Discounted Shares”",
+      "catalyst": "Fervo Energy (FRVO) Stock Looks Fully Priced As Shares Fell 65% YTD",
       "headlines": [
-        "Owens Corning Soars 10% as Activist Ancora Urges Strategic Review, Citing “Heavily Discounted Shares”",
-        "Owens Corning shares gain as activist Ancora pushes for review, potential sale"
+        "Fervo Energy (FRVO) Stock Looks Fully Priced As Shares Fell 65% YTD",
+        "Ormat Technologies Sinks 10% on “Upsized” Stock Offering Days After Up to 1 GW Geothermal Deal"
       ]
     }
   ]
