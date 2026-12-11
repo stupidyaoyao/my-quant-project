@@ -1,134 +1,108 @@
 {
-  "scanned_at": "2026-12-10 02:48:59",
+  "scanned_at": "2026-12-11 05:42:54",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "MBX",
-      "price": 80.38,
-      "gap_pct": 64.07,
-      "premarket_volume": 7750952,
+      "symbol": "VKTX",
+      "price": 40.39,
+      "gap_pct": 15.57,
+      "premarket_volume": 17416359,
       "is_premarket_data": false,
-      "catalyst": "MBX Biosciences (MBX) Skyrockets to All-Time High. Time to Sell?",
+      "catalyst": "VKTX Stock Cools Overnight After AbbVie Buyout Buzz Fuels Rally: Retail Bulls Brush Off Director’s $3M Sale Plan",
       "headlines": [
-        "MBX Biosciences (MBX) Skyrockets to All-Time High. Time to Sell?",
-        "Sector Update: Healthcare Stocks Retreat Late Afternoon"
+        "VKTX Stock Cools Overnight After AbbVie Buyout Buzz Fuels Rally: Retail Bulls Brush Off Director’s $3M Sale Plan",
+        "Viking Therapeutics Just Soared 13%. Is the Stock a Smart Buy for 2027?"
       ]
     },
     {
       "rank": 2,
-      "symbol": "AVAV",
-      "price": 140.05,
-      "gap_pct": 33.84,
-      "premarket_volume": 8628681,
+      "symbol": "SKYD",
+      "price": 6.93,
+      "gap_pct": 7.44,
+      "premarket_volume": 32839254,
       "is_premarket_data": false,
-      "catalyst": "Stocks to Watch Recap: Nvidia, ASML, Broadcom",
+      "catalyst": "How Skydance Stock Dodged Today’s Market Selloff",
       "headlines": [
-        "Stocks to Watch Recap: Nvidia, ASML, Broadcom",
-        "AeroVironment (AVAV) Climbs 33.8% After This Milestone"
+        "How Skydance Stock Dodged Today’s Market Selloff",
+        "Skydance still planning to cut $6 billion in costs over 3 years, co-CEO Ynon Kreiz says"
       ]
     },
     {
       "rank": 3,
-      "symbol": "CHWY",
-      "price": 26.38,
-      "gap_pct": 28.25,
-      "premarket_volume": 48792912,
+      "symbol": "XPEV",
+      "price": 8.54,
+      "gap_pct": 7.15,
+      "premarket_volume": 15459197,
       "is_premarket_data": false,
-      "catalyst": "Chewy stock on track for best day ever as autoship sales grow, e-commerce play wins the pet space",
+      "catalyst": "NIO Is Guiding Q4 Revenue Down as Much as 15%. Its December 19 NIO Day Has to Sell 2027",
       "headlines": [
-        "Chewy stock on track for best day ever as autoship sales grow, e-commerce play wins the pet space",
-        "CHWY Stock Heads For Best Week Since April 2022: Analyst Questions If Chewy’s Earnings Rally Is Justified"
+        "NIO Is Guiding Q4 Revenue Down as Much as 15%. Its December 19 NIO Day Has to Sell 2027",
+        "Musk Calls Chinese Carmakers “Super Good.” BYD Is the Proof in Tesla’s Own Market"
       ]
     },
     {
       "rank": 4,
-      "symbol": "MOD",
-      "price": 251.0,
-      "gap_pct": 22.7,
-      "premarket_volume": 30906773,
+      "symbol": "FRHC",
+      "price": 189.17,
+      "gap_pct": 5.57,
+      "premarket_volume": 475761,
       "is_premarket_data": false,
-      "catalyst": "Modexus stock soars on Samsung's $15 billion buyout",
+      "catalyst": "Large-cap US stocks holding gains as broader market sells off",
       "headlines": [
-        "Modexus stock soars on Samsung's $15 billion buyout",
-        "Stocks to Watch Recap: Nvidia, ASML, Broadcom"
+        "Large-cap US stocks holding gains as broader market sells off",
+        "Freedom Holding Is Up 36% in a Year, SEC Fraud Charges and All. An Officer Just Bought $1.6 Million More"
       ]
     },
     {
       "rank": 5,
-      "symbol": "DNTH",
-      "price": 98.09,
-      "gap_pct": 20.96,
-      "premarket_volume": 4451244,
+      "symbol": "VSNT",
+      "price": 37.72,
+      "gap_pct": 5.42,
+      "premarket_volume": 2409618,
       "is_premarket_data": false,
-      "catalyst": "How Dianthus, Up 21%, Is Taking On Argenx's Second Big Act",
+      "catalyst": "Mario Gabelli’s Top 10 Dividend Picks for 2027",
       "headlines": [
-        "How Dianthus, Up 21%, Is Taking On Argenx's Second Big Act",
-        "Dianthus Soars 17% on Nerve-Disease Trial Win: R&D Head Says Results “Exceeded Our Most Optimistic Projections”"
+        "Mario Gabelli’s Top 10 Dividend Picks for 2027",
+        "The New York Times Builds Lifestyle Portfolio With Letterboxd Deal"
       ]
     },
     {
       "rank": 6,
-      "symbol": "NAVN",
-      "price": 33.84,
-      "gap_pct": 17.7,
-      "premarket_volume": 12459817,
+      "symbol": "LYCA",
+      "price": 40.81,
+      "gap_pct": 5.18,
+      "premarket_volume": 294552,
       "is_premarket_data": false,
-      "catalyst": "Navan (NAVN) Soars 18% on These 2 Twin Catalysts",
+      "catalyst": "Cisco upgraded, PepsiCo downgraded: Wall Street’s top analyst calls",
       "headlines": [
-        "Navan (NAVN) Soars 18% on These 2 Twin Catalysts",
-        "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch"
+        "Cisco upgraded, PepsiCo downgraded: Wall Street’s top analyst calls",
+        "Cisco upgraded, PepsiCo downgraded: Wall Street's top analyst calls"
       ]
     },
     {
       "rank": 7,
-      "symbol": "MARA",
-      "price": 5.52,
-      "gap_pct": 16.58,
-      "premarket_volume": 60054728,
+      "symbol": "GPI",
+      "price": 251.56,
+      "gap_pct": 5.15,
+      "premarket_volume": 564633,
       "is_premarket_data": false,
-      "catalyst": "Michael Burry Called Bitcoin ‘Rat Poison.’ A 60-Year-Old Who Bought 1,000 Strategy Shares at $59 Just Watched It Jump 8% Anyway. Here’s How Much His Gain Has Grown",
+      "catalyst": "Zacks Industry Outlook Highlights Lithia and Group 1 Automotive",
       "headlines": [
-        "Michael Burry Called Bitcoin ‘Rat Poison.’ A 60-Year-Old Who Bought 1,000 Strategy Shares at $59 Just Watched It Jump 8% Anyway. Here’s How Much His Gain Has Grown",
-        "Riot Platforms Dropped 11% in a Week: Northland Says It Could Double in the Next 12 Months"
+        "Zacks Industry Outlook Highlights Lithia and Group 1 Automotive",
+        "Auto Retail Industry Outlook Weakens: 2 Stocks That Still Hold Promise"
       ]
     },
     {
       "rank": 8,
-      "symbol": "CIFR",
-      "price": 7.55,
-      "gap_pct": 14.74,
-      "premarket_volume": 60435524,
+      "symbol": "BRC",
+      "price": 76.81,
+      "gap_pct": 5.02,
+      "premarket_volume": 805481,
       "is_premarket_data": false,
-      "catalyst": "Is Cipher Digital (CIFR) Ready For A Tighter AI Infrastructure Funding Cycle?",
+      "catalyst": "Brady (BRC) Shares Dropped, So What Is Behind The Latest Attention?",
       "headlines": [
-        "Is Cipher Digital (CIFR) Ready For A Tighter AI Infrastructure Funding Cycle?",
-        "Why Hut 8, Galaxy Digital, Cipher Digital could be part of ERCOT’s first fully approved Batch Zero loads"
-      ]
-    },
-    {
-      "rank": 9,
-      "symbol": "VKTX",
-      "price": 34.95,
-      "gap_pct": 13.07,
-      "premarket_volume": 7964275,
-      "is_premarket_data": false,
-      "catalyst": "Viking Therapeutics (VKTX) Wins Big Amid M&A Buzz",
-      "headlines": [
-        "Viking Therapeutics (VKTX) Wins Big Amid M&A Buzz",
-        "VKTX Stock Clocks Best Day In Over Two Months On Unconfirmed AbbVie Buyout Speculation"
-      ]
-    },
-    {
-      "rank": 10,
-      "symbol": "FRVO",
-      "price": 12.83,
-      "gap_pct": 12.35,
-      "premarket_volume": 6574222,
-      "is_premarket_data": false,
-      "catalyst": "Fervo Energy (FRVO) Stock Looks Fully Priced As Shares Fell 65% YTD",
-      "headlines": [
-        "Fervo Energy (FRVO) Stock Looks Fully Priced As Shares Fell 65% YTD",
-        "Ormat Technologies Sinks 10% on “Upsized” Stock Offering Days After Up to 1 GW Geothermal Deal"
+        "Brady (BRC) Shares Dropped, So What Is Behind The Latest Attention?",
+        "Brady Stock In Focus After Earnings Beat And $100 Million Buyback Expansion"
       ]
     }
   ]
