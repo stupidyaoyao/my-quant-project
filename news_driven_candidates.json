@@ -1,30 +1,42 @@
 {
-  "scanned_at": "2026-12-10 02:22:11",
+  "scanned_at": "2026-12-11 05:14:58",
   "news_count": 30,
   "candidates": [
     {
       "symbol": "NVDA",
       "company_name": "Nvidia",
+      "mention_count": 9,
+      "example_headline": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street"
+    },
+    {
+      "symbol": "INTC",
+      "company_name": "Intel",
       "mention_count": 5,
-      "example_headline": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses"
+      "example_headline": "Innio NV (INIO) Suddenly Gets Hammered. What Went Wrong?"
     },
     {
-      "symbol": "AVGO",
-      "company_name": "Broadcom",
-      "mention_count": 4,
-      "example_headline": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses"
-    },
-    {
-      "symbol": "TGT",
-      "company_name": "Target Corporation",
-      "mention_count": 3,
-      "example_headline": "Fed hikes interest rates by 25 basis points — without any dissents"
-    },
-    {
-      "symbol": "COST",
-      "company_name": "Costco",
+      "symbol": "TWLO",
+      "company_name": "Twilio",
       "mention_count": 1,
-      "example_headline": "Prediction: A $5,000 Investment in Costco Will Be Worth This Much by the End of 2031"
+      "example_headline": "Twilio (TWLO) Stock Dropped, What Is Driving Attention Now?"
+    },
+    {
+      "symbol": "HBAN",
+      "company_name": "Huntington Bancshares",
+      "mention_count": 1,
+      "example_headline": "Huntington shares fall overnight after report of alleged ’Tier-1’ cyber breach"
+    },
+    {
+      "symbol": "CAT",
+      "company_name": "Caterpillar Inc.",
+      "mention_count": 1,
+      "example_headline": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus"
+    },
+    {
+      "symbol": "BNY",
+      "company_name": "BNY Mellon",
+      "mention_count": 1,
+      "example_headline": "Nasdaq to launch tokenized stock trading in 2027"
     }
   ]
 }
