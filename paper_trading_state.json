@@ -394,11 +394,7 @@
     "in_position": false
   },
   "SHOP": {
-    "in_position": true,
-    "entry_price": 144.31212549591064,
-    "entry_date": "2026-08-05",
-    "highest_since_entry": 144.24000549316406,
-    "position_fraction": 0.11845929001914769
+    "in_position": false
   },
   "FIG": {
     "in_position": true,
@@ -888,5 +884,8 @@
     "entry_date": "2026-12-09",
     "highest_since_entry": 26.3799991607666,
     "position_fraction": 0.14522430749776685
+  },
+  "TEVA": {
+    "in_position": false
   }
 }
