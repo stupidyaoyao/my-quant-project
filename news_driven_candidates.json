@@ -1,42 +1,54 @@
 {
-  "scanned_at": "2026-12-11 05:14:58",
+  "scanned_at": "2026-12-12 05:03:37",
   "news_count": 30,
   "candidates": [
     {
+      "symbol": "ORCL",
+      "company_name": "Oracle Corporation",
+      "mention_count": 3,
+      "example_headline": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due"
+    },
+    {
+      "symbol": "AVGO",
+      "company_name": "Broadcom",
+      "mention_count": 3,
+      "example_headline": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance"
+    },
+    {
+      "symbol": "COST",
+      "company_name": "Costco",
+      "mention_count": 2,
+      "example_headline": "Jim Cramer gives Costco investors blunt advice after $30 payout"
+    },
+    {
+      "symbol": "NDAQ",
+      "company_name": "Nasdaq, Inc.",
+      "mention_count": 1,
+      "example_headline": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips"
+    },
+    {
+      "symbol": "RL",
+      "company_name": "Ralph Lauren Corporation",
+      "mention_count": 1,
+      "example_headline": "Ralph Lauren (RL) Beats Stock Market Upswing: What Investors Need to Know"
+    },
+    {
+      "symbol": "HON",
+      "company_name": "Honeywell Technologies",
+      "mention_count": 1,
+      "example_headline": "Honeywell International Inc. (HON) Exceeds Market Returns: Some Facts to Consider"
+    },
+    {
+      "symbol": "DOW",
+      "company_name": "Dow Inc.",
+      "mention_count": 1,
+      "example_headline": "Dow Inc. (DOW) Stock Falls Amid Market Uptick: What Investors Need to Know"
+    },
+    {
       "symbol": "NVDA",
       "company_name": "Nvidia",
-      "mention_count": 9,
-      "example_headline": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street"
-    },
-    {
-      "symbol": "INTC",
-      "company_name": "Intel",
-      "mention_count": 5,
-      "example_headline": "Innio NV (INIO) Suddenly Gets Hammered. What Went Wrong?"
-    },
-    {
-      "symbol": "TWLO",
-      "company_name": "Twilio",
       "mention_count": 1,
-      "example_headline": "Twilio (TWLO) Stock Dropped, What Is Driving Attention Now?"
-    },
-    {
-      "symbol": "HBAN",
-      "company_name": "Huntington Bancshares",
-      "mention_count": 1,
-      "example_headline": "Huntington shares fall overnight after report of alleged ’Tier-1’ cyber breach"
-    },
-    {
-      "symbol": "CAT",
-      "company_name": "Caterpillar Inc.",
-      "mention_count": 1,
-      "example_headline": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus"
-    },
-    {
-      "symbol": "BNY",
-      "company_name": "BNY Mellon",
-      "mention_count": 1,
-      "example_headline": "Nasdaq to launch tokenized stock trading in 2027"
+      "example_headline": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles"
     }
   ]
 }
