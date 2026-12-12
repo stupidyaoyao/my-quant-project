@@ -1,108 +1,131 @@
 {
-  "scanned_at": "2026-12-11 05:42:54",
+  "scanned_at": "2026-12-12 05:42:19",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "VKTX",
-      "price": 40.39,
-      "gap_pct": 15.57,
-      "premarket_volume": 17416359,
+      "symbol": "TRLN",
+      "price": 31.01,
+      "gap_pct": 16.93,
+      "premarket_volume": 231214,
       "is_premarket_data": false,
-      "catalyst": "VKTX Stock Cools Overnight After AbbVie Buyout Buzz Fuels Rally: Retail Bulls Brush Off Director’s $3M Sale Plan",
-      "headlines": [
-        "VKTX Stock Cools Overnight After AbbVie Buyout Buzz Fuels Rally: Retail Bulls Brush Off Director’s $3M Sale Plan",
-        "Viking Therapeutics Just Soared 13%. Is the Stock a Smart Buy for 2027?"
-      ]
+      "catalyst": null,
+      "headlines": []
     },
     {
       "rank": 2,
-      "symbol": "SKYD",
-      "price": 6.93,
-      "gap_pct": 7.44,
-      "premarket_volume": 32839254,
+      "symbol": "AGLT",
+      "price": 10.41,
+      "gap_pct": 14.07,
+      "premarket_volume": 5005312,
       "is_premarket_data": false,
-      "catalyst": "How Skydance Stock Dodged Today’s Market Selloff",
+      "catalyst": "Agility Robotics (AGLT) Shares Suddenly Explode. Here’s Why",
       "headlines": [
-        "How Skydance Stock Dodged Today’s Market Selloff",
-        "Skydance still planning to cut $6 billion in costs over 3 years, co-CEO Ynon Kreiz says"
+        "Agility Robotics (AGLT) Shares Suddenly Explode. Here’s Why",
+        "The Humanoid Robot Stock Nobody Is Talking About Could Be 2027's Biggest Winner"
       ]
     },
     {
       "rank": 3,
-      "symbol": "XPEV",
-      "price": 8.54,
-      "gap_pct": 7.15,
-      "premarket_volume": 15459197,
+      "symbol": "ULCC",
+      "price": 9.17,
+      "gap_pct": 13.91,
+      "premarket_volume": 8139432,
       "is_premarket_data": false,
-      "catalyst": "NIO Is Guiding Q4 Revenue Down as Much as 15%. Its December 19 NIO Day Has to Sell 2027",
+      "catalyst": "3 Airline Stocks to Watch as Fuel Prices Shape the 2027 Profit Outlook",
       "headlines": [
-        "NIO Is Guiding Q4 Revenue Down as Much as 15%. Its December 19 NIO Day Has to Sell 2027",
-        "Musk Calls Chinese Carmakers “Super Good.” BYD Is the Proof in Tesla’s Own Market"
+        "3 Airline Stocks to Watch as Fuel Prices Shape the 2027 Profit Outlook",
+        "JetBlue vs. Frontier: debt risks and operating recovery compared"
       ]
     },
     {
       "rank": 4,
-      "symbol": "FRHC",
-      "price": 189.17,
-      "gap_pct": 5.57,
-      "premarket_volume": 475761,
+      "symbol": "MMYT",
+      "price": 60.2,
+      "gap_pct": 13.18,
+      "premarket_volume": 1798851,
       "is_premarket_data": false,
-      "catalyst": "Large-cap US stocks holding gains as broader market sells off",
+      "catalyst": "MakeMyTrip (MMYT) Stock May Be Fully Priced On Current Earnings",
       "headlines": [
-        "Large-cap US stocks holding gains as broader market sells off",
-        "Freedom Holding Is Up 36% in a Year, SEC Fraud Charges and All. An Officer Just Bought $1.6 Million More"
+        "MakeMyTrip (MMYT) Stock May Be Fully Priced On Current Earnings",
+        "Should You Invest in MakeMyTrip (MMYT) Based on Bullish Wall Street Views?"
       ]
     },
     {
       "rank": 5,
-      "symbol": "VSNT",
-      "price": 37.72,
-      "gap_pct": 5.42,
-      "premarket_volume": 2409618,
+      "symbol": "ALK",
+      "price": 39.09,
+      "gap_pct": 11.49,
+      "premarket_volume": 4759704,
       "is_premarket_data": false,
-      "catalyst": "Mario Gabelli’s Top 10 Dividend Picks for 2027",
+      "catalyst": "Why Alaska Air Stock Flew Higher Friday",
       "headlines": [
-        "Mario Gabelli’s Top 10 Dividend Picks for 2027",
-        "The New York Times Builds Lifestyle Portfolio With Letterboxd Deal"
+        "Why Alaska Air Stock Flew Higher Friday",
+        "Wall Street Bulls Look Optimistic About Alaska Air (ALK): Should You Buy?"
       ]
     },
     {
       "rank": 6,
-      "symbol": "LYCA",
-      "price": 40.81,
-      "gap_pct": 5.18,
-      "premarket_volume": 294552,
+      "symbol": "UAL",
+      "price": 113.19,
+      "gap_pct": 10.81,
+      "premarket_volume": 8924772,
       "is_premarket_data": false,
-      "catalyst": "Cisco upgraded, PepsiCo downgraded: Wall Street’s top analyst calls",
+      "catalyst": "United Airlines (UAL) Shares Are Flying High. Here’s Why",
       "headlines": [
-        "Cisco upgraded, PepsiCo downgraded: Wall Street’s top analyst calls",
-        "Cisco upgraded, PepsiCo downgraded: Wall Street's top analyst calls"
+        "United Airlines (UAL) Shares Are Flying High. Here’s Why",
+        "Delta Stock And Other Airlines to Watch as Oil Prices Ease"
       ]
     },
     {
       "rank": 7,
-      "symbol": "GPI",
-      "price": 251.56,
-      "gap_pct": 5.15,
-      "premarket_volume": 564633,
+      "symbol": "ALGT",
+      "price": 95.34,
+      "gap_pct": 10.58,
+      "premarket_volume": 663285,
       "is_premarket_data": false,
-      "catalyst": "Zacks Industry Outlook Highlights Lithia and Group 1 Automotive",
+      "catalyst": "Airline stocks surge as oil prices fall to lowest point since August",
       "headlines": [
-        "Zacks Industry Outlook Highlights Lithia and Group 1 Automotive",
-        "Auto Retail Industry Outlook Weakens: 2 Stocks That Still Hold Promise"
+        "Airline stocks surge as oil prices fall to lowest point since August",
+        "3 Airline Stocks to Watch as Fuel Prices Shape the 2027 Profit Outlook"
       ]
     },
     {
       "rank": 8,
-      "symbol": "BRC",
-      "price": 76.81,
-      "gap_pct": 5.02,
-      "premarket_volume": 805481,
+      "symbol": "SHOP",
+      "price": 161.28,
+      "gap_pct": 10.31,
+      "premarket_volume": 87872139,
       "is_premarket_data": false,
-      "catalyst": "Brady (BRC) Shares Dropped, So What Is Behind The Latest Attention?",
+      "catalyst": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
       "headlines": [
-        "Brady (BRC) Shares Dropped, So What Is Behind The Latest Attention?",
-        "Brady Stock In Focus After Earnings Beat And $100 Million Buyback Expansion"
+        "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
+        "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due"
+      ]
+    },
+    {
+      "rank": 9,
+      "symbol": "SEZL",
+      "price": 151.5,
+      "gap_pct": 9.9,
+      "premarket_volume": 748326,
+      "is_premarket_data": false,
+      "catalyst": "'Buy Now, Pay Later' Platform Sezzle Soars 130% And Wins Over Wall Street",
+      "headlines": [
+        "'Buy Now, Pay Later' Platform Sezzle Soars 130% And Wins Over Wall Street",
+        "Affirm Soars 8% as Wells Fargo Keeps It in Its “Fab 5 of Fintech”"
+      ]
+    },
+    {
+      "rank": 10,
+      "symbol": "LTM",
+      "price": 53.57,
+      "gap_pct": 9.8,
+      "premarket_volume": 1890257,
+      "is_premarket_data": false,
+      "catalyst": "LATAM Airlines Soars 10%, United Up 10% as Sinking Oil Prices Lift Airline Stocks",
+      "headlines": [
+        "LATAM Airlines Soars 10%, United Up 10% as Sinking Oil Prices Lift Airline Stocks",
+        "Copa Holdings' November 2026 Traffic Improves Year Over Year"
       ]
     }
   ]
