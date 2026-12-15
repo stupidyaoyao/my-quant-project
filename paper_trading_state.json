@@ -10,11 +10,7 @@
     "in_position": false
   },
   "AAPL": {
-    "in_position": true,
-    "entry_price": 319.85986221313476,
-    "entry_date": "2026-08-28",
-    "highest_since_entry": 358.5400085449219,
-    "position_fraction": 0.35303681595560676
+    "in_position": false
   },
   "MSFT": {
     "in_position": false
@@ -23,11 +19,7 @@
     "in_position": false
   },
   "PYPL": {
-    "in_position": true,
-    "entry_price": 53.316645915985106,
-    "entry_date": "2026-11-20",
-    "highest_since_entry": 60.20000076293945,
-    "position_fraction": 0.20762821250856667
+    "in_position": false
   },
   "INTC": {
     "in_position": false
@@ -227,11 +219,7 @@
     "position_fraction": 0.20857740880533998
   },
   "PFE": {
-    "in_position": true,
-    "entry_price": 26.773380228996274,
-    "entry_date": "2026-08-07",
-    "highest_since_entry": 30.670000076293945,
-    "position_fraction": 0.3517526954482469
+    "in_position": false
   },
   "RKT": {
     "in_position": true,
@@ -887,5 +875,12 @@
   },
   "TEVA": {
     "in_position": false
+  },
+  "RYTM": {
+    "in_position": true,
+    "entry_price": 127.23358316802978,
+    "entry_date": "2026-12-15",
+    "highest_since_entry": 127.16999816894531,
+    "position_fraction": 0.23380686148370566
   }
 }
