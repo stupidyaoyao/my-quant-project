@@ -1,131 +1,134 @@
 {
-  "scanned_at": "2026-12-12 05:42:19",
+  "scanned_at": "2026-12-15 09:57:32",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "TRLN",
-      "price": 31.01,
-      "gap_pct": 16.93,
-      "premarket_volume": 231214,
+      "symbol": "BRVE",
+      "price": 34.26,
+      "gap_pct": 24.45,
+      "premarket_volume": 1642502,
       "is_premarket_data": false,
-      "catalyst": null,
-      "headlines": []
+      "catalyst": "BRVE Stock Soars 41.5% in a Month: What is Driving the Rally?",
+      "headlines": [
+        "BRVE Stock Soars 41.5% in a Month: What is Driving the Rally?",
+        "A $106 Billion Fund Bought These 3 Stocks Last Quarter"
+      ]
     },
     {
       "rank": 2,
-      "symbol": "AGLT",
-      "price": 10.41,
-      "gap_pct": 14.07,
-      "premarket_volume": 5005312,
+      "symbol": "ORKA",
+      "price": 109.37,
+      "gap_pct": 16.26,
+      "premarket_volume": 5952163,
       "is_premarket_data": false,
-      "catalyst": "Agility Robotics (AGLT) Shares Suddenly Explode. Here’s Why",
+      "catalyst": "Once Yearly Dosing Data Might Change The Case For Oruka Therapeutics Stock",
       "headlines": [
-        "Agility Robotics (AGLT) Shares Suddenly Explode. Here’s Why",
-        "The Humanoid Robot Stock Nobody Is Talking About Could Be 2027's Biggest Winner"
+        "Once Yearly Dosing Data Might Change The Case For Oruka Therapeutics Stock",
+        "Is Oruka Therapeutics (ORKA) Above Fair Value After Trial Results?"
       ]
     },
     {
       "rank": 3,
-      "symbol": "ULCC",
-      "price": 9.17,
-      "gap_pct": 13.91,
-      "premarket_volume": 8139432,
+      "symbol": "MAAS",
+      "price": 17.13,
+      "gap_pct": 12.92,
+      "premarket_volume": 148376,
       "is_premarket_data": false,
-      "catalyst": "3 Airline Stocks to Watch as Fuel Prices Shape the 2027 Profit Outlook",
+      "catalyst": "Maase (MAAS) Stock Looks Stretched Despite Fresh AI Contract News",
       "headlines": [
-        "3 Airline Stocks to Watch as Fuel Prices Shape the 2027 Profit Outlook",
-        "JetBlue vs. Frontier: debt risks and operating recovery compared"
+        "Maase (MAAS) Stock Looks Stretched Despite Fresh AI Contract News",
+        "Maase (MAAS) Secures $50 Million Private Placement"
       ]
     },
     {
       "rank": 4,
-      "symbol": "MMYT",
-      "price": 60.2,
-      "gap_pct": 13.18,
-      "premarket_volume": 1798851,
+      "symbol": "PRM",
+      "price": 31.5,
+      "gap_pct": 11.5,
+      "premarket_volume": 10628254,
       "is_premarket_data": false,
-      "catalyst": "MakeMyTrip (MMYT) Stock May Be Fully Priced On Current Earnings",
+      "catalyst": "Perimeter Group Soars 13% on S&P SmallCap 600 Inclusion",
       "headlines": [
-        "MakeMyTrip (MMYT) Stock May Be Fully Priced On Current Earnings",
-        "Should You Invest in MakeMyTrip (MMYT) Based on Bullish Wall Street Views?"
+        "Perimeter Group Soars 13% on S&P SmallCap 600 Inclusion",
+        "Perimeter Group (PRM) Stock Looks Reasonable Relative To Cash Flow Value"
       ]
     },
     {
       "rank": 5,
-      "symbol": "ALK",
-      "price": 39.09,
-      "gap_pct": 11.49,
-      "premarket_volume": 4759704,
+      "symbol": "COAG",
+      "price": 46.53,
+      "gap_pct": 9.66,
+      "premarket_volume": 457624,
       "is_premarket_data": false,
-      "catalyst": "Why Alaska Air Stock Flew Higher Friday",
+      "catalyst": "Why Smaller Non-AI Stocks Could Be the Sleeper IPOs of 2027",
       "headlines": [
-        "Why Alaska Air Stock Flew Higher Friday",
-        "Wall Street Bulls Look Optimistic About Alaska Air (ALK): Should You Buy?"
+        "Why Smaller Non-AI Stocks Could Be the Sleeper IPOs of 2027",
+        "Hemab Therapeutics Holdings Inc (COAG) (Q3 2026) Earnings Call Highlights: Pivotal SOLARA Trial ..."
       ]
     },
     {
       "rank": 6,
-      "symbol": "UAL",
-      "price": 113.19,
-      "gap_pct": 10.81,
-      "premarket_volume": 8924772,
+      "symbol": "LNC",
+      "price": 36.74,
+      "gap_pct": 7.36,
+      "premarket_volume": 4924043,
       "is_premarket_data": false,
-      "catalyst": "United Airlines (UAL) Shares Are Flying High. Here’s Why",
+      "catalyst": "Better Dividend Stock: RLI vs. Lincoln National",
       "headlines": [
-        "United Airlines (UAL) Shares Are Flying High. Here’s Why",
-        "Delta Stock And Other Airlines to Watch as Oil Prices Ease"
+        "Better Dividend Stock: RLI vs. Lincoln National",
+        "Lincoln National Fell While Profit Rose"
       ]
     },
     {
       "rank": 7,
-      "symbol": "ALGT",
-      "price": 95.34,
-      "gap_pct": 10.58,
-      "premarket_volume": 663285,
+      "symbol": "CTRI",
+      "price": 22.47,
+      "gap_pct": 7.26,
+      "premarket_volume": 2970812,
       "is_premarket_data": false,
-      "catalyst": "Airline stocks surge as oil prices fall to lowest point since August",
+      "catalyst": "Centuri (CTRI) Stock May Be 38% Undervalued On Icahn Stake Sale",
       "headlines": [
-        "Airline stocks surge as oil prices fall to lowest point since August",
-        "3 Airline Stocks to Watch as Fuel Prices Shape the 2027 Profit Outlook"
+        "Centuri (CTRI) Stock May Be 38% Undervalued On Icahn Stake Sale",
+        "Carl Icahn dumps $194M in stock as massive $1.4B debt deadline looms"
       ]
     },
     {
       "rank": 8,
-      "symbol": "SHOP",
-      "price": 161.28,
-      "gap_pct": 10.31,
-      "premarket_volume": 87872139,
+      "symbol": "DDOG",
+      "price": 176.0,
+      "gap_pct": 6.44,
+      "premarket_volume": 6071792,
       "is_premarket_data": false,
-      "catalyst": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
+      "catalyst": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
       "headlines": [
-        "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
-        "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due"
+        "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
+        "Snowflake (SNOW) Is One of AI’s Clearest Software Winners"
       ]
     },
     {
       "rank": 9,
-      "symbol": "SEZL",
-      "price": 151.5,
-      "gap_pct": 9.9,
-      "premarket_volume": 748326,
+      "symbol": "TARS",
+      "price": 79.66,
+      "gap_pct": 6.1,
+      "premarket_volume": 651027,
       "is_premarket_data": false,
-      "catalyst": "'Buy Now, Pay Later' Platform Sezzle Soars 130% And Wins Over Wall Street",
+      "catalyst": "Tarsus Pharmaceuticals (TARS) Stock Could Be Undervalued As Sales Ramp Up",
       "headlines": [
-        "'Buy Now, Pay Later' Platform Sezzle Soars 130% And Wins Over Wall Street",
-        "Affirm Soars 8% as Wells Fargo Keeps It in Its “Fab 5 of Fintech”"
+        "Tarsus Pharmaceuticals (TARS) Stock Could Be Undervalued As Sales Ramp Up",
+        "Tarsus Pharmaceuticals (TARS) Stock Looks Cheap On Its 342% Run"
       ]
     },
     {
       "rank": 10,
-      "symbol": "LTM",
-      "price": 53.57,
-      "gap_pct": 9.8,
-      "premarket_volume": 1890257,
+      "symbol": "KRSA",
+      "price": 44.75,
+      "gap_pct": 6.07,
+      "premarket_volume": 812604,
       "is_premarket_data": false,
-      "catalyst": "LATAM Airlines Soars 10%, United Up 10% as Sinking Oil Prices Lift Airline Stocks",
+      "catalyst": "Korsana Biosciences (KRSA) Stock Is Up 11.9% Today Without Company News",
       "headlines": [
-        "LATAM Airlines Soars 10%, United Up 10% as Sinking Oil Prices Lift Airline Stocks",
-        "Copa Holdings' November 2026 Traffic Improves Year Over Year"
+        "Korsana Biosciences (KRSA) Stock Is Up 11.9% Today Without Company News",
+        "Can Tenet Healthcare Beat Q3 Earnings on Ambulatory Care Strength?"
       ]
     }
   ]
