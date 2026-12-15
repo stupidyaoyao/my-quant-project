@@ -1,54 +1,60 @@
 {
-  "scanned_at": "2026-12-12 05:03:37",
+  "scanned_at": "2026-12-15 09:27:01",
   "news_count": 30,
   "candidates": [
     {
       "symbol": "ORCL",
       "company_name": "Oracle Corporation",
-      "mention_count": 3,
-      "example_headline": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due"
-    },
-    {
-      "symbol": "AVGO",
-      "company_name": "Broadcom",
-      "mention_count": 3,
-      "example_headline": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance"
-    },
-    {
-      "symbol": "COST",
-      "company_name": "Costco",
-      "mention_count": 2,
-      "example_headline": "Jim Cramer gives Costco investors blunt advice after $30 payout"
-    },
-    {
-      "symbol": "NDAQ",
-      "company_name": "Nasdaq, Inc.",
-      "mention_count": 1,
-      "example_headline": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips"
-    },
-    {
-      "symbol": "RL",
-      "company_name": "Ralph Lauren Corporation",
-      "mention_count": 1,
-      "example_headline": "Ralph Lauren (RL) Beats Stock Market Upswing: What Investors Need to Know"
-    },
-    {
-      "symbol": "HON",
-      "company_name": "Honeywell Technologies",
-      "mention_count": 1,
-      "example_headline": "Honeywell International Inc. (HON) Exceeds Market Returns: Some Facts to Consider"
-    },
-    {
-      "symbol": "DOW",
-      "company_name": "Dow Inc.",
-      "mention_count": 1,
-      "example_headline": "Dow Inc. (DOW) Stock Falls Amid Market Uptick: What Investors Need to Know"
+      "mention_count": 9,
+      "example_headline": "European shares fall on fresh AI headwinds from Oracle earnings"
     },
     {
       "symbol": "NVDA",
       "company_name": "Nvidia",
+      "mention_count": 4,
+      "example_headline": "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund"
+    },
+    {
+      "symbol": "INTC",
+      "company_name": "Intel",
+      "mention_count": 2,
+      "example_headline": "European shares fall on fresh AI headwinds from Oracle earnings"
+    },
+    {
+      "symbol": "TGT",
+      "company_name": "Target Corporation",
+      "mention_count": 2,
+      "example_headline": "Jefferies cuts 2027 S&P 500 target as market risks mount"
+    },
+    {
+      "symbol": "NDAQ",
+      "company_name": "Nasdaq, Inc.",
+      "mention_count": 2,
+      "example_headline": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings"
+    },
+    {
+      "symbol": "NFLX",
+      "company_name": "Netflix",
+      "mention_count": 2,
+      "example_headline": "Dow, S&P 500, Nasdaq Futures Climb Overnight As Oracle Results Lift Sentiment Ahead Of PPI Data — ORCL, NFLX, NVAX, USAR Stocks In Focus"
+    },
+    {
+      "symbol": "AAPL",
+      "company_name": "Apple Inc.",
       "mention_count": 1,
-      "example_headline": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles"
+      "example_headline": "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund"
+    },
+    {
+      "symbol": "MSFT",
+      "company_name": "Microsoft",
+      "mention_count": 1,
+      "example_headline": "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund"
+    },
+    {
+      "symbol": "BA",
+      "company_name": "Boeing",
+      "mention_count": 1,
+      "example_headline": "Update: Dow Extends Pullback to Fourth Session Amid Boeing, Nvidia Sell-Off"
     }
   ]
 }
