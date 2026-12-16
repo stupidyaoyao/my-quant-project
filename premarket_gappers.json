@@ -1,134 +1,134 @@
 {
-  "scanned_at": "2026-12-16 05:50:18",
+  "scanned_at": "2026-12-16 20:58:06",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "RLAY",
-      "price": 22.81,
-      "gap_pct": 16.5,
-      "premarket_volume": 13254044,
+      "symbol": "ALKS",
+      "price": 68.06,
+      "gap_pct": 27.48,
+      "premarket_volume": 10386518,
       "is_premarket_data": false,
-      "catalyst": "Relay Therapeutics (RLAY) Soars as FDA Opens Door to Faster Drug Approval",
+      "catalyst": "Alkermes Stock In Focus After Sleep Disorder Trial Success",
       "headlines": [
-        "Relay Therapeutics (RLAY) Soars as FDA Opens Door to Faster Drug Approval",
-        "Relay Therapeutics Stock Has The Bull Case Changed After FDA Pathway Support"
+        "Alkermes Stock In Focus After Sleep Disorder Trial Success",
+        "Mizuho’s top biotech picks for 2027: Six stocks to watch"
       ]
     },
     {
       "rank": 2,
-      "symbol": "MANE",
-      "price": 147.17,
-      "gap_pct": 14.31,
-      "premarket_volume": 1336320,
+      "symbol": "XENE",
+      "price": 52.86,
+      "gap_pct": 24.88,
+      "premarket_volume": 8946913,
       "is_premarket_data": false,
-      "catalyst": "Absci Plummets, Helping The Best-Performing IPO Of 2026 To Surge — Again",
+      "catalyst": "Xenon Pharmaceuticals Stocks Soar 23.8% After Depression Drug Clears Phase 3 Trial",
       "headlines": [
-        "Absci Plummets, Helping The Best-Performing IPO Of 2026 To Surge — Again",
-        "MANE Stock Clocks Double-Digit Gains After Rival Absci’s Hair-Loss Data: Citi Says It Won’t Change The Longer-Term Competitive Picture"
+        "Xenon Pharmaceuticals Stocks Soar 23.8% After Depression Drug Clears Phase 3 Trial",
+        "Axsome Sinks 10% as Chief Commercial Officer Resigns: RBC Calls Change “Optically Negative”"
       ]
     },
     {
       "rank": 3,
-      "symbol": "NET",
-      "price": 343.54,
-      "gap_pct": 10.27,
-      "premarket_volume": 12162777,
+      "symbol": "FRVO",
+      "price": 16.62,
+      "gap_pct": 23.15,
+      "premarket_volume": 19192333,
       "is_premarket_data": false,
-      "catalyst": "Cloudflare stock jumps after landing an $8.6B AI deal, its biggest ever",
+      "catalyst": "Trump administration backs clean geothermal power with $4.3-billion loan",
       "headlines": [
-        "Cloudflare stock jumps after landing an $8.6B AI deal, its biggest ever",
-        "Why Cloudflare's $8.6B AI deal will be 'good for them'"
+        "Trump administration backs clean geothermal power with $4.3-billion loan",
+        "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google"
       ]
     },
     {
       "rank": 4,
-      "symbol": "ORCL",
-      "price": 108.32,
-      "gap_pct": 9.86,
-      "premarket_volume": 97704234,
+      "symbol": "JBL",
+      "price": 286.56,
+      "gap_pct": 20.63,
+      "premarket_volume": 3830147,
       "is_premarket_data": false,
-      "catalyst": "Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'",
+      "catalyst": "Jabil: Fiscal Q1 Earnings Snapshot",
       "headlines": [
-        "Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'",
-        "Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets"
+        "Jabil: Fiscal Q1 Earnings Snapshot",
+        "Why Jabil Rocketed Over 20% Today"
       ]
     },
     {
       "rank": 5,
-      "symbol": "IQMX",
-      "price": 12.3,
-      "gap_pct": 9.33,
-      "premarket_volume": 1960227,
+      "symbol": "TXG",
+      "price": 71.91,
+      "gap_pct": 17.87,
+      "premarket_volume": 2470825,
       "is_premarket_data": false,
-      "catalyst": "IQM Quantum Computers Secures £14 Million UK Quantum Computing Contract and Plans Edinburgh R&D Hub",
+      "catalyst": "10x Genomics Soars 15% as Life Science Tools Stocks Rally",
       "headlines": [
-        "IQM Quantum Computers Secures £14 Million UK Quantum Computing Contract and Plans Edinburgh R&D Hub",
-        "IQM Quantum Computers Oyj (HLSE:IQMX) Lands UK ProQure Lead Role After €82.53 Million Raise"
+        "10x Genomics Soars 15% as Life Science Tools Stocks Rally",
+        "10x Genomics (TXG) Stock Looks Fully Priced On Current Sales"
       ]
     },
     {
       "rank": 6,
-      "symbol": "FSLY",
-      "price": 18.81,
-      "gap_pct": 8.67,
-      "premarket_volume": 5435223,
+      "symbol": "WOR",
+      "price": 63.95,
+      "gap_pct": 17.77,
+      "premarket_volume": 988960,
       "is_premarket_data": false,
-      "catalyst": "Axon Enterprise vs. Fastly: Which Stock Is a Better Buy for 2027?",
+      "catalyst": "Worthington Enterprises Q2 Earnings Call Highlights",
       "headlines": [
-        "Axon Enterprise vs. Fastly: Which Stock Is a Better Buy for 2027?",
-        "NET Stock Jumps on Cloudflare's $8.6B AI Deal: Can Growth Justify 43x Sales?"
+        "Worthington Enterprises Q2 Earnings Call Highlights",
+        "Worthington Enterprises jumps 17% after $25 million revenue beat"
       ]
     },
     {
       "rank": 7,
-      "symbol": "LMND",
-      "price": 37.81,
-      "gap_pct": 8.52,
-      "premarket_volume": 2159161,
+      "symbol": "CBRS",
+      "price": 127.98,
+      "gap_pct": 17.45,
+      "premarket_volume": 12396778,
       "is_premarket_data": false,
-      "catalyst": "How Lemonade (LMND) More Than Doubled Premiums in Force With 50 Fewer Employees",
+      "catalyst": "Cerebras Is the Real Winner of OpenAI’s IPO Plans. Its Backlog Rides on One Buyer",
       "headlines": [
-        "How Lemonade (LMND) More Than Doubled Premiums in Force With 50 Fewer Employees",
-        "Veterinary Bills May Rise in 2027: 4 Pet Insurance Stocks to Watch"
+        "Cerebras Is the Real Winner of OpenAI’s IPO Plans. Its Backlog Rides on One Buyer",
+        "Cerebras Stocks Surge 12.1% After Susquehanna Starts Coverage With $150 Target"
       ]
     },
     {
       "rank": 8,
-      "symbol": "ABVX",
-      "price": 77.31,
-      "gap_pct": 8.47,
-      "premarket_volume": 2695080,
+      "symbol": "EXK",
+      "price": 7.8,
+      "gap_pct": 16.49,
+      "premarket_volume": 39482576,
       "is_premarket_data": false,
-      "catalyst": "Is ABIVAX Société Anonyme (ENXTPA:ABVX) Undervalued As Investors Reassess Its Latest Results?",
+      "catalyst": "First Majestic Silver Stocks Tumble 13% After $2.6 Billion Endeavour Deal",
       "headlines": [
-        "Is ABIVAX Société Anonyme (ENXTPA:ABVX) Undervalued As Investors Reassess Its Latest Results?",
-        "Abivax earnings analysis: questions answered and next catalysts"
+        "First Majestic Silver Stocks Tumble 13% After $2.6 Billion Endeavour Deal",
+        "Basic Materials Roundup: Market Talk"
       ]
     },
     {
       "rank": 9,
-      "symbol": "HSAI",
-      "price": 14.76,
-      "gap_pct": 8.21,
-      "premarket_volume": 2984683,
+      "symbol": "ORKA",
+      "price": 121.83,
+      "gap_pct": 15.71,
+      "premarket_volume": 4473873,
       "is_premarket_data": false,
-      "catalyst": "Hesai (HSAI) Stock May Be 35% Undervalued On Cash Flow Potential",
+      "catalyst": "Oruka Therapeutics Soars 15% as “Upsized” $800 Million Offering Prices at $100",
       "headlines": [
-        "Hesai (HSAI) Stock May Be 35% Undervalued On Cash Flow Potential",
-        "Musk: “Tesla Has Superhuman Vision.” The EU Is Expected to Vote on Approving FSD December 15"
+        "Oruka Therapeutics Soars 15% as “Upsized” $800 Million Offering Prices at $100",
+        "Oruka Stock Rallies 16% on Positive Psoriasis Data as Phase III Nears"
       ]
     },
     {
       "rank": 10,
-      "symbol": "LIFE",
-      "price": 41.35,
-      "gap_pct": 7.49,
-      "premarket_volume": 2136615,
+      "symbol": "GRAL",
+      "price": 99.8,
+      "gap_pct": 14.71,
+      "premarket_volume": 1544829,
       "is_premarket_data": false,
-      "catalyst": "Ethos stock rises on Russell 3000 index inclusion news",
+      "catalyst": "GRAIL Stocks Jump 11.9% as Galleri Approval Outweighs Price Cut",
       "headlines": [
-        "Ethos stock rises on Russell 3000 index inclusion news",
-        "Ethos Nearly Tripled New Policies. What Happened to Revenue per Policy?"
+        "GRAIL Stocks Jump 11.9% as Galleri Approval Outweighs Price Cut",
+        "Does GRAIL Stock's Climb Since March Change Your View?"
       ]
     }
   ]
