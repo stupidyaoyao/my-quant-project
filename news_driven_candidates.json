@@ -1,60 +1,60 @@
 {
-  "scanned_at": "2026-12-15 09:27:01",
+  "scanned_at": "2026-12-16 05:33:04",
   "news_count": 30,
   "candidates": [
     {
-      "symbol": "ORCL",
-      "company_name": "Oracle Corporation",
-      "mention_count": 9,
-      "example_headline": "European shares fall on fresh AI headwinds from Oracle earnings"
-    },
-    {
       "symbol": "NVDA",
       "company_name": "Nvidia",
-      "mention_count": 4,
-      "example_headline": "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund"
-    },
-    {
-      "symbol": "INTC",
-      "company_name": "Intel",
-      "mention_count": 2,
-      "example_headline": "European shares fall on fresh AI headwinds from Oracle earnings"
+      "mention_count": 7,
+      "example_headline": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus"
     },
     {
       "symbol": "TGT",
       "company_name": "Target Corporation",
       "mention_count": 2,
-      "example_headline": "Jefferies cuts 2027 S&P 500 target as market risks mount"
+      "example_headline": "JPMorgan, Jefferies slash 2027 S&P 500 targets: Here's why"
     },
     {
-      "symbol": "NDAQ",
-      "company_name": "Nasdaq, Inc.",
+      "symbol": "ORCL",
+      "company_name": "Oracle Corporation",
       "mention_count": 2,
-      "example_headline": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings"
+      "example_headline": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data"
     },
     {
-      "symbol": "NFLX",
-      "company_name": "Netflix",
-      "mention_count": 2,
-      "example_headline": "Dow, S&P 500, Nasdaq Futures Climb Overnight As Oracle Results Lift Sentiment Ahead Of PPI Data — ORCL, NFLX, NVAX, USAR Stocks In Focus"
-    },
-    {
-      "symbol": "AAPL",
-      "company_name": "Apple Inc.",
+      "symbol": "JPM",
+      "company_name": "JPMorgan Chase",
       "mention_count": 1,
-      "example_headline": "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund"
+      "example_headline": "JPMorgan, Jefferies slash 2027 S&P 500 targets: Here's why"
     },
     {
-      "symbol": "MSFT",
-      "company_name": "Microsoft",
+      "symbol": "MS",
+      "company_name": "Morgan Stanley",
       "mention_count": 1,
-      "example_headline": "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund"
+      "example_headline": "Morgan Stanley's Mike Wilson Says Buy the Dip as Fed Hawkishness Peaks"
     },
     {
-      "symbol": "BA",
-      "company_name": "Boeing",
+      "symbol": "BAC",
+      "company_name": "Bank of America",
       "mention_count": 1,
-      "example_headline": "Update: Dow Extends Pullback to Fourth Session Amid Boeing, Nvidia Sell-Off"
+      "example_headline": "‘I Still See Problems With the Index Itself,’ Bank of America’s Savita Subramanian Just Warned. Here’s What Wall Street’s Lowest Target Means for a 66-Year-Old’s $900,000 Index Fund"
+    },
+    {
+      "symbol": "INTC",
+      "company_name": "Intel",
+      "mention_count": 1,
+      "example_headline": "U.S. stock futures fall as rate hike fears, tech losses batter Wall St"
+    },
+    {
+      "symbol": "SNDK",
+      "company_name": "Sandisk",
+      "mention_count": 1,
+      "example_headline": "Why Sandisk Stock Fell Today"
+    },
+    {
+      "symbol": "PFE",
+      "company_name": "Pfizer",
+      "mention_count": 1,
+      "example_headline": "Stock Market Today, Dec. 15: Pfizer Falls After Issuing 2027 Guidance Below Wall Street Estimates"
     }
   ]
 }
