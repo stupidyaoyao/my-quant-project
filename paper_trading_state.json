@@ -10,7 +10,11 @@
     "in_position": false
   },
   "AAPL": {
-    "in_position": false
+    "in_position": true,
+    "entry_price": 332.8363484344482,
+    "entry_date": "2026-12-14",
+    "highest_since_entry": 332.6700134277344,
+    "position_fraction": 0.3177037559327566
   },
   "MSFT": {
     "in_position": false
@@ -19,7 +23,11 @@
     "in_position": false
   },
   "PYPL": {
-    "in_position": false
+    "in_position": true,
+    "entry_price": 54.41719438934326,
+    "entry_date": "2026-12-14",
+    "highest_since_entry": 54.38999938964844,
+    "position_fraction": 0.20272322754749725
   },
   "INTC": {
     "in_position": false
