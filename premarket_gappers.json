@@ -1,134 +1,134 @@
 {
-  "scanned_at": "2026-12-15 09:57:32",
+  "scanned_at": "2026-12-16 05:50:18",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "BRVE",
-      "price": 34.26,
-      "gap_pct": 24.45,
-      "premarket_volume": 1642502,
+      "symbol": "RLAY",
+      "price": 22.81,
+      "gap_pct": 16.5,
+      "premarket_volume": 13254044,
       "is_premarket_data": false,
-      "catalyst": "BRVE Stock Soars 41.5% in a Month: What is Driving the Rally?",
+      "catalyst": "Relay Therapeutics (RLAY) Soars as FDA Opens Door to Faster Drug Approval",
       "headlines": [
-        "BRVE Stock Soars 41.5% in a Month: What is Driving the Rally?",
-        "A $106 Billion Fund Bought These 3 Stocks Last Quarter"
+        "Relay Therapeutics (RLAY) Soars as FDA Opens Door to Faster Drug Approval",
+        "Relay Therapeutics Stock Has The Bull Case Changed After FDA Pathway Support"
       ]
     },
     {
       "rank": 2,
-      "symbol": "ORKA",
-      "price": 109.37,
-      "gap_pct": 16.26,
-      "premarket_volume": 5952163,
+      "symbol": "MANE",
+      "price": 147.17,
+      "gap_pct": 14.31,
+      "premarket_volume": 1336320,
       "is_premarket_data": false,
-      "catalyst": "Once Yearly Dosing Data Might Change The Case For Oruka Therapeutics Stock",
+      "catalyst": "Absci Plummets, Helping The Best-Performing IPO Of 2026 To Surge — Again",
       "headlines": [
-        "Once Yearly Dosing Data Might Change The Case For Oruka Therapeutics Stock",
-        "Is Oruka Therapeutics (ORKA) Above Fair Value After Trial Results?"
+        "Absci Plummets, Helping The Best-Performing IPO Of 2026 To Surge — Again",
+        "MANE Stock Clocks Double-Digit Gains After Rival Absci’s Hair-Loss Data: Citi Says It Won’t Change The Longer-Term Competitive Picture"
       ]
     },
     {
       "rank": 3,
-      "symbol": "MAAS",
-      "price": 17.13,
-      "gap_pct": 12.92,
-      "premarket_volume": 148376,
+      "symbol": "NET",
+      "price": 343.54,
+      "gap_pct": 10.27,
+      "premarket_volume": 12162777,
       "is_premarket_data": false,
-      "catalyst": "Maase (MAAS) Stock Looks Stretched Despite Fresh AI Contract News",
+      "catalyst": "Cloudflare stock jumps after landing an $8.6B AI deal, its biggest ever",
       "headlines": [
-        "Maase (MAAS) Stock Looks Stretched Despite Fresh AI Contract News",
-        "Maase (MAAS) Secures $50 Million Private Placement"
+        "Cloudflare stock jumps after landing an $8.6B AI deal, its biggest ever",
+        "Why Cloudflare's $8.6B AI deal will be 'good for them'"
       ]
     },
     {
       "rank": 4,
-      "symbol": "PRM",
-      "price": 31.5,
-      "gap_pct": 11.5,
-      "premarket_volume": 10628254,
+      "symbol": "ORCL",
+      "price": 108.32,
+      "gap_pct": 9.86,
+      "premarket_volume": 97704234,
       "is_premarket_data": false,
-      "catalyst": "Perimeter Group Soars 13% on S&P SmallCap 600 Inclusion",
+      "catalyst": "Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'",
       "headlines": [
-        "Perimeter Group Soars 13% on S&P SmallCap 600 Inclusion",
-        "Perimeter Group (PRM) Stock Looks Reasonable Relative To Cash Flow Value"
+        "Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'",
+        "Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets"
       ]
     },
     {
       "rank": 5,
-      "symbol": "COAG",
-      "price": 46.53,
-      "gap_pct": 9.66,
-      "premarket_volume": 457624,
+      "symbol": "IQMX",
+      "price": 12.3,
+      "gap_pct": 9.33,
+      "premarket_volume": 1960227,
       "is_premarket_data": false,
-      "catalyst": "Why Smaller Non-AI Stocks Could Be the Sleeper IPOs of 2027",
+      "catalyst": "IQM Quantum Computers Secures £14 Million UK Quantum Computing Contract and Plans Edinburgh R&D Hub",
       "headlines": [
-        "Why Smaller Non-AI Stocks Could Be the Sleeper IPOs of 2027",
-        "Hemab Therapeutics Holdings Inc (COAG) (Q3 2026) Earnings Call Highlights: Pivotal SOLARA Trial ..."
+        "IQM Quantum Computers Secures £14 Million UK Quantum Computing Contract and Plans Edinburgh R&D Hub",
+        "IQM Quantum Computers Oyj (HLSE:IQMX) Lands UK ProQure Lead Role After €82.53 Million Raise"
       ]
     },
     {
       "rank": 6,
-      "symbol": "LNC",
-      "price": 36.74,
-      "gap_pct": 7.36,
-      "premarket_volume": 4924043,
+      "symbol": "FSLY",
+      "price": 18.81,
+      "gap_pct": 8.67,
+      "premarket_volume": 5435223,
       "is_premarket_data": false,
-      "catalyst": "Better Dividend Stock: RLI vs. Lincoln National",
+      "catalyst": "Axon Enterprise vs. Fastly: Which Stock Is a Better Buy for 2027?",
       "headlines": [
-        "Better Dividend Stock: RLI vs. Lincoln National",
-        "Lincoln National Fell While Profit Rose"
+        "Axon Enterprise vs. Fastly: Which Stock Is a Better Buy for 2027?",
+        "NET Stock Jumps on Cloudflare's $8.6B AI Deal: Can Growth Justify 43x Sales?"
       ]
     },
     {
       "rank": 7,
-      "symbol": "CTRI",
-      "price": 22.47,
-      "gap_pct": 7.26,
-      "premarket_volume": 2970812,
+      "symbol": "LMND",
+      "price": 37.81,
+      "gap_pct": 8.52,
+      "premarket_volume": 2159161,
       "is_premarket_data": false,
-      "catalyst": "Centuri (CTRI) Stock May Be 38% Undervalued On Icahn Stake Sale",
+      "catalyst": "How Lemonade (LMND) More Than Doubled Premiums in Force With 50 Fewer Employees",
       "headlines": [
-        "Centuri (CTRI) Stock May Be 38% Undervalued On Icahn Stake Sale",
-        "Carl Icahn dumps $194M in stock as massive $1.4B debt deadline looms"
+        "How Lemonade (LMND) More Than Doubled Premiums in Force With 50 Fewer Employees",
+        "Veterinary Bills May Rise in 2027: 4 Pet Insurance Stocks to Watch"
       ]
     },
     {
       "rank": 8,
-      "symbol": "DDOG",
-      "price": 176.0,
-      "gap_pct": 6.44,
-      "premarket_volume": 6071792,
+      "symbol": "ABVX",
+      "price": 77.31,
+      "gap_pct": 8.47,
+      "premarket_volume": 2695080,
       "is_premarket_data": false,
-      "catalyst": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
+      "catalyst": "Is ABIVAX Société Anonyme (ENXTPA:ABVX) Undervalued As Investors Reassess Its Latest Results?",
       "headlines": [
-        "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
-        "Snowflake (SNOW) Is One of AI’s Clearest Software Winners"
+        "Is ABIVAX Société Anonyme (ENXTPA:ABVX) Undervalued As Investors Reassess Its Latest Results?",
+        "Abivax earnings analysis: questions answered and next catalysts"
       ]
     },
     {
       "rank": 9,
-      "symbol": "TARS",
-      "price": 79.66,
-      "gap_pct": 6.1,
-      "premarket_volume": 651027,
+      "symbol": "HSAI",
+      "price": 14.76,
+      "gap_pct": 8.21,
+      "premarket_volume": 2984683,
       "is_premarket_data": false,
-      "catalyst": "Tarsus Pharmaceuticals (TARS) Stock Could Be Undervalued As Sales Ramp Up",
+      "catalyst": "Hesai (HSAI) Stock May Be 35% Undervalued On Cash Flow Potential",
       "headlines": [
-        "Tarsus Pharmaceuticals (TARS) Stock Could Be Undervalued As Sales Ramp Up",
-        "Tarsus Pharmaceuticals (TARS) Stock Looks Cheap On Its 342% Run"
+        "Hesai (HSAI) Stock May Be 35% Undervalued On Cash Flow Potential",
+        "Musk: “Tesla Has Superhuman Vision.” The EU Is Expected to Vote on Approving FSD December 15"
       ]
     },
     {
       "rank": 10,
-      "symbol": "KRSA",
-      "price": 44.75,
-      "gap_pct": 6.07,
-      "premarket_volume": 812604,
+      "symbol": "LIFE",
+      "price": 41.35,
+      "gap_pct": 7.49,
+      "premarket_volume": 2136615,
       "is_premarket_data": false,
-      "catalyst": "Korsana Biosciences (KRSA) Stock Is Up 11.9% Today Without Company News",
+      "catalyst": "Ethos stock rises on Russell 3000 index inclusion news",
       "headlines": [
-        "Korsana Biosciences (KRSA) Stock Is Up 11.9% Today Without Company News",
-        "Can Tenet Healthcare Beat Q3 Earnings on Ambulatory Care Strength?"
+        "Ethos stock rises on Russell 3000 index inclusion news",
+        "Ethos Nearly Tripled New Policies. What Happened to Revenue per Policy?"
       ]
     }
   ]
