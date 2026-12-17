@@ -1,134 +1,134 @@
 {
-  "scanned_at": "2026-12-16 20:58:06",
+  "scanned_at": "2026-12-17 17:51:46",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "ALKS",
-      "price": 68.06,
-      "gap_pct": 27.48,
-      "premarket_volume": 10386518,
+      "symbol": "AGLT",
+      "price": 12.58,
+      "gap_pct": 22.37,
+      "premarket_volume": 4892269,
       "is_premarket_data": false,
-      "catalyst": "Alkermes Stock In Focus After Sleep Disorder Trial Success",
+      "catalyst": "Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger",
       "headlines": [
-        "Alkermes Stock In Focus After Sleep Disorder Trial Success",
-        "Mizuho’s top biotech picks for 2027: Six stocks to watch"
+        "Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger",
+        "Can Agility Robotics (AGLT) Justify Its Price After A 42% Jump?"
       ]
     },
     {
       "rank": 2,
-      "symbol": "XENE",
-      "price": 52.86,
-      "gap_pct": 24.88,
-      "premarket_volume": 8946913,
+      "symbol": "MRNA",
+      "price": 267.69,
+      "gap_pct": 21.22,
+      "premarket_volume": 25126307,
       "is_premarket_data": false,
-      "catalyst": "Xenon Pharmaceuticals Stocks Soar 23.8% After Depression Drug Clears Phase 3 Trial",
+      "catalyst": "Moderna stock soars on early bladder cancer shot results",
       "headlines": [
-        "Xenon Pharmaceuticals Stocks Soar 23.8% After Depression Drug Clears Phase 3 Trial",
-        "Axsome Sinks 10% as Chief Commercial Officer Resigns: RBC Calls Change “Optically Negative”"
+        "Moderna stock soars on early bladder cancer shot results",
+        "Lutnick faces grilling on chip exports, Moderna surges on cancer vaccine progress"
       ]
     },
     {
       "rank": 3,
-      "symbol": "FRVO",
-      "price": 16.62,
-      "gap_pct": 23.15,
-      "premarket_volume": 19192333,
+      "symbol": "KMX",
+      "price": 56.9,
+      "gap_pct": 15.14,
+      "premarket_volume": 3493087,
       "is_premarket_data": false,
-      "catalyst": "Trump administration backs clean geothermal power with $4.3-billion loan",
+      "catalyst": "CarMax’s Turnaround Is Showing Up in the Numbers",
       "headlines": [
-        "Trump administration backs clean geothermal power with $4.3-billion loan",
-        "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google"
+        "CarMax’s Turnaround Is Showing Up in the Numbers",
+        "CarMax’s Bet on More Affordable Used Cars Fuels the Stock’s Best Year Since 2009"
       ]
     },
     {
       "rank": 4,
-      "symbol": "JBL",
-      "price": 286.56,
-      "gap_pct": 20.63,
-      "premarket_volume": 3830147,
+      "symbol": "BMNR",
+      "price": 12.26,
+      "gap_pct": 14.97,
+      "premarket_volume": 23657401,
       "is_premarket_data": false,
-      "catalyst": "Jabil: Fiscal Q1 Earnings Snapshot",
+      "catalyst": "Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027",
       "headlines": [
-        "Jabil: Fiscal Q1 Earnings Snapshot",
-        "Why Jabil Rocketed Over 20% Today"
+        "Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027",
+        "FactSet Research (FDS) Beats Q1 Earnings and Revenue Estimates"
       ]
     },
     {
       "rank": 5,
-      "symbol": "TXG",
-      "price": 71.91,
-      "gap_pct": 17.87,
-      "premarket_volume": 2470825,
+      "symbol": "ALAB",
+      "price": 236.58,
+      "gap_pct": 14.06,
+      "premarket_volume": 2440934,
       "is_premarket_data": false,
-      "catalyst": "10x Genomics Soars 15% as Life Science Tools Stocks Rally",
+      "catalyst": "Wolfspeed Soars 36% on $600 Million Micron Deal: “A Defining Step”",
       "headlines": [
-        "10x Genomics Soars 15% as Life Science Tools Stocks Rally",
-        "10x Genomics (TXG) Stock Looks Fully Priced On Current Sales"
+        "Wolfspeed Soars 36% on $600 Million Micron Deal: “A Defining Step”",
+        "Oklo Soars 6% on Expanded Lightbridge Fuel Pact as AI Rally Lifts Nuclear Stocks"
       ]
     },
     {
       "rank": 6,
-      "symbol": "WOR",
-      "price": 63.95,
-      "gap_pct": 17.77,
-      "premarket_volume": 988960,
+      "symbol": "SITM",
+      "price": 175.78,
+      "gap_pct": 13.23,
+      "premarket_volume": 957736,
       "is_premarket_data": false,
-      "catalyst": "Worthington Enterprises Q2 Earnings Call Highlights",
+      "catalyst": "A $1.8 Billion Fund Bought These 3 Stocks Last Quarter",
       "headlines": [
-        "Worthington Enterprises Q2 Earnings Call Highlights",
-        "Worthington Enterprises jumps 17% after $25 million revenue beat"
+        "A $1.8 Billion Fund Bought These 3 Stocks Last Quarter",
+        "Cognex Targets Double-Digit Growth as AI Inspections and RealSense Expand Its Reach"
       ]
     },
     {
       "rank": 7,
-      "symbol": "CBRS",
-      "price": 127.98,
-      "gap_pct": 17.45,
-      "premarket_volume": 12396778,
+      "symbol": "CRDO",
+      "price": 104.64,
+      "gap_pct": 12.97,
+      "premarket_volume": 5479020,
       "is_premarket_data": false,
-      "catalyst": "Cerebras Is the Real Winner of OpenAI’s IPO Plans. Its Backlog Rides on One Buyer",
+      "catalyst": "Credo Soars 12% as Anthropic’s $17 Billion Nvidia Chip Hunt Extends Chip Rally",
       "headlines": [
-        "Cerebras Is the Real Winner of OpenAI’s IPO Plans. Its Backlog Rides on One Buyer",
-        "Cerebras Stocks Surge 12.1% After Susquehanna Starts Coverage With $150 Target"
+        "Credo Soars 12% as Anthropic’s $17 Billion Nvidia Chip Hunt Extends Chip Rally",
+        "Credo vs. Astera Labs: Which AI Connectivity Stock Has More Upside?"
       ]
     },
     {
       "rank": 8,
-      "symbol": "EXK",
-      "price": 7.8,
-      "gap_pct": 16.49,
-      "premarket_volume": 39482576,
+      "symbol": "PENG",
+      "price": 42.6,
+      "gap_pct": 12.25,
+      "premarket_volume": 915339,
       "is_premarket_data": false,
-      "catalyst": "First Majestic Silver Stocks Tumble 13% After $2.6 Billion Endeavour Deal",
+      "catalyst": "Memory Card Launch Could Change The Case For Penguin Solutions Stock",
       "headlines": [
-        "First Majestic Silver Stocks Tumble 13% After $2.6 Billion Endeavour Deal",
-        "Basic Materials Roundup: Market Talk"
+        "Memory Card Launch Could Change The Case For Penguin Solutions Stock",
+        "Can Penguin Solutions' Record Backlog Sustain Strong Revenue Growth?"
       ]
     },
     {
       "rank": 9,
-      "symbol": "ORKA",
-      "price": 121.83,
-      "gap_pct": 15.71,
-      "premarket_volume": 4473873,
+      "symbol": "CIFR",
+      "price": 7.38,
+      "gap_pct": 11.92,
+      "premarket_volume": 58297239,
       "is_premarket_data": false,
-      "catalyst": "Oruka Therapeutics Soars 15% as “Upsized” $800 Million Offering Prices at $100",
+      "catalyst": "Cipher Digital Soars 13% on Texas Grid Approval for Gigawatt Campus: “Extraordinarily Rare”",
       "headlines": [
-        "Oruka Therapeutics Soars 15% as “Upsized” $800 Million Offering Prices at $100",
-        "Oruka Stock Rallies 16% on Positive Psoriasis Data as Phase III Nears"
+        "Cipher Digital Soars 13% on Texas Grid Approval for Gigawatt Campus: “Extraordinarily Rare”",
+        "BC-Most Active Stocks"
       ]
     },
     {
       "rank": 10,
-      "symbol": "GRAL",
-      "price": 99.8,
-      "gap_pct": 14.71,
-      "premarket_volume": 1544829,
+      "symbol": "BHFAP",
+      "price": 12.21,
+      "gap_pct": 11.81,
+      "premarket_volume": 87295,
       "is_premarket_data": false,
-      "catalyst": "GRAIL Stocks Jump 11.9% as Galleri Approval Outweighs Price Cut",
+      "catalyst": "MetLife Sinks 8%, Brighthouse Down 12% as Life Insurers Sell Off Together",
       "headlines": [
-        "GRAIL Stocks Jump 11.9% as Galleri Approval Outweighs Price Cut",
-        "Does GRAIL Stock's Climb Since March Change Your View?"
+        "MetLife Sinks 8%, Brighthouse Down 12% as Life Insurers Sell Off Together",
+        "Brighthouse Financial (BHF) Falls to 5-Year Low After This Painful Surprise"
       ]
     }
   ]
