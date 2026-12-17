@@ -188,11 +188,7 @@
     "in_position": false
   },
   "RKLB": {
-    "in_position": true,
-    "entry_price": 59.20959030532837,
-    "entry_date": "2026-10-14",
-    "highest_since_entry": 59.18000030517578,
-    "position_fraction": 0.10366674921667582
+    "in_position": false
   },
   "BB": {
     "in_position": false
@@ -470,7 +466,7 @@
     "in_position": true,
     "entry_price": 14.66883072710037,
     "entry_date": "2026-12-02",
-    "highest_since_entry": 14.661499977111816,
+    "highest_since_entry": 14.770000457763672,
     "position_fraction": 0.29177099194006667
   },
   "NKE": {
