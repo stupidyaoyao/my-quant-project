@@ -1,134 +1,134 @@
 {
-  "scanned_at": "2026-12-17 17:51:46",
+  "scanned_at": "2026-12-18 17:37:28",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "AGLT",
-      "price": 12.58,
-      "gap_pct": 22.37,
-      "premarket_volume": 4892269,
+      "symbol": "LEGN",
+      "price": 20.74,
+      "gap_pct": 14.78,
+      "premarket_volume": 4492934,
       "is_premarket_data": false,
-      "catalyst": "Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger",
+      "catalyst": "Johnson & Johnson Just Dropped 11% in a Month. Is It Time to Sell, or Load Up?",
       "headlines": [
-        "Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger",
-        "Can Agility Robotics (AGLT) Justify Its Price After A 42% Jump?"
+        "Johnson & Johnson Just Dropped 11% in a Month. Is It Time to Sell, or Load Up?",
+        "Guggenheim Raises Its Johnson & Johnson Target to $295. Is It Still Too Low?"
       ]
     },
     {
       "rank": 2,
-      "symbol": "MRNA",
-      "price": 267.69,
-      "gap_pct": 21.22,
-      "premarket_volume": 25126307,
+      "symbol": "QNT",
+      "price": 65.61,
+      "gap_pct": 12.67,
+      "premarket_volume": 2853307,
       "is_premarket_data": false,
-      "catalyst": "Moderna stock soars on early bladder cancer shot results",
+      "catalyst": "What’s Going On With Quantinuum (QNT)?",
       "headlines": [
-        "Moderna stock soars on early bladder cancer shot results",
-        "Lutnick faces grilling on chip exports, Moderna surges on cancer vaccine progress"
+        "What’s Going On With Quantinuum (QNT)?",
+        "Quantinuum (QNT) Stock Looks Stretched Following A Quantum Manufacturing Deal"
       ]
     },
     {
       "rank": 3,
-      "symbol": "KMX",
-      "price": 56.9,
-      "gap_pct": 15.14,
-      "premarket_volume": 3493087,
+      "symbol": "RGTI",
+      "price": 12.66,
+      "gap_pct": 12.58,
+      "premarket_volume": 14944562,
       "is_premarket_data": false,
-      "catalyst": "CarMax’s Turnaround Is Showing Up in the Numbers",
+      "catalyst": "IonQ Is Down 20% in 2026 Despite Today’s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?",
       "headlines": [
-        "CarMax’s Turnaround Is Showing Up in the Numbers",
-        "CarMax’s Bet on More Affordable Used Cars Fuels the Stock’s Best Year Since 2009"
+        "IonQ Is Down 20% in 2026 Despite Today’s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?",
+        "Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $14 by the End of 2027?"
       ]
     },
     {
       "rank": 4,
-      "symbol": "BMNR",
-      "price": 12.26,
-      "gap_pct": 14.97,
-      "premarket_volume": 23657401,
+      "symbol": "BB",
+      "price": 13.05,
+      "gap_pct": 11.43,
+      "premarket_volume": 37701559,
       "is_premarket_data": false,
-      "catalyst": "Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027",
+      "catalyst": "Stock Market Today: Dow Jumps 800 Points As IBM Nears Entry; Palantir Follows Through (Live Coverage)",
       "headlines": [
-        "Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027",
-        "FactSet Research (FDS) Beats Q1 Earnings and Revenue Estimates"
+        "Stock Market Today: Dow Jumps 800 Points As IBM Nears Entry; Palantir Follows Through (Live Coverage)",
+        "BlackBerry (BB) Q3 2027 Earnings Call Transcript"
       ]
     },
     {
       "rank": 5,
-      "symbol": "ALAB",
-      "price": 236.58,
-      "gap_pct": 14.06,
-      "premarket_volume": 2440934,
+      "symbol": "IQMX",
+      "price": 14.83,
+      "gap_pct": 10.43,
+      "premarket_volume": 2487838,
       "is_premarket_data": false,
-      "catalyst": "Wolfspeed Soars 36% on $600 Million Micron Deal: “A Defining Step”",
+      "catalyst": "IQM Quantum Computers Secures £14 Million UK Quantum Computing Contract and Plans Edinburgh R&D Hub",
       "headlines": [
-        "Wolfspeed Soars 36% on $600 Million Micron Deal: “A Defining Step”",
-        "Oklo Soars 6% on Expanded Lightbridge Fuel Pact as AI Rally Lifts Nuclear Stocks"
+        "IQM Quantum Computers Secures £14 Million UK Quantum Computing Contract and Plans Edinburgh R&D Hub",
+        "IQM Quantum Computers Oyj (HLSE:IQMX) Lands UK ProQure Lead Role After €82.53 Million Raise"
       ]
     },
     {
       "rank": 6,
-      "symbol": "SITM",
-      "price": 175.78,
-      "gap_pct": 13.23,
-      "premarket_volume": 957736,
+      "symbol": "DAN",
+      "price": 20.66,
+      "gap_pct": 10.13,
+      "premarket_volume": 884004,
       "is_premarket_data": false,
-      "catalyst": "A $1.8 Billion Fund Bought These 3 Stocks Last Quarter",
+      "catalyst": "Dana, PACCAR form axle joint venture for Kenworth, Peterbilt",
       "headlines": [
-        "A $1.8 Billion Fund Bought These 3 Stocks Last Quarter",
-        "Cognex Targets Double-Digit Growth as AI Inspections and RealSense Expand Its Reach"
+        "Dana, PACCAR form axle joint venture for Kenworth, Peterbilt",
+        "Dana (DAN) Stock May Be Undervalued Against Its Sales Story"
       ]
     },
     {
       "rank": 7,
-      "symbol": "CRDO",
-      "price": 104.64,
-      "gap_pct": 12.97,
-      "premarket_volume": 5479020,
+      "symbol": "QBTS",
+      "price": 10.16,
+      "gap_pct": 9.07,
+      "premarket_volume": 14301282,
       "is_premarket_data": false,
-      "catalyst": "Credo Soars 12% as Anthropic’s $17 Billion Nvidia Chip Hunt Extends Chip Rally",
+      "catalyst": "IonQ Is Down 20% in 2026 Despite Today’s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?",
       "headlines": [
-        "Credo Soars 12% as Anthropic’s $17 Billion Nvidia Chip Hunt Extends Chip Rally",
-        "Credo vs. Astera Labs: Which AI Connectivity Stock Has More Upside?"
+        "IonQ Is Down 20% in 2026 Despite Today’s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?",
+        "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites"
       ]
     },
     {
       "rank": 8,
-      "symbol": "PENG",
-      "price": 42.6,
-      "gap_pct": 12.25,
-      "premarket_volume": 915339,
+      "symbol": "ATEN",
+      "price": 44.18,
+      "gap_pct": 9.06,
+      "premarket_volume": 1661514,
       "is_premarket_data": false,
-      "catalyst": "Memory Card Launch Could Change The Case For Penguin Solutions Stock",
+      "catalyst": "When The Stock Market Bottoms, Focus On The Group Leaders. Use Stock Checkup To Find Them.",
       "headlines": [
-        "Memory Card Launch Could Change The Case For Penguin Solutions Stock",
-        "Can Penguin Solutions' Record Backlog Sustain Strong Revenue Growth?"
+        "When The Stock Market Bottoms, Focus On The Group Leaders. Use Stock Checkup To Find Them.",
+        "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys"
       ]
     },
     {
       "rank": 9,
-      "symbol": "CIFR",
-      "price": 7.38,
-      "gap_pct": 11.92,
-      "premarket_volume": 58297239,
+      "symbol": "COCO",
+      "price": 64.68,
+      "gap_pct": 8.82,
+      "premarket_volume": 627488,
       "is_premarket_data": false,
-      "catalyst": "Cipher Digital Soars 13% on Texas Grid Approval for Gigawatt Campus: “Extraordinarily Rare”",
+      "catalyst": "Is Vita Coco Company (COCO) A Bargain After Its 7% Pullback?",
       "headlines": [
-        "Cipher Digital Soars 13% on Texas Grid Approval for Gigawatt Campus: “Extraordinarily Rare”",
-        "BC-Most Active Stocks"
+        "Is Vita Coco Company (COCO) A Bargain After Its 7% Pullback?",
+        "Share Price Pullback Creates Compelling Buying Opportunity to Initiate Vita Coco (COCO)"
       ]
     },
     {
       "rank": 10,
-      "symbol": "BHFAP",
-      "price": 12.21,
-      "gap_pct": 11.81,
-      "premarket_volume": 87295,
+      "symbol": "IONQ",
+      "price": 35.94,
+      "gap_pct": 8.74,
+      "premarket_volume": 20735578,
       "is_premarket_data": false,
-      "catalyst": "MetLife Sinks 8%, Brighthouse Down 12% as Life Insurers Sell Off Together",
+      "catalyst": "IonQ Is Down 20% in 2026 Despite Today’s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?",
       "headlines": [
-        "MetLife Sinks 8%, Brighthouse Down 12% as Life Insurers Sell Off Together",
-        "Brighthouse Financial (BHF) Falls to 5-Year Low After This Painful Surprise"
+        "IonQ Is Down 20% in 2026 Despite Today’s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?",
+        "IonQ Stock Faces Major Growth Test Heading Into 2027"
       ]
     }
   ]
