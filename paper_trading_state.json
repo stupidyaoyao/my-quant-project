@@ -104,11 +104,7 @@
     "position_fraction": 0.21665987436204603
   },
   "AMZN": {
-    "in_position": true,
-    "entry_price": 266.3030984344482,
-    "entry_date": "2026-11-11",
-    "highest_since_entry": 267.739990234375,
-    "position_fraction": 0.17209935167482215
+    "in_position": false
   },
   "PLTR": {
     "in_position": false
