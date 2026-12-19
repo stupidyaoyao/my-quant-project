@@ -23,11 +23,7 @@
     "in_position": false
   },
   "PYPL": {
-    "in_position": true,
-    "entry_price": 54.41719438934326,
-    "entry_date": "2026-12-14",
-    "highest_since_entry": 54.38999938964844,
-    "position_fraction": 0.20272322754749725
+    "in_position": false
   },
   "INTC": {
     "in_position": false
@@ -187,7 +183,11 @@
     "in_position": false
   },
   "BB": {
-    "in_position": false
+    "in_position": true,
+    "entry_price": 11.715855038166046,
+    "entry_date": "2026-12-17",
+    "highest_since_entry": 11.710000038146973,
+    "position_fraction": 0.12519281498387946
   },
   "TSM": {
     "in_position": true,
@@ -307,7 +307,11 @@
     "position_fraction": 0.2398636892559759
   },
   "VZ": {
-    "in_position": false
+    "in_position": true,
+    "entry_price": 48.49423622131347,
+    "entry_date": "2026-12-17",
+    "highest_since_entry": 48.470001220703125,
+    "position_fraction": 0.3005893224747471
   },
   "JBLU": {
     "in_position": true,
@@ -449,7 +453,11 @@
     "in_position": false
   },
   "CSCO": {
-    "in_position": false
+    "in_position": true,
+    "entry_price": 125.28261122131347,
+    "entry_date": "2026-12-17",
+    "highest_since_entry": 125.22000122070312,
+    "position_fraction": 0.16291051661481323
   },
   "CLBT": {
     "in_position": true,
@@ -510,7 +518,11 @@
     "in_position": false
   },
   "WMT": {
-    "in_position": false
+    "in_position": true,
+    "entry_price": 120.18006274795532,
+    "entry_date": "2026-12-17",
+    "highest_since_entry": 120.12000274658203,
+    "position_fraction": 0.3124431717718789
   },
   "BULL": {
     "in_position": false
@@ -545,7 +557,7 @@
     "in_position": true,
     "entry_price": 34.65731938934326,
     "entry_date": "2026-08-31",
-    "highest_since_entry": 34.63999938964844,
+    "highest_since_entry": 42.29999923706055,
     "position_fraction": 0.19030350142713381
   },
   "IONQ": {
@@ -618,7 +630,11 @@
     "in_position": false
   },
   "CCL": {
-    "in_position": false
+    "in_position": true,
+    "entry_price": 29.354670152664184,
+    "entry_date": "2026-12-17",
+    "highest_since_entry": 29.34000015258789,
+    "position_fraction": 0.21064618584748085
   },
   "KOD": {
     "in_position": false
@@ -810,7 +826,7 @@
     "in_position": true,
     "entry_price": 39.179579847335816,
     "entry_date": "2026-11-18",
-    "highest_since_entry": 39.15999984741211,
+    "highest_since_entry": 41.939998626708984,
     "position_fraction": 0.12427943761839048
   },
   "PRMB": {
@@ -882,5 +898,15 @@
     "entry_date": "2026-12-15",
     "highest_since_entry": 127.16999816894531,
     "position_fraction": 0.23380686148370566
+  },
+  "KMB": {
+    "in_position": true,
+    "entry_price": 102.3411459159851,
+    "entry_date": "2026-12-17",
+    "highest_since_entry": 102.29000091552734,
+    "position_fraction": 0.28036884296011516
+  },
+  "GM": {
+    "in_position": false
   }
 }
