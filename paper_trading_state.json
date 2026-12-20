@@ -13,7 +13,7 @@
     "in_position": true,
     "entry_price": 332.8363484344482,
     "entry_date": "2026-12-14",
-    "highest_since_entry": 332.6700134277344,
+    "highest_since_entry": 337.760009765625,
     "position_fraction": 0.3177037559327566
   },
   "MSFT": {
@@ -59,7 +59,11 @@
     "in_position": false
   },
   "T": {
-    "in_position": false
+    "in_position": true,
+    "entry_price": 23.631810839653014,
+    "entry_date": "2026-12-18",
+    "highest_since_entry": 23.6200008392334,
+    "position_fraction": 0.2419905296951473
   },
   "MARA": {
     "in_position": false
@@ -456,7 +460,7 @@
     "in_position": true,
     "entry_price": 125.28261122131347,
     "entry_date": "2026-12-17",
-    "highest_since_entry": 125.22000122070312,
+    "highest_since_entry": 130.97000122070312,
     "position_fraction": 0.16291051661481323
   },
   "CLBT": {
@@ -474,11 +478,7 @@
     "position_fraction": 0.29177099194006667
   },
   "NKE": {
-    "in_position": true,
-    "entry_price": 35.867923473358154,
-    "entry_date": "2026-11-17",
-    "highest_since_entry": 35.849998474121094,
-    "position_fraction": 0.15017950933661886
+    "in_position": false
   },
   "DNN": {
     "in_position": false
@@ -633,7 +633,7 @@
     "in_position": true,
     "entry_price": 29.354670152664184,
     "entry_date": "2026-12-17",
-    "highest_since_entry": 29.34000015258789,
+    "highest_since_entry": 31.25,
     "position_fraction": 0.21064618584748085
   },
   "KOD": {
@@ -903,10 +903,21 @@
     "in_position": true,
     "entry_price": 102.3411459159851,
     "entry_date": "2026-12-17",
-    "highest_since_entry": 102.29000091552734,
+    "highest_since_entry": 102.83000183105469,
     "position_fraction": 0.28036884296011516
   },
   "GM": {
-    "in_position": false
+    "in_position": true,
+    "entry_price": 85.14254847335815,
+    "entry_date": "2026-12-18",
+    "highest_since_entry": 85.0999984741211,
+    "position_fraction": 0.19587131938928762
+  },
+  "MOS": {
+    "in_position": true,
+    "entry_price": 21.420704847335813,
+    "entry_date": "2026-12-18",
+    "highest_since_entry": 21.40999984741211,
+    "position_fraction": 0.16904669892970609
   }
 }
