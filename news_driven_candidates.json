@@ -1,66 +1,30 @@
 {
-  "scanned_at": "2026-12-18 17:21:39",
+  "scanned_at": "2026-12-21 20:46:32",
   "news_count": 30,
   "candidates": [
     {
-      "symbol": "IBM",
-      "company_name": "IBM",
-      "mention_count": 3,
-      "example_headline": "Stock Market Today: Dow Jumps 800 Points As IBM Nears Entry; Palantir Follows Through (Live Coverage)"
-    },
-    {
-      "symbol": "COST",
-      "company_name": "Costco",
-      "mention_count": 2,
-      "example_headline": "Costco Just Paid Its Biggest Special Dividend Ever. History Says What the Stock Did After the Last 3."
-    },
-    {
-      "symbol": "ORCL",
-      "company_name": "Oracle Corporation",
-      "mention_count": 2,
-      "example_headline": "Stock Market Stages Powerful Rebound; Oracle, Micron, Tesla In Focus: Weekly Review"
-    },
-    {
-      "symbol": "MO",
-      "company_name": "Altria",
+      "symbol": "NVDA",
+      "company_name": "Nvidia",
       "mention_count": 1,
-      "example_headline": "Coca-Cola, Procter & Gamble Lead Consumer Staples' 2026 Gains, BofA Says"
+      "example_headline": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness"
     },
     {
-      "symbol": "PM",
-      "company_name": "Philip Morris International",
+      "symbol": "CHTR",
+      "company_name": "Charter Communications",
       "mention_count": 1,
-      "example_headline": "Coca-Cola, Procter & Gamble Lead Consumer Staples' 2026 Gains, BofA Says"
+      "example_headline": "Why Did Charter Stock Jump?"
     },
     {
-      "symbol": "PG",
-      "company_name": "Procter & Gamble",
+      "symbol": "NUE",
+      "company_name": "Nucor",
       "mention_count": 1,
-      "example_headline": "Coca-Cola, Procter & Gamble Lead Consumer Staples' 2026 Gains, BofA Says"
+      "example_headline": "Why Is Nucor Stock Going Up?"
     },
     {
-      "symbol": "ACN",
-      "company_name": "Accenture",
+      "symbol": "INTC",
+      "company_name": "Intel",
       "mention_count": 1,
-      "example_headline": "ACN Stock Falls After Earnings. Is AI Eating Accenture’s Business?"
-    },
-    {
-      "symbol": "LRCX",
-      "company_name": "Lam Research",
-      "mention_count": 1,
-      "example_headline": "Why Is Lam Research Stock Going Up?"
-    },
-    {
-      "symbol": "ETN",
-      "company_name": "Eaton Corporation",
-      "mention_count": 1,
-      "example_headline": "Eaton Stock Jumps As Chip Stocks Rally"
-    },
-    {
-      "symbol": "CEG",
-      "company_name": "Constellation Energy",
-      "mention_count": 1,
-      "example_headline": "What Moved Constellation Energy Stock?"
+      "example_headline": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027?"
     }
   ]
 }
