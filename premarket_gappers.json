@@ -1,134 +1,134 @@
 {
-  "scanned_at": "2026-12-18 17:37:28",
+  "scanned_at": "2026-12-21 20:59:19",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "LEGN",
-      "price": 20.74,
-      "gap_pct": 14.78,
-      "premarket_volume": 4492934,
+      "symbol": "AGLT",
+      "price": 16.14,
+      "gap_pct": 19.64,
+      "premarket_volume": 8323212,
       "is_premarket_data": false,
-      "catalyst": "Johnson & Johnson Just Dropped 11% in a Month. Is It Time to Sell, or Load Up?",
+      "catalyst": "Agility Robotics Targets 2027 Digit 5 Deliveries With $300 Million in Committed Orders",
       "headlines": [
-        "Johnson & Johnson Just Dropped 11% in a Month. Is It Time to Sell, or Load Up?",
-        "Guggenheim Raises Its Johnson & Johnson Target to $295. Is It Still Too Low?"
+        "Agility Robotics Targets 2027 Digit 5 Deliveries With $300 Million in Committed Orders",
+        "Agility Robotics (AGLT) Explodes as Investors Eye This Multi-Billion-Dollar Opportunity"
       ]
     },
     {
       "rank": 2,
-      "symbol": "QNT",
-      "price": 65.61,
-      "gap_pct": 12.67,
-      "premarket_volume": 2853307,
+      "symbol": "ASTS",
+      "price": 32.67,
+      "gap_pct": 16.18,
+      "premarket_volume": 50148339,
       "is_premarket_data": false,
-      "catalyst": "What’s Going On With Quantinuum (QNT)?",
+      "catalyst": "AST SpaceMobile stock soars on deal with big 3 telecom giants",
       "headlines": [
-        "What’s Going On With Quantinuum (QNT)?",
-        "Quantinuum (QNT) Stock Looks Stretched Following A Quantum Manufacturing Deal"
+        "AST SpaceMobile stock soars on deal with big 3 telecom giants",
+        "Why AST SpaceMobile Stock Is Skyrocketing Again Today"
       ]
     },
     {
       "rank": 3,
-      "symbol": "RGTI",
-      "price": 12.66,
-      "gap_pct": 12.58,
-      "premarket_volume": 14944562,
+      "symbol": "LYNX",
+      "price": 17.38,
+      "gap_pct": 14.95,
+      "premarket_volume": 1266142,
       "is_premarket_data": false,
-      "catalyst": "IonQ Is Down 20% in 2026 Despite Today’s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?",
+      "catalyst": "Top 3 Space Stocks To Watch In December 2026",
       "headlines": [
-        "IonQ Is Down 20% in 2026 Despite Today’s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?",
-        "Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $14 by the End of 2027?"
+        "Top 3 Space Stocks To Watch In December 2026",
+        "Lyntris stock rises after U.S. DoW orders armed MV-20 drones"
       ]
     },
     {
       "rank": 4,
-      "symbol": "BB",
-      "price": 13.05,
-      "gap_pct": 11.43,
-      "premarket_volume": 37701559,
+      "symbol": "HAWK",
+      "price": 23.14,
+      "gap_pct": 13.38,
+      "premarket_volume": 3498292,
       "is_premarket_data": false,
-      "catalyst": "Stock Market Today: Dow Jumps 800 Points As IBM Nears Entry; Palantir Follows Through (Live Coverage)",
+      "catalyst": "HawkEye 360 CEO John Serafini Talks Europe Expansion + $135 Million in New Deals",
       "headlines": [
-        "Stock Market Today: Dow Jumps 800 Points As IBM Nears Entry; Palantir Follows Through (Live Coverage)",
-        "BlackBerry (BB) Q3 2027 Earnings Call Transcript"
+        "HawkEye 360 CEO John Serafini Talks Europe Expansion + $135 Million in New Deals",
+        "SpaceX is rewriting the rules of the space industry. Which stocks could benefit?"
       ]
     },
     {
       "rank": 5,
-      "symbol": "IQMX",
-      "price": 14.83,
-      "gap_pct": 10.43,
-      "premarket_volume": 2487838,
+      "symbol": "ONDS",
+      "price": 5.17,
+      "gap_pct": 10.58,
+      "premarket_volume": 62697716,
       "is_premarket_data": false,
-      "catalyst": "IQM Quantum Computers Secures £14 Million UK Quantum Computing Contract and Plans Edinburgh R&D Hub",
+      "catalyst": "What Next For Ondas Stock After The Jump?",
       "headlines": [
-        "IQM Quantum Computers Secures £14 Million UK Quantum Computing Contract and Plans Edinburgh R&D Hub",
-        "IQM Quantum Computers Oyj (HLSE:IQMX) Lands UK ProQure Lead Role After €82.53 Million Raise"
+        "What Next For Ondas Stock After The Jump?",
+        "Ondas Jumps 11% as Oppenheimer Calls the Army’s DZYNE Counter-Drone Pick a ‘Massive Win,’ Putting It on Track to Snap a Three-Month Losing Streak"
       ]
     },
     {
       "rank": 6,
-      "symbol": "DAN",
-      "price": 20.66,
-      "gap_pct": 10.13,
-      "premarket_volume": 884004,
+      "symbol": "RIVN",
+      "price": 13.88,
+      "gap_pct": 10.38,
+      "premarket_volume": 40962217,
       "is_premarket_data": false,
-      "catalyst": "Dana, PACCAR form axle joint venture for Kenworth, Peterbilt",
+      "catalyst": "Rivian Is Up 8% Today, Extending a Month-Long Rebound, but Still Down 31% This Year. What Will It Take to Get RIVN Stock Back to $17?",
       "headlines": [
-        "Dana, PACCAR form axle joint venture for Kenworth, Peterbilt",
-        "Dana (DAN) Stock May Be Undervalued Against Its Sales Story"
+        "Rivian Is Up 8% Today, Extending a Month-Long Rebound, but Still Down 31% This Year. What Will It Take to Get RIVN Stock Back to $17?",
+        "Tesla Is Back Near $400 After a 14% Run. Is the Rally Real?"
       ]
     },
     {
       "rank": 7,
-      "symbol": "QBTS",
-      "price": 10.16,
-      "gap_pct": 9.07,
-      "premarket_volume": 14301282,
+      "symbol": "PBLS",
+      "price": 38.81,
+      "gap_pct": 9.6,
+      "premarket_volume": 1352310,
       "is_premarket_data": false,
-      "catalyst": "IonQ Is Down 20% in 2026 Despite Today’s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?",
+      "catalyst": "Alibaba Billionaire Joseph Tsai’s Family Office Has 63% of Its $33.23 Million Stock Portfolio in a Single Biotech Stock",
       "headlines": [
-        "IonQ Is Down 20% in 2026 Despite Today’s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?",
-        "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites"
+        "Alibaba Billionaire Joseph Tsai’s Family Office Has 63% of Its $33.23 Million Stock Portfolio in a Single Biotech Stock",
+        "Parabilis Medicines (PBLS) Just Gave Investors a Reason to Hit Sell"
       ]
     },
     {
       "rank": 8,
-      "symbol": "ATEN",
-      "price": 44.18,
-      "gap_pct": 9.06,
-      "premarket_volume": 1661514,
+      "symbol": "SDGR",
+      "price": 26.73,
+      "gap_pct": 9.41,
+      "premarket_volume": 1311122,
       "is_premarket_data": false,
-      "catalyst": "When The Stock Market Bottoms, Focus On The Group Leaders. Use Stock Checkup To Find Them.",
+      "catalyst": "Schrödinger (SDGR) Stock Dropped, So What Is Driving Attention Now?",
       "headlines": [
-        "When The Stock Market Bottoms, Focus On The Group Leaders. Use Stock Checkup To Find Them.",
-        "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys"
+        "Schrödinger (SDGR) Stock Dropped, So What Is Driving Attention Now?",
+        "Cathie Wood Sold $5.26M in Nvidia Stock. Here’s What She Bought on the Same Day"
       ]
     },
     {
       "rank": 9,
-      "symbol": "COCO",
-      "price": 64.68,
-      "gap_pct": 8.82,
-      "premarket_volume": 627488,
+      "symbol": "XE",
+      "price": 10.38,
+      "gap_pct": 9.1,
+      "premarket_volume": 20397667,
       "is_premarket_data": false,
-      "catalyst": "Is Vita Coco Company (COCO) A Bargain After Its 7% Pullback?",
+      "catalyst": "Amazon Ends Ban On Outside AI Agents With Partnership With Startup Instinct",
       "headlines": [
-        "Is Vita Coco Company (COCO) A Bargain After Its 7% Pullback?",
-        "Share Price Pullback Creates Compelling Buying Opportunity to Initiate Vita Coco (COCO)"
+        "Amazon Ends Ban On Outside AI Agents With Partnership With Startup Instinct",
+        "Sector Update: Energy Stocks Gain Monday Afternoon"
       ]
     },
     {
       "rank": 10,
-      "symbol": "IONQ",
-      "price": 35.94,
-      "gap_pct": 8.74,
-      "premarket_volume": 20735578,
+      "symbol": "CSGP",
+      "price": 33.22,
+      "gap_pct": 9.04,
+      "premarket_volume": 4421316,
       "is_premarket_data": false,
-      "catalyst": "IonQ Is Down 20% in 2026 Despite Today’s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?",
+      "catalyst": "CoStar Group (CSGP) Stock Looks Overvalued Even With Growth Hopes",
       "headlines": [
-        "IonQ Is Down 20% in 2026 Despite Today’s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?",
-        "IonQ Stock Faces Major Growth Test Heading Into 2027"
+        "CoStar Group (CSGP) Stock Looks Overvalued Even With Growth Hopes",
+        "CoStar: Lack Of Large Blocks In Top Offices To Cause 2027 Leasing Slowdown"
       ]
     }
   ]
