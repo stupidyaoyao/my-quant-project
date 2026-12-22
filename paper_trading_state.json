@@ -13,7 +13,7 @@
     "in_position": true,
     "entry_price": 332.8363484344482,
     "entry_date": "2026-12-14",
-    "highest_since_entry": 337.760009765625,
+    "highest_since_entry": 342.010009765625,
     "position_fraction": 0.3177037559327566
   },
   "MSFT": {
@@ -104,7 +104,11 @@
     "position_fraction": 0.21665987436204603
   },
   "AMZN": {
-    "in_position": false
+    "in_position": true,
+    "entry_price": 269.7548051147461,
+    "entry_date": "2026-12-21",
+    "highest_since_entry": 269.6199951171875,
+    "position_fraction": 0.259562140403721
   },
   "PLTR": {
     "in_position": false
@@ -229,7 +233,7 @@
     "in_position": true,
     "entry_price": 15.30765019083023,
     "entry_date": "2026-11-25",
-    "highest_since_entry": 15.609999656677246,
+    "highest_since_entry": 15.789999961853027,
     "position_fraction": 0.15864908427392285
   },
   "SNAP": {
