@@ -1,134 +1,82 @@
 {
-  "scanned_at": "2026-12-21 20:59:19",
+  "scanned_at": "2026-12-22 19:05:05",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "AGLT",
-      "price": 16.14,
-      "gap_pct": 19.64,
-      "premarket_volume": 8323212,
+      "symbol": "MP",
+      "price": 41.77,
+      "gap_pct": 16.58,
+      "premarket_volume": 23550545,
       "is_premarket_data": false,
-      "catalyst": "Agility Robotics Targets 2027 Digit 5 Deliveries With $300 Million in Committed Orders",
+      "catalyst": "Chip stocks slide as surprising winners emerge",
       "headlines": [
-        "Agility Robotics Targets 2027 Digit 5 Deliveries With $300 Million in Committed Orders",
-        "Agility Robotics (AGLT) Explodes as Investors Eye This Multi-Billion-Dollar Opportunity"
+        "Chip stocks slide as surprising winners emerge",
+        "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street"
       ]
     },
     {
       "rank": 2,
-      "symbol": "ASTS",
-      "price": 32.67,
-      "gap_pct": 16.18,
-      "premarket_volume": 50148339,
+      "symbol": "USAR",
+      "price": 5.67,
+      "gap_pct": 9.13,
+      "premarket_volume": 46344213,
       "is_premarket_data": false,
-      "catalyst": "AST SpaceMobile stock soars on deal with big 3 telecom giants",
+      "catalyst": "Why Did USA Rare Earth (USAR) Move Today?",
       "headlines": [
-        "AST SpaceMobile stock soars on deal with big 3 telecom giants",
-        "Why AST SpaceMobile Stock Is Skyrocketing Again Today"
+        "Why Did USA Rare Earth (USAR) Move Today?",
+        "MP Materials Soars 11% on Rare Earth Retaliation Positioning as China Says U.S. Is “Hurting Itself”"
       ]
     },
     {
       "rank": 3,
-      "symbol": "LYNX",
-      "price": 17.38,
-      "gap_pct": 14.95,
-      "premarket_volume": 1266142,
+      "symbol": "DAO",
+      "price": 17.75,
+      "gap_pct": 8.84,
+      "premarket_volume": 89612,
       "is_premarket_data": false,
-      "catalyst": "Top 3 Space Stocks To Watch In December 2026",
+      "catalyst": "Learn Why The Bull Case For Youdao Stock Could Change Following Earnings Results",
       "headlines": [
-        "Top 3 Space Stocks To Watch In December 2026",
-        "Lyntris stock rises after U.S. DoW orders armed MV-20 drones"
+        "Learn Why The Bull Case For Youdao Stock Could Change Following Earnings Results",
+        "Youdao Inc (DAO) Q3 2026 Earnings Call Highlights: Ninth Straight Profitable Quarter Despite ..."
       ]
     },
     {
       "rank": 4,
-      "symbol": "HAWK",
-      "price": 23.14,
-      "gap_pct": 13.38,
-      "premarket_volume": 3498292,
+      "symbol": "KBR",
+      "price": 37.8,
+      "gap_pct": 5.66,
+      "premarket_volume": 1645889,
       "is_premarket_data": false,
-      "catalyst": "HawkEye 360 CEO John Serafini Talks Europe Expansion + $135 Million in New Deals",
+      "catalyst": "SS&C, Miami International, KBR rise on S&P MidCap 400 and SmallCap 600 changes",
       "headlines": [
-        "HawkEye 360 CEO John Serafini Talks Europe Expansion + $135 Million in New Deals",
-        "SpaceX is rewriting the rules of the space industry. Which stocks could benefit?"
+        "SS&C, Miami International, KBR rise on S&P MidCap 400 and SmallCap 600 changes",
+        "BAH Stock Price Increases 38% in 3 Months: Should You Invest?"
       ]
     },
     {
       "rank": 5,
-      "symbol": "ONDS",
-      "price": 5.17,
-      "gap_pct": 10.58,
-      "premarket_volume": 62697716,
+      "symbol": "BEKE",
+      "price": 19.02,
+      "gap_pct": 5.52,
+      "premarket_volume": 2888293,
       "is_premarket_data": false,
-      "catalyst": "What Next For Ondas Stock After The Jump?",
+      "catalyst": "Asian Equities Traded in the US as American Depositary Receipts Fall in Tuesday Trading",
       "headlines": [
-        "What Next For Ondas Stock After The Jump?",
-        "Ondas Jumps 11% as Oppenheimer Calls the Army’s DZYNE Counter-Drone Pick a ‘Massive Win,’ Putting It on Track to Snap a Three-Month Losing Streak"
+        "Asian Equities Traded in the US as American Depositary Receipts Fall in Tuesday Trading",
+        "Best Growth Stocks to Buy for December 16th"
       ]
     },
     {
       "rank": 6,
-      "symbol": "RIVN",
-      "price": 13.88,
-      "gap_pct": 10.38,
-      "premarket_volume": 40962217,
+      "symbol": "IQMX",
+      "price": 14.22,
+      "gap_pct": 5.1,
+      "premarket_volume": 795061,
       "is_premarket_data": false,
-      "catalyst": "Rivian Is Up 8% Today, Extending a Month-Long Rebound, but Still Down 31% This Year. What Will It Take to Get RIVN Stock Back to $17?",
+      "catalyst": "European Equities Traded in the US as American Depositary Receipts Advance Tuesday",
       "headlines": [
-        "Rivian Is Up 8% Today, Extending a Month-Long Rebound, but Still Down 31% This Year. What Will It Take to Get RIVN Stock Back to $17?",
-        "Tesla Is Back Near $400 After a 14% Run. Is the Rally Real?"
-      ]
-    },
-    {
-      "rank": 7,
-      "symbol": "PBLS",
-      "price": 38.81,
-      "gap_pct": 9.6,
-      "premarket_volume": 1352310,
-      "is_premarket_data": false,
-      "catalyst": "Alibaba Billionaire Joseph Tsai’s Family Office Has 63% of Its $33.23 Million Stock Portfolio in a Single Biotech Stock",
-      "headlines": [
-        "Alibaba Billionaire Joseph Tsai’s Family Office Has 63% of Its $33.23 Million Stock Portfolio in a Single Biotech Stock",
-        "Parabilis Medicines (PBLS) Just Gave Investors a Reason to Hit Sell"
-      ]
-    },
-    {
-      "rank": 8,
-      "symbol": "SDGR",
-      "price": 26.73,
-      "gap_pct": 9.41,
-      "premarket_volume": 1311122,
-      "is_premarket_data": false,
-      "catalyst": "Schrödinger (SDGR) Stock Dropped, So What Is Driving Attention Now?",
-      "headlines": [
-        "Schrödinger (SDGR) Stock Dropped, So What Is Driving Attention Now?",
-        "Cathie Wood Sold $5.26M in Nvidia Stock. Here’s What She Bought on the Same Day"
-      ]
-    },
-    {
-      "rank": 9,
-      "symbol": "XE",
-      "price": 10.38,
-      "gap_pct": 9.1,
-      "premarket_volume": 20397667,
-      "is_premarket_data": false,
-      "catalyst": "Amazon Ends Ban On Outside AI Agents With Partnership With Startup Instinct",
-      "headlines": [
-        "Amazon Ends Ban On Outside AI Agents With Partnership With Startup Instinct",
-        "Sector Update: Energy Stocks Gain Monday Afternoon"
-      ]
-    },
-    {
-      "rank": 10,
-      "symbol": "CSGP",
-      "price": 33.22,
-      "gap_pct": 9.04,
-      "premarket_volume": 4421316,
-      "is_premarket_data": false,
-      "catalyst": "CoStar Group (CSGP) Stock Looks Overvalued Even With Growth Hopes",
-      "headlines": [
-        "CoStar Group (CSGP) Stock Looks Overvalued Even With Growth Hopes",
-        "CoStar: Lack Of Large Blocks In Top Offices To Cause 2027 Leasing Slowdown"
+        "European Equities Traded in the US as American Depositary Receipts Advance Tuesday",
+        "European Equities Traded in the US as American Depositary Receipts Rise Monday"
       ]
     }
   ]
