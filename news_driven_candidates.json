@@ -1,30 +1,24 @@
 {
-  "scanned_at": "2026-12-21 20:46:32",
+  "scanned_at": "2026-12-22 18:43:44",
   "news_count": 30,
   "candidates": [
     {
       "symbol": "NVDA",
       "company_name": "Nvidia",
-      "mention_count": 1,
-      "example_headline": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness"
+      "mention_count": 8,
+      "example_headline": "Stock market today: Dow, S&P 500, and Nasdaq slip on Nvidia downgrade, chip restrictions"
     },
     {
-      "symbol": "CHTR",
-      "company_name": "Charter Communications",
+      "symbol": "TGT",
+      "company_name": "Target Corporation",
       "mention_count": 1,
-      "example_headline": "Why Did Charter Stock Jump?"
+      "example_headline": "Target Stock Just Fell 4.6% With No News. Is the Big Run Over?"
     },
     {
-      "symbol": "NUE",
-      "company_name": "Nucor",
+      "symbol": "AMZN",
+      "company_name": "Amazon",
       "mention_count": 1,
-      "example_headline": "Why Is Nucor Stock Going Up?"
-    },
-    {
-      "symbol": "INTC",
-      "company_name": "Intel",
-      "mention_count": 1,
-      "example_headline": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027?"
+      "example_headline": "The Best Blue Chip Stock for First-Time Investors to Buy Before the New Year"
     }
   ]
 }
