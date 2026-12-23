@@ -1,82 +1,121 @@
 {
-  "scanned_at": "2026-12-22 19:05:05",
+  "scanned_at": "2026-12-23 18:55:01",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "MP",
-      "price": 41.77,
-      "gap_pct": 16.58,
-      "premarket_volume": 23550545,
+      "symbol": "USAR",
+      "price": 6.67,
+      "gap_pct": 19.44,
+      "premarket_volume": 104387344,
       "is_premarket_data": false,
-      "catalyst": "Chip stocks slide as surprising winners emerge",
+      "catalyst": "Rare earth stocks jump on prospects of US-China trade tension flare-up",
       "headlines": [
-        "Chip stocks slide as surprising winners emerge",
-        "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street"
+        "Rare earth stocks jump on prospects of US-China trade tension flare-up",
+        "US rare earth miners rally after Reuters report on China export curbs"
       ]
     },
     {
       "rank": 2,
-      "symbol": "USAR",
-      "price": 5.67,
-      "gap_pct": 9.13,
-      "premarket_volume": 46344213,
+      "symbol": "ALM",
+      "price": 9.49,
+      "gap_pct": 13.71,
+      "premarket_volume": 12430340,
       "is_premarket_data": false,
-      "catalyst": "Why Did USA Rare Earth (USAR) Move Today?",
+      "catalyst": "Almonty Stock Joins Russell 2000 As Sangdong Expansion Begins",
       "headlines": [
-        "Why Did USA Rare Earth (USAR) Move Today?",
-        "MP Materials Soars 11% on Rare Earth Retaliation Positioning as China Says U.S. Is “Hurting Itself”"
+        "Almonty Stock Joins Russell 2000 As Sangdong Expansion Begins",
+        "Inside Sangdong: How Almonty Brought a Dormant Tungsten Mine Back to Life"
       ]
     },
     {
       "rank": 3,
-      "symbol": "DAO",
-      "price": 17.75,
-      "gap_pct": 8.84,
-      "premarket_volume": 89612,
+      "symbol": "SA",
+      "price": 24.15,
+      "gap_pct": 12.23,
+      "premarket_volume": 1306936,
       "is_premarket_data": false,
-      "catalyst": "Learn Why The Bull Case For Youdao Stock Could Change Following Earnings Results",
+      "catalyst": "Seabridge Gold jumps 12% as British Columbia restores key mining approval",
       "headlines": [
-        "Learn Why The Bull Case For Youdao Stock Could Change Following Earnings Results",
-        "Youdao Inc (DAO) Q3 2026 Earnings Call Highlights: Ninth Straight Profitable Quarter Despite ..."
+        "Seabridge Gold jumps 12% as British Columbia restores key mining approval",
+        "Seabridge Gold stock jumps as BC reaffirms KSM mine certificate"
       ]
     },
     {
       "rank": 4,
-      "symbol": "KBR",
-      "price": 37.8,
-      "gap_pct": 5.66,
-      "premarket_volume": 1645889,
+      "symbol": "ANT",
+      "price": 151.75,
+      "gap_pct": 10.09,
+      "premarket_volume": 109811063,
       "is_premarket_data": false,
-      "catalyst": "SS&C, Miami International, KBR rise on S&P MidCap 400 and SmallCap 600 changes",
+      "catalyst": "Anthropic was 2026's biggest market mover — and it didn't have a ticker for 10 months: Chart of the Day",
       "headlines": [
-        "SS&C, Miami International, KBR rise on S&P MidCap 400 and SmallCap 600 changes",
-        "BAH Stock Price Increases 38% in 3 Months: Should You Invest?"
+        "Anthropic was 2026's biggest market mover — and it didn't have a ticker for 10 months: Chart of the Day",
+        "Two lawmakers — one Republican and one Democrat — disclose purchases of Anthropic stock"
       ]
     },
     {
       "rank": 5,
-      "symbol": "BEKE",
-      "price": 19.02,
-      "gap_pct": 5.52,
-      "premarket_volume": 2888293,
+      "symbol": "MP",
+      "price": 44.3,
+      "gap_pct": 8.51,
+      "premarket_volume": 29574611,
       "is_premarket_data": false,
-      "catalyst": "Asian Equities Traded in the US as American Depositary Receipts Fall in Tuesday Trading",
+      "catalyst": "US rare earth miners rally after Reuters report on China export curbs",
       "headlines": [
-        "Asian Equities Traded in the US as American Depositary Receipts Fall in Tuesday Trading",
-        "Best Growth Stocks to Buy for December 16th"
+        "US rare earth miners rally after Reuters report on China export curbs",
+        "MP Materials (MP) Shares Jump On China Rare Earth Export Risk"
       ]
     },
     {
       "rank": 6,
-      "symbol": "IQMX",
-      "price": 14.22,
-      "gap_pct": 5.1,
-      "premarket_volume": 795061,
+      "symbol": "ABVX",
+      "price": 81.71,
+      "gap_pct": 7.57,
+      "premarket_volume": 667201,
       "is_premarket_data": false,
-      "catalyst": "European Equities Traded in the US as American Depositary Receipts Advance Tuesday",
+      "catalyst": "European Equities Traded in the US as American Depositary Receipts Higher Wednesday",
       "headlines": [
-        "European Equities Traded in the US as American Depositary Receipts Advance Tuesday",
-        "European Equities Traded in the US as American Depositary Receipts Rise Monday"
+        "European Equities Traded in the US as American Depositary Receipts Higher Wednesday",
+        "Is ABIVAX Société Anonyme (ENXTPA:ABVX) Undervalued As Investors Reassess Its Latest Results?"
+      ]
+    },
+    {
+      "rank": 7,
+      "symbol": "CRWV",
+      "price": 55.31,
+      "gap_pct": 5.82,
+      "premarket_volume": 24069928,
+      "is_premarket_data": false,
+      "catalyst": "‘Oracle Could Fail, Yes,’ Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something ‘Catastrophically Stupid’",
+      "headlines": [
+        "‘Oracle Could Fail, Yes,’ Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something ‘Catastrophically Stupid’",
+        "David Tepper and Other Big Funds Piled Into Software Stocks. Core Scientific Is Down 32% Since. Time to Buy?"
+      ]
+    },
+    {
+      "rank": 8,
+      "symbol": "FRVO",
+      "price": 17.71,
+      "gap_pct": 5.79,
+      "premarket_volume": 2979678,
+      "is_premarket_data": false,
+      "catalyst": "Fervo Energy (FRVO) Is Being Sued Over Alleged Misstatements In Its IPO",
+      "headlines": [
+        "Fervo Energy (FRVO) Is Being Sued Over Alleged Misstatements In Its IPO",
+        "Fervo Energy Is Up 38% in a Week. Is a Conditional $4.8 Billion DOE Loan Really That Good?"
+      ]
+    },
+    {
+      "rank": 9,
+      "symbol": "ERAS",
+      "price": 19.2,
+      "gap_pct": 5.32,
+      "premarket_volume": 1822331,
+      "is_premarket_data": false,
+      "catalyst": "Why Erasca Stock Bumped Higher on Tuesday",
+      "headlines": [
+        "Why Erasca Stock Bumped Higher on Tuesday",
+        "Erasca Secures Worldwide Rights to Cancer Drug ERAS-182, Plans $300 Million Share Sale"
       ]
     }
   ]
