@@ -1,24 +1,54 @@
 {
-  "scanned_at": "2026-12-22 18:43:44",
+  "scanned_at": "2026-12-23 18:38:35",
   "news_count": 30,
   "candidates": [
     {
-      "symbol": "NVDA",
-      "company_name": "Nvidia",
-      "mention_count": 8,
-      "example_headline": "Stock market today: Dow, S&P 500, and Nasdaq slip on Nvidia downgrade, chip restrictions"
-    },
-    {
       "symbol": "TGT",
       "company_name": "Target Corporation",
-      "mention_count": 1,
-      "example_headline": "Target Stock Just Fell 4.6% With No News. Is the Big Run Over?"
+      "mention_count": 3,
+      "example_headline": "The S&P 500 could hit 8,300 in 2027 — and your portfolio could still get 'smoked'"
     },
     {
-      "symbol": "AMZN",
-      "company_name": "Amazon",
+      "symbol": "SKYD",
+      "company_name": "Skydance",
+      "mention_count": 2,
+      "example_headline": "Skydance’s $6 Billion Savings Target Faces a Risk Jim Cramer Flagged"
+    },
+    {
+      "symbol": "NVDA",
+      "company_name": "Nvidia",
       "mention_count": 1,
-      "example_headline": "The Best Blue Chip Stock for First-Time Investors to Buy Before the New Year"
+      "example_headline": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia"
+    },
+    {
+      "symbol": "SPGI",
+      "company_name": "S&P Global",
+      "mention_count": 1,
+      "example_headline": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia"
+    },
+    {
+      "symbol": "TXN",
+      "company_name": "Texas Instruments",
+      "mention_count": 1,
+      "example_headline": "High Switching Costs and Decade-Long Product Lifespans Strengthen Texas Instruments’ (TXN) Long-Term Thesis"
+    },
+    {
+      "symbol": "V",
+      "company_name": "Visa Inc.",
+      "mention_count": 1,
+      "example_headline": "Here’s What Strengthens Visa’s (V) Durable Competitive Position"
+    },
+    {
+      "symbol": "MSFT",
+      "company_name": "Microsoft",
+      "mention_count": 1,
+      "example_headline": "Azure Cloud Strength and AI Adoption Propel Microsoft (MSFT) to Top Portfolio Contributor"
+    },
+    {
+      "symbol": "FIS",
+      "company_name": "Fidelity National Information Services",
+      "mention_count": 1,
+      "example_headline": "Jim Cramer Would Sell Fidelity National Information Services on One Condition"
     }
   ]
 }
