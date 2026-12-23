@@ -923,5 +923,11 @@
     "entry_date": "2026-12-18",
     "highest_since_entry": 21.40999984741211,
     "position_fraction": 0.16904669892970609
+  },
+  "USAR": {
+    "in_position": false
+  },
+  "MP": {
+    "in_position": false
   }
 }
