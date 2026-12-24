@@ -1,121 +1,134 @@
 {
-  "scanned_at": "2026-12-23 18:55:01",
+  "scanned_at": "2026-12-24 18:36:44",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "USAR",
-      "price": 6.67,
-      "gap_pct": 19.44,
-      "premarket_volume": 104387344,
+      "symbol": "AGLT",
+      "price": 17.86,
+      "gap_pct": 22.83,
+      "premarket_volume": 12849797,
       "is_premarket_data": false,
-      "catalyst": "Rare earth stocks jump on prospects of US-China trade tension flare-up",
+      "catalyst": "Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing",
       "headlines": [
-        "Rare earth stocks jump on prospects of US-China trade tension flare-up",
-        "US rare earth miners rally after Reuters report on China export curbs"
+        "Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing",
+        "1 New Under-the-Radar Humanoid Robot Stock Just Blew Past Wall Street’s Price Targets"
       ]
     },
     {
       "rank": 2,
-      "symbol": "ALM",
-      "price": 9.49,
-      "gap_pct": 13.71,
-      "premarket_volume": 12430340,
+      "symbol": "MAAS",
+      "price": 24.3,
+      "gap_pct": 18.94,
+      "premarket_volume": 243668,
       "is_premarket_data": false,
-      "catalyst": "Almonty Stock Joins Russell 2000 As Sangdong Expansion Begins",
+      "catalyst": "Maase (MAAS) Stock Looks Stretched Despite Fresh AI Contract News",
       "headlines": [
-        "Almonty Stock Joins Russell 2000 As Sangdong Expansion Begins",
-        "Inside Sangdong: How Almonty Brought a Dormant Tungsten Mine Back to Life"
+        "Maase (MAAS) Stock Looks Stretched Despite Fresh AI Contract News",
+        "Maase (MAAS) Secures $50 Million Private Placement"
       ]
     },
     {
       "rank": 3,
-      "symbol": "SA",
-      "price": 24.15,
-      "gap_pct": 12.23,
-      "premarket_volume": 1306936,
+      "symbol": "LYCA",
+      "price": 46.81,
+      "gap_pct": 10.19,
+      "premarket_volume": 113553,
       "is_premarket_data": false,
-      "catalyst": "Seabridge Gold jumps 12% as British Columbia restores key mining approval",
+      "catalyst": "LYCA Stock Rallies Almost 35% in a Month: Here's What You Need to Know",
       "headlines": [
-        "Seabridge Gold jumps 12% as British Columbia restores key mining approval",
-        "Seabridge Gold stock jumps as BC reaffirms KSM mine certificate"
+        "LYCA Stock Rallies Almost 35% in a Month: Here's What You Need to Know",
+        "Stock Market Winners Often Reside On IPO Leaders Screen"
       ]
     },
     {
       "rank": 4,
-      "symbol": "ANT",
-      "price": 151.75,
-      "gap_pct": 10.09,
-      "premarket_volume": 109811063,
+      "symbol": "ONDS",
+      "price": 5.17,
+      "gap_pct": 10.0,
+      "premarket_volume": 39656153,
       "is_premarket_data": false,
-      "catalyst": "Anthropic was 2026's biggest market mover — and it didn't have a ticker for 10 months: Chart of the Day",
+      "catalyst": "‘We Continue to Invest in New Counter-Drone Technologies,’ Says Ondas CEO Eric Brock. ONDS Just Rose 7% on an Army Deal Worth Up to $500 Million",
       "headlines": [
-        "Anthropic was 2026's biggest market mover — and it didn't have a ticker for 10 months: Chart of the Day",
-        "Two lawmakers — one Republican and one Democrat — disclose purchases of Anthropic stock"
+        "‘We Continue to Invest in New Counter-Drone Technologies,’ Says Ondas CEO Eric Brock. ONDS Just Rose 7% on an Army Deal Worth Up to $500 Million",
+        "ONDS Secures US Army Counter-Drone Contract Worth Up To $500M — A Look At The Key Highlights"
       ]
     },
     {
       "rank": 5,
-      "symbol": "MP",
-      "price": 44.3,
-      "gap_pct": 8.51,
-      "premarket_volume": 29574611,
+      "symbol": "GLXY",
+      "price": 10.7,
+      "gap_pct": 8.85,
+      "premarket_volume": 5881976,
       "is_premarket_data": false,
-      "catalyst": "US rare earth miners rally after Reuters report on China export curbs",
+      "catalyst": "Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: “Too Cheap to Ignore”",
       "headlines": [
-        "US rare earth miners rally after Reuters report on China export curbs",
-        "MP Materials (MP) Shares Jump On China Rare Earth Export Risk"
+        "Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: “Too Cheap to Ignore”",
+        "What Does Galaxy Digital (GLXY) Owe After The $100 Million Court Ruling?"
       ]
     },
     {
       "rank": 6,
-      "symbol": "ABVX",
-      "price": 81.71,
-      "gap_pct": 7.57,
-      "premarket_volume": 667201,
+      "symbol": "IREN",
+      "price": 13.74,
+      "gap_pct": 8.62,
+      "premarket_volume": 59648024,
       "is_premarket_data": false,
-      "catalyst": "European Equities Traded in the US as American Depositary Receipts Higher Wednesday",
+      "catalyst": "IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?",
       "headlines": [
-        "European Equities Traded in the US as American Depositary Receipts Higher Wednesday",
-        "Is ABIVAX Société Anonyme (ENXTPA:ABVX) Undervalued As Investors Reassess Its Latest Results?"
+        "IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?",
+        "Jefferies Cut Its TeraWulf Target to $12 From $14. It Still Sees Upside"
       ]
     },
     {
       "rank": 7,
-      "symbol": "CRWV",
-      "price": 55.31,
-      "gap_pct": 5.82,
-      "premarket_volume": 24069928,
+      "symbol": "XE",
+      "price": 10.75,
+      "gap_pct": 7.39,
+      "premarket_volume": 7755848,
       "is_premarket_data": false,
-      "catalyst": "‘Oracle Could Fail, Yes,’ Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something ‘Catastrophically Stupid’",
+      "catalyst": "Amazon Goes Nuclear: What Its Power Deal Means for Vistra and X-Energy",
       "headlines": [
-        "‘Oracle Could Fail, Yes,’ Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something ‘Catastrophically Stupid’",
-        "David Tepper and Other Big Funds Piled Into Software Stocks. Core Scientific Is Down 32% Since. Time to Buy?"
+        "Amazon Goes Nuclear: What Its Power Deal Means for Vistra and X-Energy",
+        "Amazon Makes Major Nuclear Power Move to Fuel AI"
       ]
     },
     {
       "rank": 8,
-      "symbol": "FRVO",
-      "price": 17.71,
-      "gap_pct": 5.79,
-      "premarket_volume": 2979678,
+      "symbol": "MSTR",
+      "price": 65.9,
+      "gap_pct": 7.31,
+      "premarket_volume": 33464613,
       "is_premarket_data": false,
-      "catalyst": "Fervo Energy (FRVO) Is Being Sued Over Alleged Misstatements In Its IPO",
+      "catalyst": "Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks",
       "headlines": [
-        "Fervo Energy (FRVO) Is Being Sued Over Alleged Misstatements In Its IPO",
-        "Fervo Energy Is Up 38% in a Week. Is a Conditional $4.8 Billion DOE Loan Really That Good?"
+        "Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks",
+        "Michael Saylor’s Strategy Kept Buying Bitcoin This Week. Today the Stock Is Rising 7% and Is Up 23% in a Week"
       ]
     },
     {
       "rank": 9,
-      "symbol": "ERAS",
-      "price": 19.2,
-      "gap_pct": 5.32,
-      "premarket_volume": 1822331,
+      "symbol": "GNRC",
+      "price": 240.47,
+      "gap_pct": 6.82,
+      "premarket_volume": 1133933,
       "is_premarket_data": false,
-      "catalyst": "Why Erasca Stock Bumped Higher on Tuesday",
+      "catalyst": "US Equity Indexes End Higher After US Trade Truce With China",
       "headlines": [
-        "Why Erasca Stock Bumped Higher on Tuesday",
-        "Erasca Secures Worldwide Rights to Cancer Drug ERAS-182, Plans $300 Million Share Sale"
+        "US Equity Indexes End Higher After US Trade Truce With China",
+        "Generac’s ‘Bulk Power Overhang Is Over,’ Says Jefferies After DOE’s Power Grid Security Proposal — GNRC Stock Tracks Best Day In A Month"
+      ]
+    },
+    {
+      "rank": 10,
+      "symbol": "TPR",
+      "price": 129.98,
+      "gap_pct": 5.88,
+      "premarket_volume": 2369617,
+      "is_premarket_data": false,
+      "catalyst": "FIGS Stock Soars 70% in Three Months: Should You Stay Invested?",
+      "headlines": [
+        "FIGS Stock Soars 70% in Three Months: Should You Stay Invested?",
+        "Is Nike Stock Still Worth Holding?"
       ]
     }
   ]
