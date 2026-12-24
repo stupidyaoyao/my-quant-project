@@ -1,54 +1,54 @@
 {
-  "scanned_at": "2026-12-23 18:38:35",
+  "scanned_at": "2026-12-24 18:16:47",
   "news_count": 30,
   "candidates": [
     {
-      "symbol": "TGT",
-      "company_name": "Target Corporation",
-      "mention_count": 3,
-      "example_headline": "The S&P 500 could hit 8,300 in 2027 — and your portfolio could still get 'smoked'"
+      "symbol": "COHR",
+      "company_name": "Coherent Corp.",
+      "mention_count": 2,
+      "example_headline": "What Next For Coherent Stock After The Jump?"
     },
     {
-      "symbol": "SKYD",
-      "company_name": "Skydance",
-      "mention_count": 2,
-      "example_headline": "Skydance’s $6 Billion Savings Target Faces a Risk Jim Cramer Flagged"
+      "symbol": "MRNA",
+      "company_name": "Moderna",
+      "mention_count": 1,
+      "example_headline": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years"
     },
     {
       "symbol": "NVDA",
       "company_name": "Nvidia",
       "mention_count": 1,
-      "example_headline": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia"
+      "example_headline": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years"
     },
     {
-      "symbol": "SPGI",
-      "company_name": "S&P Global",
+      "symbol": "TGT",
+      "company_name": "Target Corporation",
       "mention_count": 1,
-      "example_headline": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia"
+      "example_headline": "Citi resets S&P 500 price target ahead of 2027"
     },
     {
-      "symbol": "TXN",
-      "company_name": "Texas Instruments",
+      "symbol": "CVNA",
+      "company_name": "Carvana",
       "mention_count": 1,
-      "example_headline": "High Switching Costs and Decade-Long Product Lifespans Strengthen Texas Instruments’ (TXN) Long-Term Thesis"
+      "example_headline": "Is Carvana Stock A Buy Today At This Price?"
     },
     {
-      "symbol": "V",
-      "company_name": "Visa Inc.",
+      "symbol": "CEG",
+      "company_name": "Constellation Energy",
       "mention_count": 1,
-      "example_headline": "Here’s What Strengthens Visa’s (V) Durable Competitive Position"
+      "example_headline": "Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy?"
     },
     {
-      "symbol": "MSFT",
-      "company_name": "Microsoft",
+      "symbol": "VST",
+      "company_name": "Vistra Corp.",
       "mention_count": 1,
-      "example_headline": "Azure Cloud Strength and AI Adoption Propel Microsoft (MSFT) to Top Portfolio Contributor"
+      "example_headline": "Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy?"
     },
     {
-      "symbol": "FIS",
-      "company_name": "Fidelity National Information Services",
+      "symbol": "BA",
+      "company_name": "Boeing",
       "mention_count": 1,
-      "example_headline": "Jim Cramer Would Sell Fidelity National Information Services on One Condition"
+      "example_headline": "Boeing Stock: What Could Still Go Wrong?"
     }
   ]
 }
