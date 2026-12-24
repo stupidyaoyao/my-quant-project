@@ -62,7 +62,7 @@
     "in_position": true,
     "entry_price": 23.631810839653014,
     "entry_date": "2026-12-18",
-    "highest_since_entry": 23.6200008392334,
+    "highest_since_entry": 23.950000762939453,
     "position_fraction": 0.2419905296951473
   },
   "MARA": {
@@ -214,7 +214,11 @@
     "in_position": false
   },
   "AVGO": {
-    "in_position": false
+    "in_position": true,
+    "entry_price": 389.13447244262693,
+    "entry_date": "2026-12-22",
+    "highest_since_entry": 388.94000244140625,
+    "position_fraction": 0.13960675655903854
   },
   "ARM": {
     "in_position": false
