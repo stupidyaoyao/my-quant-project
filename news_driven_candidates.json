@@ -1,54 +1,54 @@
 {
-  "scanned_at": "2026-12-24 18:16:47",
+  "scanned_at": "2026-12-25 18:17:44",
   "news_count": 30,
   "candidates": [
     {
-      "symbol": "COHR",
-      "company_name": "Coherent Corp.",
+      "symbol": "NVDA",
+      "company_name": "Nvidia",
       "mention_count": 2,
-      "example_headline": "What Next For Coherent Stock After The Jump?"
+      "example_headline": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street"
+    },
+    {
+      "symbol": "GNRC",
+      "company_name": "Generac",
+      "mention_count": 1,
+      "example_headline": "“The Bulk Power Overhang Is Over”: Why Generac Stock Keeps Surging"
+    },
+    {
+      "symbol": "BE",
+      "company_name": "Bloom Energy",
+      "mention_count": 1,
+      "example_headline": "Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027?"
+    },
+    {
+      "symbol": "ORCL",
+      "company_name": "Oracle Corporation",
+      "mention_count": 1,
+      "example_headline": "Prediction: This Stock Could Double by the End of 2027"
     },
     {
       "symbol": "MRNA",
       "company_name": "Moderna",
       "mention_count": 1,
-      "example_headline": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years"
+      "example_headline": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus"
     },
     {
-      "symbol": "NVDA",
-      "company_name": "Nvidia",
+      "symbol": "GRMN",
+      "company_name": "Garmin",
       "mention_count": 1,
-      "example_headline": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years"
+      "example_headline": "Garmin (GRMN) Laps the Stock Market: Here's Why"
     },
     {
-      "symbol": "TGT",
-      "company_name": "Target Corporation",
+      "symbol": "HAL",
+      "company_name": "Halliburton",
       "mention_count": 1,
-      "example_headline": "Citi resets S&P 500 price target ahead of 2027"
+      "example_headline": "Halliburton (HAL) Outperforms Broader Market: What You Need to Know"
     },
     {
-      "symbol": "CVNA",
-      "company_name": "Carvana",
+      "symbol": "DOW",
+      "company_name": "Dow Inc.",
       "mention_count": 1,
-      "example_headline": "Is Carvana Stock A Buy Today At This Price?"
-    },
-    {
-      "symbol": "CEG",
-      "company_name": "Constellation Energy",
-      "mention_count": 1,
-      "example_headline": "Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy?"
-    },
-    {
-      "symbol": "VST",
-      "company_name": "Vistra Corp.",
-      "mention_count": 1,
-      "example_headline": "Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy?"
-    },
-    {
-      "symbol": "BA",
-      "company_name": "Boeing",
-      "mention_count": 1,
-      "example_headline": "Boeing Stock: What Could Still Go Wrong?"
+      "example_headline": "Dow Inc. (DOW) Laps the Stock Market: Here's Why"
     }
   ]
 }
