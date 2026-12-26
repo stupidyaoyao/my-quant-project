@@ -10,11 +10,7 @@
     "in_position": false
   },
   "AAPL": {
-    "in_position": true,
-    "entry_price": 332.8363484344482,
-    "entry_date": "2026-12-14",
-    "highest_since_entry": 342.42999267578125,
-    "position_fraction": 0.3177037559327566
+    "in_position": false
   },
   "MSFT": {
     "in_position": false
@@ -260,7 +256,7 @@
     "in_position": true,
     "entry_price": 2.461230038166046,
     "entry_date": "2026-07-20",
-    "highest_since_entry": 3.7699999809265137,
+    "highest_since_entry": 3.9100000858306885,
     "position_fraction": 0.08968750757184708
   },
   "ACHR": {
