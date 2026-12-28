@@ -1,54 +1,42 @@
 {
-  "scanned_at": "2026-12-25 18:17:44",
+  "scanned_at": "2026-12-28 21:57:36",
   "news_count": 30,
   "candidates": [
     {
-      "symbol": "NVDA",
-      "company_name": "Nvidia",
+      "symbol": "INTC",
+      "company_name": "Intel",
       "mention_count": 2,
-      "example_headline": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street"
-    },
-    {
-      "symbol": "GNRC",
-      "company_name": "Generac",
-      "mention_count": 1,
-      "example_headline": "“The Bulk Power Overhang Is Over”: Why Generac Stock Keeps Surging"
-    },
-    {
-      "symbol": "BE",
-      "company_name": "Bloom Energy",
-      "mention_count": 1,
-      "example_headline": "Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027?"
-    },
-    {
-      "symbol": "ORCL",
-      "company_name": "Oracle Corporation",
-      "mention_count": 1,
-      "example_headline": "Prediction: This Stock Could Double by the End of 2027"
+      "example_headline": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027?"
     },
     {
       "symbol": "MRNA",
       "company_name": "Moderna",
       "mention_count": 1,
-      "example_headline": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus"
+      "example_headline": "How Moderna stock soared 750% to become the S&P 500's top performer"
     },
     {
-      "symbol": "GRMN",
-      "company_name": "Garmin",
+      "symbol": "STT",
+      "company_name": "State Street Corporation",
       "mention_count": 1,
-      "example_headline": "Garmin (GRMN) Laps the Stock Market: Here's Why"
+      "example_headline": "Sector Update: Energy Stocks Rise Monday Afternoon"
     },
     {
-      "symbol": "HAL",
-      "company_name": "Halliburton",
+      "symbol": "BALL",
+      "company_name": "Ball Corporation",
       "mention_count": 1,
-      "example_headline": "Halliburton (HAL) Outperforms Broader Market: What You Need to Know"
+      "example_headline": "The Worst Stock Of The Year: Nike"
     },
     {
-      "symbol": "DOW",
-      "company_name": "Dow Inc.",
+      "symbol": "AMD",
+      "company_name": "Advanced Micro Devices",
       "mention_count": 1,
-      "example_headline": "Dow Inc. (DOW) Laps the Stock Market: Here's Why"
+      "example_headline": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom"
+    },
+    {
+      "symbol": "NVDA",
+      "company_name": "Nvidia",
+      "mention_count": 1,
+      "example_headline": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom"
     }
   ]
 }
