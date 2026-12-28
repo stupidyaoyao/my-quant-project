@@ -1,134 +1,82 @@
 {
-  "scanned_at": "2026-12-25 18:37:56",
+  "scanned_at": "2026-12-28 22:16:28",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "AGLT",
-      "price": 17.86,
-      "gap_pct": 22.83,
-      "premarket_volume": 12982400,
+      "symbol": "NLST",
+      "price": 6.25,
+      "gap_pct": 17.04,
+      "premarket_volume": 7418961,
       "is_premarket_data": false,
-      "catalyst": "Santa Delivers Big Gains for Agility Robotics (AGLT) Investors",
+      "catalyst": "Netlist Stock Is Up 510% in 2026. Here’s How You Should Play the Winning Tech Name in 2027.",
       "headlines": [
-        "Santa Delivers Big Gains for Agility Robotics (AGLT) Investors",
-        "Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing"
+        "Netlist Stock Is Up 510% in 2026. Here’s How You Should Play the Winning Tech Name in 2027.",
+        "Seagate vs. Netlist: Which Data Storage Stock is the Smarter Buy Now?"
       ]
     },
     {
       "rank": 2,
-      "symbol": "MAAS",
-      "price": 24.3,
-      "gap_pct": 18.94,
-      "premarket_volume": 246478,
+      "symbol": "USAR",
+      "price": 6.89,
+      "gap_pct": 13.13,
+      "premarket_volume": 143978862,
       "is_premarket_data": false,
-      "catalyst": "Maase (MAAS) Stock Looks Stretched Despite Fresh AI Contract News",
+      "catalyst": "Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning.",
       "headlines": [
-        "Maase (MAAS) Stock Looks Stretched Despite Fresh AI Contract News",
-        "Maase (MAAS) Secures $50 Million Private Placement"
+        "Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning.",
+        "USA Rare Earth Surges 30% in Five Trading Sessions as China Weighs Export Restrictions. The Rare Earths Ex-China ETF Gains 12%"
       ]
     },
     {
       "rank": 3,
-      "symbol": "LYCA",
-      "price": 46.81,
-      "gap_pct": 10.19,
-      "premarket_volume": 114156,
+      "symbol": "PLBL",
+      "price": 7.86,
+      "gap_pct": 8.26,
+      "premarket_volume": 187400,
       "is_premarket_data": false,
-      "catalyst": "LYCA Stock Rallies Almost 35% in a Month: Here's What You Need to Know",
+      "catalyst": "Polibeli Stock Sinks 18% Without Company-Specific News on Monday",
       "headlines": [
-        "LYCA Stock Rallies Almost 35% in a Month: Here's What You Need to Know",
-        "Stock Market Winners Often Reside On IPO Leaders Screen"
+        "Polibeli Stock Sinks 18% Without Company-Specific News on Monday",
+        "Polibeli Group (PLBL) Explores Thailand AI Computing Center With New Partner"
       ]
     },
     {
       "rank": 4,
-      "symbol": "ONDS",
-      "price": 5.17,
-      "gap_pct": 10.0,
-      "premarket_volume": 40495148,
+      "symbol": "YOU",
+      "price": 58.12,
+      "gap_pct": 6.54,
+      "premarket_volume": 2315758,
       "is_premarket_data": false,
-      "catalyst": "Boeing, RTX Rake Up Multi-Million-Dollar Contracts — But Ondas Is The Standout Pick This Week",
+      "catalyst": "CLEAR Secure, Inc. (YOU) is Attracting Investor Attention: Here is What You Should Know",
       "headlines": [
-        "Boeing, RTX Rake Up Multi-Million-Dollar Contracts — But Ondas Is The Standout Pick This Week",
-        "Ondas (ONDS) Stock Rockets Higher in a Christmas Rally"
+        "CLEAR Secure, Inc. (YOU) is Attracting Investor Attention: Here is What You Should Know",
+        "Nextdoor Holdings, Inc. (NXDR) Hit a 52 Week High, Can the Run Continue?"
       ]
     },
     {
       "rank": 5,
-      "symbol": "GLXY",
-      "price": 10.7,
-      "gap_pct": 8.85,
-      "premarket_volume": 5927825,
+      "symbol": "CIFR",
+      "price": 7.28,
+      "gap_pct": 5.66,
+      "premarket_volume": 37236706,
       "is_premarket_data": false,
-      "catalyst": "Galaxy Digital (GLXY) Rallies Into Year-End. Here’s What’s Driving the Gains",
+      "catalyst": "APLD Expands Power Access: Can It Gain a Lasting Competitive Edge?",
       "headlines": [
-        "Galaxy Digital (GLXY) Rallies Into Year-End. Here’s What’s Driving the Gains",
-        "Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: “Too Cheap to Ignore”"
+        "APLD Expands Power Access: Can It Gain a Lasting Competitive Edge?",
+        "Cipher Digital's Debt Is The Risk Behind Its Leases"
       ]
     },
     {
       "rank": 6,
-      "symbol": "IREN",
-      "price": 13.74,
-      "gap_pct": 8.62,
-      "premarket_volume": 61403398,
+      "symbol": "BOOT",
+      "price": 133.79,
+      "gap_pct": 5.62,
+      "premarket_volume": 1201615,
       "is_premarket_data": false,
-      "catalyst": "Nebius Is Down 68% From Its June High. What Will It Take to Get Back to $290?",
+      "catalyst": "Tractor Supply's Focus on Value, Pet Unit and Loyalty Fuels Growth",
       "headlines": [
-        "Nebius Is Down 68% From Its June High. What Will It Take to Get Back to $290?",
-        "CoreWeave’s Capacity Is “3x More Than Every Neocloud Combined,” Cantor Says. Scale Should Help It Win the Financing Squeeze"
-      ]
-    },
-    {
-      "rank": 7,
-      "symbol": "XE",
-      "price": 10.75,
-      "gap_pct": 7.39,
-      "premarket_volume": 7859671,
-      "is_premarket_data": false,
-      "catalyst": "X-Energy's Q3: An Early Permit and a 12-Unit Deal",
-      "headlines": [
-        "X-Energy's Q3: An Early Permit and a 12-Unit Deal",
-        "X-Energy (XE) Catches the Santa Claus Rally Wave"
-      ]
-    },
-    {
-      "rank": 8,
-      "symbol": "MSTR",
-      "price": 65.9,
-      "gap_pct": 7.31,
-      "premarket_volume": 34265664,
-      "is_premarket_data": false,
-      "catalyst": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque",
-      "headlines": [
-        "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque",
-        "Strategy Inc. (MSTR) Stock Gets a Festive Lift. Here’s What’s Happening"
-      ]
-    },
-    {
-      "rank": 9,
-      "symbol": "GNRC",
-      "price": 239.55,
-      "gap_pct": 6.41,
-      "premarket_volume": 1192076,
-      "is_premarket_data": false,
-      "catalyst": "“The Bulk Power Overhang Is Over”: Why Generac Stock Keeps Surging",
-      "headlines": [
-        "“The Bulk Power Overhang Is Over”: Why Generac Stock Keeps Surging",
-        "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally"
-      ]
-    },
-    {
-      "rank": 10,
-      "symbol": "TPR",
-      "price": 129.87,
-      "gap_pct": 5.79,
-      "premarket_volume": 2372222,
-      "is_premarket_data": false,
-      "catalyst": "Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade",
-      "headlines": [
-        "Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade",
-        "Is Tapestry Stock Underperforming the Dow?"
+        "Tractor Supply's Focus on Value, Pet Unit and Loyalty Fuels Growth",
+        "Deckers Outdoors Trades at Discounted Valuation: Should Investors Buy?"
       ]
     }
   ]
