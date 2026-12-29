@@ -1,42 +1,30 @@
 {
-  "scanned_at": "2026-12-28 21:57:36",
+  "scanned_at": "2026-12-29 19:36:27",
   "news_count": 30,
   "candidates": [
     {
       "symbol": "INTC",
       "company_name": "Intel",
       "mention_count": 2,
-      "example_headline": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027?"
+      "example_headline": "AI CapEx, Corporate Earnings Help US Benchmark Equity Indexes Post Single-Digit Gains in 2026"
     },
     {
-      "symbol": "MRNA",
-      "company_name": "Moderna",
+      "symbol": "TGT",
+      "company_name": "Target Corporation",
       "mention_count": 1,
-      "example_headline": "How Moderna stock soared 750% to become the S&P 500's top performer"
+      "example_headline": "Wells Fargo revamps S&P 500 price target for 2027"
     },
     {
-      "symbol": "STT",
-      "company_name": "State Street Corporation",
+      "symbol": "WFC",
+      "company_name": "Wells Fargo",
       "mention_count": 1,
-      "example_headline": "Sector Update: Energy Stocks Rise Monday Afternoon"
+      "example_headline": "Wells Fargo revamps S&P 500 price target for 2027"
     },
     {
-      "symbol": "BALL",
-      "company_name": "Ball Corporation",
+      "symbol": "MSFT",
+      "company_name": "Microsoft",
       "mention_count": 1,
-      "example_headline": "The Worst Stock Of The Year: Nike"
-    },
-    {
-      "symbol": "AMD",
-      "company_name": "Advanced Micro Devices",
-      "mention_count": 1,
-      "example_headline": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom"
-    },
-    {
-      "symbol": "NVDA",
-      "company_name": "Nvidia",
-      "mention_count": 1,
-      "example_headline": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom"
+      "example_headline": "How Deep Could Microsoft Stock's Next Fall Go?"
     }
   ]
 }
