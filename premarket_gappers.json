@@ -1,82 +1,108 @@
 {
-  "scanned_at": "2026-12-28 22:16:28",
+  "scanned_at": "2026-12-29 19:50:18",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "NLST",
-      "price": 6.25,
-      "gap_pct": 17.04,
-      "premarket_volume": 7418961,
+      "symbol": "NGL",
+      "price": 16.76,
+      "gap_pct": 8.9,
+      "premarket_volume": 316393,
       "is_premarket_data": false,
-      "catalyst": "Netlist Stock Is Up 510% in 2026. Here’s How You Should Play the Winning Tech Name in 2027.",
+      "catalyst": "Sector Update: Energy Stocks Rise Tuesday Afternoon",
       "headlines": [
-        "Netlist Stock Is Up 510% in 2026. Here’s How You Should Play the Winning Tech Name in 2027.",
-        "Seagate vs. Netlist: Which Data Storage Stock is the Smarter Buy Now?"
+        "Sector Update: Energy Stocks Rise Tuesday Afternoon",
+        "NGL Energy Partners Sells Grand Mesa Pipeline"
       ]
     },
     {
       "rank": 2,
-      "symbol": "USAR",
-      "price": 6.89,
-      "gap_pct": 13.13,
-      "premarket_volume": 143978862,
+      "symbol": "IONQ",
+      "price": 31.73,
+      "gap_pct": 7.3,
+      "premarket_volume": 55503195,
       "is_premarket_data": false,
-      "catalyst": "Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning.",
+      "catalyst": "IonQ to join S&P MidCap 400, lifting quantum stocks",
       "headlines": [
-        "Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning.",
-        "USA Rare Earth Surges 30% in Five Trading Sessions as China Weighs Export Restrictions. The Rare Earths Ex-China ETF Gains 12%"
+        "IonQ to join S&P MidCap 400, lifting quantum stocks",
+        "S&P Adds IonQ Stock to MidCap 400, and Shares Jump 13%"
       ]
     },
     {
       "rank": 3,
-      "symbol": "PLBL",
-      "price": 7.86,
-      "gap_pct": 8.26,
-      "premarket_volume": 187400,
+      "symbol": "MRNA",
+      "price": 249.85,
+      "gap_pct": 6.4,
+      "premarket_volume": 6267529,
       "is_premarket_data": false,
-      "catalyst": "Polibeli Stock Sinks 18% Without Company-Specific News on Monday",
+      "catalyst": "The biggest stock winners of 2026",
       "headlines": [
-        "Polibeli Stock Sinks 18% Without Company-Specific News on Monday",
-        "Polibeli Group (PLBL) Explores Thailand AI Computing Center With New Partner"
+        "The biggest stock winners of 2026",
+        "Sector Update: Healthcare Stocks Mixed in Afternoon Trading"
       ]
     },
     {
       "rank": 4,
-      "symbol": "YOU",
-      "price": 58.12,
-      "gap_pct": 6.54,
-      "premarket_volume": 2315758,
+      "symbol": "INSW",
+      "price": 117.86,
+      "gap_pct": 5.84,
+      "premarket_volume": 468716,
       "is_premarket_data": false,
-      "catalyst": "CLEAR Secure, Inc. (YOU) is Attracting Investor Attention: Here is What You Should Know",
+      "catalyst": "International Seaways (INSW): Spot Rate Surge Drives Highest Quarterly Earnings in 10 Years",
       "headlines": [
-        "CLEAR Secure, Inc. (YOU) is Attracting Investor Attention: Here is What You Should Know",
-        "Nextdoor Holdings, Inc. (NXDR) Hit a 52 Week High, Can the Run Continue?"
+        "International Seaways (INSW): Spot Rate Surge Drives Highest Quarterly Earnings in 10 Years",
+        "International Seaways (INSW) Stock Looks In Line With Fair Value Despite Massive Dividend"
       ]
     },
     {
       "rank": 5,
-      "symbol": "CIFR",
-      "price": 7.28,
-      "gap_pct": 5.66,
-      "premarket_volume": 37236706,
+      "symbol": "PBF",
+      "price": 64.73,
+      "gap_pct": 5.69,
+      "premarket_volume": 844715,
       "is_premarket_data": false,
-      "catalyst": "APLD Expands Power Access: Can It Gain a Lasting Competitive Edge?",
+      "catalyst": "Can Valero's Feedstock Flexibility Drive Stronger Profitability?",
       "headlines": [
-        "APLD Expands Power Access: Can It Gain a Lasting Competitive Edge?",
-        "Cipher Digital's Debt Is The Risk Behind Its Leases"
+        "Can Valero's Feedstock Flexibility Drive Stronger Profitability?",
+        "Can Marathon Petroleum Sustain Its Refining Margins in 2027?"
       ]
     },
     {
       "rank": 6,
-      "symbol": "BOOT",
-      "price": 133.79,
-      "gap_pct": 5.62,
-      "premarket_volume": 1201615,
+      "symbol": "BEP",
+      "price": 36.58,
+      "gap_pct": 5.51,
+      "premarket_volume": 1859955,
       "is_premarket_data": false,
-      "catalyst": "Tractor Supply's Focus on Value, Pet Unit and Loyalty Fuels Growth",
+      "catalyst": "Canadian Stock Market Today: TSX Futures Flat As Traders Price Fed January Hike",
       "headlines": [
-        "Tractor Supply's Focus on Value, Pet Unit and Loyalty Fuels Growth",
-        "Deckers Outdoors Trades at Discounted Valuation: Should Investors Buy?"
+        "Canadian Stock Market Today: TSX Futures Flat As Traders Price Fed January Hike",
+        "Brookfield Renewable Subsidiaries to Renew Normal Course Issuer Bids (NYSE/TSX:BEP)"
+      ]
+    },
+    {
+      "rank": 7,
+      "symbol": "NMM",
+      "price": 99.98,
+      "gap_pct": 5.35,
+      "premarket_volume": 346294,
+      "is_premarket_data": false,
+      "catalyst": "Navios Maritime Partners (NMM) Stock Could Be 47% Undervalued Following Record Backlog News",
+      "headlines": [
+        "Navios Maritime Partners (NMM) Stock Could Be 47% Undervalued Following Record Backlog News",
+        "Capital Clean Energy Carriers (CCEC) Stock Is Up 5.3% Today Without Company News"
+      ]
+    },
+    {
+      "rank": 8,
+      "symbol": "SMDS",
+      "price": 10.84,
+      "gap_pct": 5.06,
+      "premarket_volume": 2068755,
+      "is_premarket_data": false,
+      "catalyst": "International Paper (IP) Stock Gets Fair Value Trim As Analyst Views Stay Split",
+      "headlines": [
+        "International Paper (IP) Stock Gets Fair Value Trim As Analyst Views Stay Split",
+        "Has International Paper (IP) Fallen Below Fair Value After Its Spin Off?"
       ]
     }
   ]
