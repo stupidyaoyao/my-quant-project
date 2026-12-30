@@ -1,108 +1,134 @@
 {
-  "scanned_at": "2026-12-29 19:50:18",
+  "scanned_at": "2026-12-30 19:20:37",
   "gappers": [
     {
       "rank": 1,
-      "symbol": "NGL",
-      "price": 16.76,
-      "gap_pct": 8.9,
-      "premarket_volume": 316393,
+      "symbol": "AVPT",
+      "price": 22.14,
+      "gap_pct": 14.01,
+      "premarket_volume": 4546485,
       "is_premarket_data": false,
-      "catalyst": "Sector Update: Energy Stocks Rise Tuesday Afternoon",
+      "catalyst": "BlackBerry Soars 12% as Google’s Gemini Code Theft Lifts Cyber Stocks: Google Urges “Collective Defense”",
       "headlines": [
-        "Sector Update: Energy Stocks Rise Tuesday Afternoon",
-        "NGL Energy Partners Sells Grand Mesa Pipeline"
+        "BlackBerry Soars 12% as Google’s Gemini Code Theft Lifts Cyber Stocks: Google Urges “Collective Defense”",
+        "3 Software Stocks Riding Rising Demand For AI Compliance Tools"
       ]
     },
     {
       "rank": 2,
-      "symbol": "IONQ",
-      "price": 31.73,
-      "gap_pct": 7.3,
-      "premarket_volume": 55503195,
+      "symbol": "BB",
+      "price": 14.44,
+      "gap_pct": 11.47,
+      "premarket_volume": 33489909,
       "is_premarket_data": false,
-      "catalyst": "IonQ to join S&P MidCap 400, lifting quantum stocks",
+      "catalyst": "Cybersecurity Stocks Gaining Attention As Quantum Risk Pulls Security Spending Forward",
       "headlines": [
-        "IonQ to join S&P MidCap 400, lifting quantum stocks",
-        "S&P Adds IonQ Stock to MidCap 400, and Shares Jump 13%"
+        "Cybersecurity Stocks Gaining Attention As Quantum Risk Pulls Security Spending Forward",
+        "BlackBerry Soars 12% as Google’s Gemini Code Theft Lifts Cyber Stocks: Google Urges “Collective Defense”"
       ]
     },
     {
       "rank": 3,
-      "symbol": "MRNA",
-      "price": 249.85,
-      "gap_pct": 6.4,
-      "premarket_volume": 6267529,
+      "symbol": "RGC",
+      "price": 5.11,
+      "gap_pct": 10.93,
+      "premarket_volume": 179759,
       "is_premarket_data": false,
-      "catalyst": "The biggest stock winners of 2026",
+      "catalyst": "Regencell Bioscience Holdings (RGC) Stock Looks Priced For Perfection Today",
       "headlines": [
-        "The biggest stock winners of 2026",
-        "Sector Update: Healthcare Stocks Mixed in Afternoon Trading"
+        "Regencell Bioscience Holdings (RGC) Stock Looks Priced For Perfection Today",
+        "Is Regencell Bioscience Holdings (RGC) Fully Valued On Its Large Shelf Filing?"
       ]
     },
     {
       "rank": 4,
-      "symbol": "INSW",
-      "price": 117.86,
-      "gap_pct": 5.84,
-      "premarket_volume": 468716,
+      "symbol": "RBRK",
+      "price": 164.1,
+      "gap_pct": 9.82,
+      "premarket_volume": 5333939,
       "is_premarket_data": false,
-      "catalyst": "International Seaways (INSW): Spot Rate Surge Drives Highest Quarterly Earnings in 10 Years",
+      "catalyst": "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight",
       "headlines": [
-        "International Seaways (INSW): Spot Rate Surge Drives Highest Quarterly Earnings in 10 Years",
-        "International Seaways (INSW) Stock Looks In Line With Fair Value Despite Massive Dividend"
+        "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight",
+        "Rubrik CEO warns companies could perish as AI cyberattacks trigger a 2027 reckoning"
       ]
     },
     {
       "rank": 5,
-      "symbol": "PBF",
-      "price": 64.73,
-      "gap_pct": 5.69,
-      "premarket_volume": 844715,
+      "symbol": "S",
+      "price": 39.79,
+      "gap_pct": 8.78,
+      "premarket_volume": 22216117,
       "is_premarket_data": false,
-      "catalyst": "Can Valero's Feedstock Flexibility Drive Stronger Profitability?",
+      "catalyst": "Cisco Stock Hits Record High – Is More Upside Ahead in 2027?",
       "headlines": [
-        "Can Valero's Feedstock Flexibility Drive Stronger Profitability?",
-        "Can Marathon Petroleum Sustain Its Refining Margins in 2027?"
+        "Cisco Stock Hits Record High – Is More Upside Ahead in 2027?",
+        "What Did SentinelOne Tell You Before Its Stock Ran?"
       ]
     },
     {
       "rank": 6,
-      "symbol": "BEP",
-      "price": 36.58,
-      "gap_pct": 5.51,
-      "premarket_volume": 1859955,
+      "symbol": "NTSK",
+      "price": 44.68,
+      "gap_pct": 7.69,
+      "premarket_volume": 9001038,
       "is_premarket_data": false,
-      "catalyst": "Canadian Stock Market Today: TSX Futures Flat As Traders Price Fed January Hike",
+      "catalyst": "Cisco Stock Leads a Surprising Wall Street Shift for 2027",
       "headlines": [
-        "Canadian Stock Market Today: TSX Futures Flat As Traders Price Fed January Hike",
-        "Brookfield Renewable Subsidiaries to Renew Normal Course Issuer Bids (NYSE/TSX:BEP)"
+        "Cisco Stock Leads a Surprising Wall Street Shift for 2027",
+        "3 Cybersecurity Stocks Gaining Attention as AI Security Spending Comes Into Focus"
       ]
     },
     {
       "rank": 7,
-      "symbol": "NMM",
-      "price": 99.98,
-      "gap_pct": 5.35,
-      "premarket_volume": 346294,
+      "symbol": "FSLY",
+      "price": 21.66,
+      "gap_pct": 6.65,
+      "premarket_volume": 3180827,
       "is_premarket_data": false,
-      "catalyst": "Navios Maritime Partners (NMM) Stock Could Be 47% Undervalued Following Record Backlog News",
+      "catalyst": "Akamai's $14 Billion In AI Deals Hinges On Timing",
       "headlines": [
-        "Navios Maritime Partners (NMM) Stock Could Be 47% Undervalued Following Record Backlog News",
-        "Capital Clean Energy Carriers (CCEC) Stock Is Up 5.3% Today Without Company News"
+        "Akamai's $14 Billion In AI Deals Hinges On Timing",
+        "3 AI Software Stocks Investors Are Watching As Chip Controls Reshape Demand"
       ]
     },
     {
       "rank": 8,
-      "symbol": "SMDS",
-      "price": 10.84,
-      "gap_pct": 5.06,
-      "premarket_volume": 2068755,
+      "symbol": "IONQ",
+      "price": 34.03,
+      "gap_pct": 6.18,
+      "premarket_volume": 47984081,
       "is_premarket_data": false,
-      "catalyst": "International Paper (IP) Stock Gets Fair Value Trim As Analyst Views Stay Split",
+      "catalyst": "‘An Important Operational Milestone,’ Says Rigetti CEO Subodh Kulkarni. The Quantum Stock Has Lost 53% This Year Despite Delivering India’s Largest Quantum Computer",
       "headlines": [
-        "International Paper (IP) Stock Gets Fair Value Trim As Analyst Views Stay Split",
-        "Has International Paper (IP) Fallen Below Fair Value After Its Spin Off?"
+        "‘An Important Operational Milestone,’ Says Rigetti CEO Subodh Kulkarni. The Quantum Stock Has Lost 53% This Year Despite Delivering India’s Largest Quantum Computer",
+        "Why IonQ Looks Like the Quantum Stock to Own as It Joins the S&P MidCap 400"
+      ]
+    },
+    {
+      "rank": 9,
+      "symbol": "RDWR",
+      "price": 52.73,
+      "gap_pct": 6.06,
+      "premarket_volume": 332240,
+      "is_premarket_data": false,
+      "catalyst": "Radware (RDWR) Stock Looks Reasonable Against Its Future Cash Flow",
+      "headlines": [
+        "Radware (RDWR) Stock Looks Reasonable Against Its Future Cash Flow",
+        "Quantum Computing Risks Are Reshaping Cybersecurity Stocks Investors May Want To Watch"
+      ]
+    },
+    {
+      "rank": 10,
+      "symbol": "OKTA",
+      "price": 256.5,
+      "gap_pct": 5.77,
+      "premarket_volume": 4141523,
+      "is_premarket_data": false,
+      "catalyst": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
+      "headlines": [
+        "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
+        "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight"
       ]
     }
   ]
