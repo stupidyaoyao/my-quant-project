@@ -1,30 +1,54 @@
 {
-  "scanned_at": "2026-12-29 19:36:27",
+  "scanned_at": "2026-12-30 19:00:25",
   "news_count": 30,
   "candidates": [
     {
       "symbol": "INTC",
       "company_name": "Intel",
-      "mention_count": 2,
-      "example_headline": "AI CapEx, Corporate Earnings Help US Benchmark Equity Indexes Post Single-Digit Gains in 2026"
+      "mention_count": 5,
+      "example_headline": "Stock market today: Dow, S&P 500, Nasdaq fall with Fed minutes, Santa Claus rally in focus"
     },
     {
-      "symbol": "TGT",
-      "company_name": "Target Corporation",
-      "mention_count": 1,
-      "example_headline": "Wells Fargo revamps S&P 500 price target for 2027"
+      "symbol": "META",
+      "company_name": "Meta Platforms",
+      "mention_count": 3,
+      "example_headline": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water"
     },
     {
-      "symbol": "WFC",
-      "company_name": "Wells Fargo",
+      "symbol": "GOOGL",
+      "company_name": "Alphabet Inc. (Class A)",
       "mention_count": 1,
-      "example_headline": "Wells Fargo revamps S&P 500 price target for 2027"
+      "example_headline": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street"
+    },
+    {
+      "symbol": "GOOG",
+      "company_name": "Alphabet Inc. (Class C)",
+      "mention_count": 1,
+      "example_headline": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street"
+    },
+    {
+      "symbol": "AMZN",
+      "company_name": "Amazon",
+      "mention_count": 1,
+      "example_headline": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street"
     },
     {
       "symbol": "MSFT",
       "company_name": "Microsoft",
       "mention_count": 1,
-      "example_headline": "How Deep Could Microsoft Stock's Next Fall Go?"
+      "example_headline": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street"
+    },
+    {
+      "symbol": "ORCL",
+      "company_name": "Oracle Corporation",
+      "mention_count": 1,
+      "example_headline": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street"
+    },
+    {
+      "symbol": "SO",
+      "company_name": "Southern Company",
+      "mention_count": 1,
+      "example_headline": "Southern's Data Center Growth Faces Dilution Risk"
     }
   ]
 }
