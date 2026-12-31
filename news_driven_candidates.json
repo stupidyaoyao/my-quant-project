@@ -1,54 +1,42 @@
 {
-  "scanned_at": "2026-12-30 19:00:25",
+  "scanned_at": "2026-12-31 19:29:33",
   "news_count": 30,
   "candidates": [
     {
+      "symbol": "DDOG",
+      "company_name": "Datadog",
+      "mention_count": 1,
+      "example_headline": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs"
+    },
+    {
+      "symbol": "OKTA",
+      "company_name": "Okta, Inc.",
+      "mention_count": 1,
+      "example_headline": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs"
+    },
+    {
+      "symbol": "FICO",
+      "company_name": "Fair Isaac",
+      "mention_count": 1,
+      "example_headline": "The Company Behind Your Credit Score Is 2026’s Worst S&P 500 Stock. It Still Turned $1,000 Into More Than $4,500 in a Decade"
+    },
+    {
+      "symbol": "CSCO",
+      "company_name": "Cisco",
+      "mention_count": 1,
+      "example_headline": "A peek into San Francisco’s top residential deals of 2026"
+    },
+    {
       "symbol": "INTC",
       "company_name": "Intel",
-      "mention_count": 5,
-      "example_headline": "Stock market today: Dow, S&P 500, Nasdaq fall with Fed minutes, Santa Claus rally in focus"
-    },
-    {
-      "symbol": "META",
-      "company_name": "Meta Platforms",
-      "mention_count": 3,
-      "example_headline": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water"
-    },
-    {
-      "symbol": "GOOGL",
-      "company_name": "Alphabet Inc. (Class A)",
       "mention_count": 1,
-      "example_headline": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street"
+      "example_headline": "A peek into San Francisco’s top residential deals of 2026"
     },
     {
-      "symbol": "GOOG",
-      "company_name": "Alphabet Inc. (Class C)",
+      "symbol": "PKG",
+      "company_name": "Packaging Corporation of America",
       "mention_count": 1,
-      "example_headline": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street"
-    },
-    {
-      "symbol": "AMZN",
-      "company_name": "Amazon",
-      "mention_count": 1,
-      "example_headline": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street"
-    },
-    {
-      "symbol": "MSFT",
-      "company_name": "Microsoft",
-      "mention_count": 1,
-      "example_headline": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street"
-    },
-    {
-      "symbol": "ORCL",
-      "company_name": "Oracle Corporation",
-      "mention_count": 1,
-      "example_headline": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street"
-    },
-    {
-      "symbol": "SO",
-      "company_name": "Southern Company",
-      "mention_count": 1,
-      "example_headline": "Southern's Data Center Growth Faces Dilution Risk"
+      "example_headline": "BC-Most Active Stocks"
     }
   ]
 }
