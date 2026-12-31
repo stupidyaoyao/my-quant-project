@@ -74,7 +74,11 @@
     "in_position": false
   },
   "SPCX": {
-    "in_position": false
+    "in_position": true,
+    "entry_price": 154.57725,
+    "entry_date": "2026-12-29",
+    "highest_since_entry": 154.5,
+    "position_fraction": 0.15951328510610427
   },
   "META": {
     "in_position": true,
@@ -190,7 +194,7 @@
     "in_position": true,
     "entry_price": 11.715855038166046,
     "entry_date": "2026-12-17",
-    "highest_since_entry": 11.710000038146973,
+    "highest_since_entry": 12.949999809265137,
     "position_fraction": 0.12519281498387946
   },
   "TSM": {
@@ -565,7 +569,11 @@
     "position_fraction": 0.19030350142713381
   },
   "IONQ": {
-    "in_position": false
+    "in_position": true,
+    "entry_price": 32.06602423667908,
+    "entry_date": "2026-12-29",
+    "highest_since_entry": 32.04999923706055,
+    "position_fraction": 0.07870065118186122
   },
   "FRVO": {
     "in_position": false
@@ -929,5 +937,12 @@
   },
   "MP": {
     "in_position": false
+  },
+  "S": {
+    "in_position": true,
+    "entry_price": 36.598291831970215,
+    "entry_date": "2026-12-29",
+    "highest_since_entry": 36.58000183105469,
+    "position_fraction": 0.1589151751559102
   }
 }
