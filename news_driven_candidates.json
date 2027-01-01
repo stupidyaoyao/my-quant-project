@@ -1,42 +1,60 @@
 {
-  "scanned_at": "2026-12-31 19:29:33",
+  "scanned_at": "2027-01-01 19:25:43",
   "news_count": 30,
   "candidates": [
     {
-      "symbol": "DDOG",
-      "company_name": "Datadog",
-      "mention_count": 1,
-      "example_headline": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs"
+      "symbol": "NVDA",
+      "company_name": "Nvidia",
+      "mention_count": 2,
+      "example_headline": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There"
     },
     {
-      "symbol": "OKTA",
-      "company_name": "Okta, Inc.",
+      "symbol": "AVGO",
+      "company_name": "Broadcom",
       "mention_count": 1,
-      "example_headline": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs"
+      "example_headline": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There"
     },
     {
       "symbol": "FICO",
       "company_name": "Fair Isaac",
       "mention_count": 1,
-      "example_headline": "The Company Behind Your Credit Score Is 2026’s Worst S&P 500 Stock. It Still Turned $1,000 Into More Than $4,500 in a Decade"
+      "example_headline": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers"
     },
     {
-      "symbol": "CSCO",
-      "company_name": "Cisco",
+      "symbol": "MRNA",
+      "company_name": "Moderna",
       "mention_count": 1,
-      "example_headline": "A peek into San Francisco’s top residential deals of 2026"
+      "example_headline": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers"
     },
     {
-      "symbol": "INTC",
-      "company_name": "Intel",
+      "symbol": "NOW",
+      "company_name": "ServiceNow",
       "mention_count": 1,
-      "example_headline": "A peek into San Francisco’s top residential deals of 2026"
+      "example_headline": "Wall Street Sees 84% Upside in ServiceNow, One of 2026’s Worst Stocks"
     },
     {
-      "symbol": "PKG",
-      "company_name": "Packaging Corporation of America",
+      "symbol": "TGT",
+      "company_name": "Target Corporation",
       "mention_count": 1,
-      "example_headline": "BC-Most Active Stocks"
+      "example_headline": "Wall Street Sees 84% Upside in ServiceNow, One of 2026’s Worst Stocks"
+    },
+    {
+      "symbol": "AXP",
+      "company_name": "American Express",
+      "mention_count": 1,
+      "example_headline": "AmEx Stock Is 22% Off Its Record at 15 Times Forward Earnings. Buy the Dip?"
+    },
+    {
+      "symbol": "VZ",
+      "company_name": "Verizon",
+      "mention_count": 1,
+      "example_headline": "Alphabet Took Verizon's Place in the Dow in June. Here's Which Stock I Like Better for 2027."
+    },
+    {
+      "symbol": "VICI",
+      "company_name": "Vici Properties",
+      "mention_count": 1,
+      "example_headline": "Why VICI Properties Inc. (VICI) Dipped More Than Broader Market Today"
     }
   ]
 }
