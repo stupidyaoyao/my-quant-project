@@ -1,43 +1,43 @@
 {
-  "scanned_at": "2026-12-31 19:44:01",
+  "scanned_at": "2027-01-01 19:42:54",
   "gappers": [
     {
       "rank": 1,
       "symbol": "TGB",
-      "price": 7.21,
-      "gap_pct": 24.61,
-      "premarket_volume": 19308946,
+      "price": 7.19,
+      "gap_pct": 24.18,
+      "premarket_volume": 22710212,
       "is_premarket_data": false,
-      "catalyst": "Trekor Metals Soars 14%, Freeport Up 9% as Trump’s 15% Copper Tariff Lifts Miners",
+      "catalyst": "Trekor Metals (TSX:TKO) Stock May Be Above Fair Value Following Copper Tariff News",
       "headlines": [
-        "Trekor Metals Soars 14%, Freeport Up 9% as Trump’s 15% Copper Tariff Lifts Miners",
-        "S&P/TSX Composite Index Flat in Choppy Mid-Morning Trade As Base Metal Shares Surge"
+        "Trekor Metals (TSX:TKO) Stock May Be Above Fair Value Following Copper Tariff News",
+        "Trekor Metals Soars 14%, Freeport Up 9% as Trump’s 15% Copper Tariff Lifts Miners"
       ]
     },
     {
       "rank": 2,
-      "symbol": "FCX",
-      "price": 56.17,
-      "gap_pct": 12.28,
-      "premarket_volume": 30695240,
+      "symbol": "HBM",
+      "price": 20.44,
+      "gap_pct": 13.05,
+      "premarket_volume": 10784841,
       "is_premarket_data": false,
-      "catalyst": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
+      "catalyst": "Is Hudbay Minerals Stock Now A Different Bet?",
       "headlines": [
-        "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
-        "Copper prices jump after Trump imposes new tariff"
+        "Is Hudbay Minerals Stock Now A Different Bet?",
+        "Hudbay Minerals (TSX:HBM) Stock Still Looks Like A Bargain As Its 318% Run Continues"
       ]
     },
     {
       "rank": 3,
-      "symbol": "HBM",
-      "price": 20.3,
-      "gap_pct": 12.28,
-      "premarket_volume": 7856142,
+      "symbol": "FCX",
+      "price": 56.3,
+      "gap_pct": 12.53,
+      "premarket_volume": 42490246,
       "is_premarket_data": false,
-      "catalyst": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
+      "catalyst": "Trump’s Accounts Bought Freeport 4 Times Before the Copper Tariff",
       "headlines": [
-        "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
-        "Copper prices jump after Trump imposes new tariff"
+        "Trump’s Accounts Bought Freeport 4 Times Before the Copper Tariff",
+        "Buy Freeport Stock On The Copper Tariff, Or Wait?"
       ]
     },
     {
@@ -45,7 +45,7 @@
       "symbol": "JSM",
       "price": 12.35,
       "gap_pct": 7.48,
-      "premarket_volume": 69879,
+      "premarket_volume": 100112,
       "is_premarket_data": false,
       "catalyst": null,
       "headlines": []
@@ -53,9 +53,9 @@
     {
       "rank": 5,
       "symbol": "SLS",
-      "price": 10.04,
-      "gap_pct": 5.3,
-      "premarket_volume": 4671138,
+      "price": 10.24,
+      "gap_pct": 7.45,
+      "premarket_volume": 9993335,
       "is_premarket_data": false,
       "catalyst": "SELLAS Life Sciences Group (SLS) Could Be 75% Undervalued As SLS009 Approval Plans Come Into Focus",
       "headlines": [
@@ -65,28 +65,41 @@
     },
     {
       "rank": 6,
-      "symbol": "PSLV",
-      "price": 13.6,
-      "gap_pct": 5.27,
-      "premarket_volume": 7379767,
+      "symbol": "KC",
+      "price": 6.68,
+      "gap_pct": 5.53,
+      "premarket_volume": 2211732,
       "is_premarket_data": false,
-      "catalyst": "Silver Made America’s Critical Minerals List. This ETF Is the Easiest Way In",
+      "catalyst": "Asian Equities Traded in the US as American Depositary Receipts Softer in Wednesday Trading",
       "headlines": [
-        "Silver Made America’s Critical Minerals List. This ETF Is the Easiest Way In",
-        "Investors Need to Realize Silver Supply Bailouts Are No Longer Available"
+        "Asian Equities Traded in the US as American Depositary Receipts Softer in Wednesday Trading",
+        "Kingsoft Cloud: 3 Key Takeaways for Long-Term Investors"
       ]
     },
     {
       "rank": 7,
-      "symbol": "ERO",
-      "price": 20.21,
-      "gap_pct": 5.1,
-      "premarket_volume": 1824852,
+      "symbol": "HCM",
+      "price": 14.45,
+      "gap_pct": 5.24,
+      "premarket_volume": 83612,
       "is_premarket_data": false,
-      "catalyst": "Copper miners rally as Trump tariff surprise sends prices soaring",
+      "catalyst": "HUTCHMED (China) (AIM:HCM) Leadership Change Puts Its Undervalued Narrative In Focus",
       "headlines": [
-        "Copper miners rally as Trump tariff surprise sends prices soaring",
-        "Copper miners rally as Trump tariff surprise sends prices soaring"
+        "HUTCHMED (China) (AIM:HCM) Leadership Change Puts Its Undervalued Narrative In Focus",
+        "Higher Bond Yields Put Mega Financial Holding Stock And 2 Peers In Focus"
+      ]
+    },
+    {
+      "rank": 8,
+      "symbol": "AGLT",
+      "price": 13.97,
+      "gap_pct": 5.04,
+      "premarket_volume": 6123496,
+      "is_premarket_data": false,
+      "catalyst": "Elon Musk’s Optimus has a customer problem Tesla can’t fix yet",
+      "headlines": [
+        "Elon Musk’s Optimus has a customer problem Tesla can’t fix yet",
+        "Agility Robotics (AGLT) Loses Big Ahead of 2027. Here’s Why"
       ]
     }
   ]
